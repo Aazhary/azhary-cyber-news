@@ -1,5 +1,43 @@
 [
   {
+    "id": "bf5b1116b5d1b399016486d9",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "published": "2026-12-05T05:55:22+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.. What: A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.. When: 2026-12-05T05:55:22+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.. ماذا: A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.. متى: 2026-12-05T05:55:22+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    ]
+  },
+  {
+    "id": "a1ce6eda0fee6ace3170622e",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "published": "2026-12-05T05:51:09+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.. What: Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.. When: 2026-12-05T05:51:09+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.. ماذا: Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.. متى: 2026-12-05T05:51:09+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    ]
+  },
+  {
     "id": "524e2ebfc03796758994ae04",
     "title": "G.SKILL website hacked to distribute malware in software downloads",
     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -15215,10 +15253,10 @@
     "link": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
     "published": "2026-11-16T07:00:37+00:00",
     "source": "securelist.com",
-    "summary_en": "Who: A USB worm’s second life: Retadup spreading CoffeeLoader. What: In August 2026, we detected a new variant of the CoffeeLoader malware in the wild.. When: 2026-11-16T07:00:37+00:00. How: On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe. Action: See Arabic action below.",
-    "summary_ar": "من: A USB worm’s second life: Retadup spreading CoffeeLoader. ماذا: In August 2026, we detected a new variant of the CoffeeLoader malware in the wild.. متى: 2026-11-16T07:00:37+00:00. كيف: On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "summary_en": "Who: C:\\ProgramData\\b79faace\\b79faace.dll C:\\Users\\[username]\\AppData\\Local\\b79faace\\b79faace.dll Software\\Microsoft\\Windows\\CurrentVersion\\Run 'b79faace.dll' = 'rundll32.exe \"C:\\ProgramData\\b79faace\\b79faace.dll\",SetCodecs' To protect itself, the downloader creates a registry key that prevents the user from disabling autorun through Task Manager.. What: In August 2026, we detected a new variant of the CoffeeLoader malware in the wild.. When: 2026-11-16T07:00:37+00:00. How: On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe. Action: See Arabic action below.",
+    "summary_ar": "من: C:\\ProgramData\\b79faace\\b79faace.dll C:\\Users\\[username]\\AppData\\Local\\b79faace\\b79faace.dll Software\\Microsoft\\Windows\\CurrentVersion\\Run 'b79faace.dll' = 'rundll32.exe \"C:\\ProgramData\\b79faace\\b79faace.dll\",SetCodecs' To protect itself, the downloader creates a registry key that prevents the user from disabling autorun through Task Manager.. ماذا: In August 2026, we detected a new variant of the CoffeeLoader malware in the wild.. متى: 2026-11-16T07:00:37+00:00. كيف: On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "cves": [],
     "cvss": [],
     "impacted": [],
@@ -141958,224 +141996,6 @@
     "image": "https://www.zdnet.com/a/img/resize/a192a882f188267fbdd1e2a577f3f7d5da28550e/2026/05/16/390dc1ed-0b62-42ac-b80c-ab1c5b8fa054/img-1664.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/momax-q-mag-x-magsafe-power-bank-review/"
-    ]
-  },
-  {
-    "id": "3b3a09844b41b4f320a6d473",
-    "title": "Two-Thirds of Open Source Community Unaware of Cyber Resilience Act",
-    "link": "https://www.infosecurity-magazine.com/news/open-source-unaware-cyber/",
-    "published": "2026-06-08T09:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act. What: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act. When: 2026-06-08T09:00:00+00:00. How: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act Action: See Arabic action below.",
-    "summary_ar": "من: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act. ماذا: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act. متى: 2026-06-08T09:00:00+00:00. كيف: Two-Thirds of Open Source Community Unaware of Cyber Resilience Act. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/ba481ac9-d773-49ee-bea4-ff043cdb65cf.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/open-source-unaware-cyber/"
-    ]
-  },
-  {
-    "id": "c0f6b3d5b805a79ce3346544",
-    "title": "Infosecurity Europe: How DSIT Protects Thousands of UK Orgs from Cyber Vulnerabilities",
-    "link": "https://www.infosecurity-magazine.com/news/infosecurity-europe-dsit-cyber/",
-    "published": "2026-06-08T08:15:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Infosecurity Europe: How DSIT Protects Thousands of UK Orgs from Cyber Vulnerabilities. What: Infosecurity Europe: How DSIT Protects Thousands of UK Orgs from Cyber Vulnerabilities. When: 2026-06-08T08:15:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Infosecurity Europe: How DSIT Protects Thousands of UK Orgs from Cyber Vulnerabilities. ماذا: Infosecurity Europe: How DSIT Protects Thousands of UK Orgs from Cyber Vulnerabilities. متى: 2026-06-08T08:15:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/806831ab-983d-4ecc-8aac-ac635f169ac6.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/infosecurity-europe-dsit-cyber/"
-    ]
-  },
-  {
-    "id": "793940ca0654271250ba06dc",
-    "title": "From cause to cash: a cross-border look at hacktivist activity",
-    "link": "https://securelist.com/tr/hacktivists-broaden-attack-geography/120115/",
-    "published": "2026-06-08T08:00:36+00:00",
-    "source": "securelist.com",
-    "summary_en": "Who: Technical details Vulnerable web servers and fd.aspx Analysis of the compromised environments revealed that the attackers gained initial access in most cases by exploiting the ProxyShell vulnerability in Microsoft Exchange, which allows for full server compromise.. What: Also detected in that facility’s infrastructure was ClearWater ransomware, with the attackers publicly thanking the С.A.S.. When: 2026-06-08T08:00:36+00:00. How: This article dives into the software deployed throughout these hacktivist campaigns: New ransomware samples Scripts used at various stages of the attacks Commercially available IT remote monitoring and management (RMM) tools These include both updated versions of known threat-actor tools and previously unseen software. Action: See Arabic action below.",
-    "summary_ar": "من: Technical details Vulnerable web servers and fd.aspx Analysis of the compromised environments revealed that the attackers gained initial access in most cases by exploiting the ProxyShell vulnerability in Microsoft Exchange, which allows for full server compromise.. ماذا: Also detected in that facility’s infrastructure was ClearWater ransomware, with the attackers publicly thanking the С.A.S.. متى: 2026-06-08T08:00:36+00:00. كيف: This article dives into the software deployed throughout these hacktivist campaigns: New ransomware samples Scripts used at various stages of the attacks Commercially available IT remote monitoring and management (RMM) tools These include both updated versions of known threat-actor tools and previously unseen software.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2023-44976"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/06/07124820/SL-4bid-and-co-go-global-featured-scaled-1.jpg",
-    "sources": [
-      "https://securelist.com/tr/hacktivists-broaden-attack-geography/120115/"
-    ]
-  },
-  {
-    "id": "5e22f67f3cb4a3bd2fa39b75",
-    "title": "Meta AI Bug Exposes Over 20,000 Instagram Accounts",
-    "link": "https://www.infosecurity-magazine.com/news/over-20000-instagram-accounts/",
-    "published": "2026-06-08T08:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Meta confirms an AI tool vulnerability led to unauthorized access to Instagram accounts after a failure in email verification during password reset Meta AI Bug Exposes Over 20,000 Instagram Accounts. What: Meta AI Bug Exposes Over 20,000 Instagram Accounts. When: 2026-06-08T08:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Meta confirms an AI tool vulnerability led to unauthorized access to Instagram accounts after a failure in email verification during password reset Meta AI Bug Exposes Over 20,000 Instagram Accounts. ماذا: Meta AI Bug Exposes Over 20,000 Instagram Accounts. متى: 2026-06-08T08:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/04dec155-a9fb-4c79-9934-fcd98697610b.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/over-20000-instagram-accounts/"
-    ]
-  },
-  {
-    "id": "e4f75cc230886ba24bb414c5",
-    "title": "Anthropic Urges Industry Coordination to Allow for a ‘Pause’ in AI Development if Risks Grow",
-    "link": "https://www.securityweek.com/anthropic-urges-industry-coordination-to-allow-for-a-pause-in-ai-development-if-risks-grow/",
-    "published": "2026-06-08T08:00:00+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Anthropic Urges Industry Coordination to Allow for a ‘Pause’ in AI Development if Risks Grow. What: Anthropic Urges Industry Coordination to Allow for a ‘Pause’ in AI Development if Risks Grow. When: 2026-06-08T08:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Anthropic Urges Industry Coordination to Allow for a ‘Pause’ in AI Development if Risks Grow. ماذا: Anthropic Urges Industry Coordination to Allow for a ‘Pause’ in AI Development if Risks Grow. متى: 2026-06-08T08:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/02/Anthropic-AI_Military.jpg",
-    "sources": [
-      "https://www.securityweek.com/anthropic-urges-industry-coordination-to-allow-for-a-pause-in-ai-development-if-risks-grow/"
-    ]
-  },
-  {
-    "id": "b9a768e6368815be5efaff92",
-    "title": "SolarWinds Serv-U Vulnerability Exploited in the Wild",
-    "link": "https://www.securityweek.com/solarwinds-patches-exploited-serv-u-vulnerability/",
-    "published": "2026-06-08T07:52:28+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: SolarWinds Serv-U Vulnerability Exploited in the Wild. What: The post SolarWinds Serv-U Vulnerability Exploited in the Wild appeared first on SecurityWeek .. When: 2026-06-08T07:52:28+00:00. How: Unauthenticated attackers can exploit the flaw via specially crafted POST requests that crash the Serv-U service. Action: See Arabic action below.",
-    "summary_ar": "من: SolarWinds Serv-U Vulnerability Exploited in the Wild. ماذا: The post SolarWinds Serv-U Vulnerability Exploited in the Wild appeared first on SecurityWeek .. متى: 2026-06-08T07:52:28+00:00. كيف: Unauthenticated attackers can exploit the flaw via specially crafted POST requests that crash the Serv-U service.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2023/10/SolarWinds-Hack-CISO.jpg",
-    "sources": [
-      "https://www.securityweek.com/solarwinds-patches-exploited-serv-u-vulnerability/"
-    ]
-  },
-  {
-    "id": "b79b6d6856efbe3648ad9f98",
-    "title": "UNC3753 Used Vishing and Physical Intrusions in U.S. Data Theft Extortion Campaign",
-    "link": "https://thehackernews.com/2026/06/unc3753-used-vishing-and-physical.html",
-    "published": "2026-06-08T07:39:28+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: The activity has been attributed by Google Mandiant and Google Threat Intelligence Group (GTIG) to a threat actor dubbed UNC3753, which is also known as UNC3753 Used Vishing and Physical Intrusions in U.S.. What: Cybersecurity researchers have disclosed details of a financially motivated data theft extortion campaign that has targeted dozens of organizations across professional, legal, and financial services in the U.S.. When: 2026-06-08T07:39:28+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The activity has been attributed by Google Mandiant and Google Threat Intelligence Group (GTIG) to a threat actor dubbed UNC3753, which is also known as UNC3753 Used Vishing and Physical Intrusions in U.S.. ماذا: Cybersecurity researchers have disclosed details of a financially motivated data theft extortion campaign that has targeted dozens of organizations across professional, legal, and financial services in the U.S.. متى: 2026-06-08T07:39:28+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoUzV1qMNLxMhQ6z22gKy4A5VPPrLn4b1nlfLaMyR6dBM6ostnGD8O3jiaPdM_diQNx24uX-TbI6iiX0Yw4m7msT6_3_UFz_g-g1fQGh3J55fzWzRyKTel4uIp05eBMvxwaQWvNv-VM0_p9jkclDuIyq0Ztu8r4gHIKN1xNSoGYV8Lj31kb_mCcZcBeXrB/s1600/vishing.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/unc3753-used-vishing-and-physical.html"
-    ]
-  },
-  {
-    "id": "271f108c0bc9aba2fef3df8d",
-    "title": "Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse",
-    "link": "https://www.securityweek.com/meta-says-20000-instagram-accounts-hacked-via-ai-tool-abuse/",
-    "published": "2026-06-08T06:41:47+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The post Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse appeared first on SecurityWeek .. What: Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse. When: 2026-06-08T06:41:47+00:00. How: The post Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse appeared first on SecurityWeek . Action: See Arabic action below.",
-    "summary_ar": "من: The post Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse appeared first on SecurityWeek .. ماذا: Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse. متى: 2026-06-08T06:41:47+00:00. كيف: The post Meta Says 20,000 Instagram Accounts Hacked via AI Tool Abuse appeared first on SecurityWeek .. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/01/instagram-facebook-meta-threads-social-media.jpeg",
-    "sources": [
-      "https://www.securityweek.com/meta-says-20000-instagram-accounts-hacked-via-ai-tool-abuse/"
-    ]
-  },
-  {
-    "id": "8a42c904dc2adfea8a441125",
-    "title": "VS Code Adds 2-Hour Extension Auto-Update Delay to Limit Supply Chain Attacks",
-    "link": "https://thehackernews.com/2026/06/vs-code-adds-2-hour-extension-auto.html",
-    "published": "2026-06-08T06:08:44+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Microsoft has announced that Visual Studio Code (VS Code) will apply a two-hour delay before extensions for the integrated development environment (IDE) are updated automatically to a newer version in an attempt to tackle software supply chain threats.. What: Microsoft has announced that Visual Studio Code (VS Code) will apply a two-hour delay before extensions for the integrated development environment (IDE) are updated automatically to a newer version in an attempt to tackle software supply chain threats.. When: 2026-06-08T06:08:44+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft has announced that Visual Studio Code (VS Code) will apply a two-hour delay before extensions for the integrated development environment (IDE) are updated automatically to a newer version in an attempt to tackle software supply chain threats.. ماذا: Microsoft has announced that Visual Studio Code (VS Code) will apply a two-hour delay before extensions for the integrated development environment (IDE) are updated automatically to a newer version in an attempt to tackle software supply chain threats.. متى: 2026-06-08T06:08:44+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPMxcu3ZcBpbZRC5rw9BlnoZMoXgrA-dRRquG6F6PSZZUc0JNzGHbl6c50yqTxs60QyQ5ut5ZC2qP9Csk_mR1Aqi48DO0wwDbUZ6zei45FNO2UgXaU0pOf8gWk8iAT81Ee1XJGrYyFgjYJqCeGTlnYeq-U8Nh4i5cxskA5n3eWyaQqMQPmyMAAR30bDKf2/s1600/ms-delay.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/vs-code-adds-2-hour-extension-auto.html"
-    ]
-  },
-  {
-    "id": "4d0a5003b5a111008a46bd46",
-    "title": "Over 20,000 Instagram accounts stolen in Meta AI support hack",
-    "link": "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/",
-    "published": "2026-06-08T06:00:27+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Meta has revealed that 20,225 Instagram users had their accounts hijacked in a recent incident where attackers used Meta's AI-powered support system to reset passwords.. What: Over 20,000 Instagram accounts stolen in Meta AI support hack. When: 2026-06-08T06:00:27+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Meta has revealed that 20,225 Instagram users had their accounts hijacked in a recent incident where attackers used Meta's AI-powered support system to reset passwords.. ماذا: Over 20,000 Instagram accounts stolen in Meta AI support hack. متى: 2026-06-08T06:00:27+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/08/Meta.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/meta-ai-support-data-breach-affects-20-000-instagram-accounts/"
-    ]
-  },
-  {
-    "id": "e27c20b8eadfe63bb6c62239",
-    "title": "CrowdStrike and Zscaler Bring Continuous Identity to Zero Trust Access",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-zscaler-bring-continuous-identity-security-to-zero-trust-access/",
-    "published": "2026-06-08T05:00:00+00:00",
-    "source": "crowdstrike.com",
-    "summary_en": "Who: CrowdStrike and Zscaler Bring Continuous Identity to Zero Trust Access. What: CrowdStrike and Zscaler Bring Continuous Identity to Zero Trust Access. When: 2026-06-08T05:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: CrowdStrike and Zscaler Bring Continuous Identity to Zero Trust Access. ماذا: CrowdStrike and Zscaler Bring Continuous Identity to Zero Trust Access. متى: 2026-06-08T05:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-    "sources": [
-      "https://www.crowdstrike.com/en-us/blog/crowdstrike-zscaler-bring-continuous-identity-security-to-zero-trust-access/"
-    ]
-  },
-  {
-    "id": "9c13d4e70ecf3e0dcddb37cf",
-    "title": "I tried the Surface Laptop Ultra at Computex, and it's clear: Microsoft means business",
-    "link": "https://www.zdnet.com/article/hands-on-with-the-microsoft-surface-ultra/",
-    "published": "2026-06-08T02:00:43+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I tried the Surface Laptop Ultra at Computex, and it's clear: Microsoft means business. What: The flagship laptop announced at Computex 2026 will feature Nvidia's new RTX Spark chip with up to 128GB of unified memory.. When: 2026-06-08T02:00:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I tried the Surface Laptop Ultra at Computex, and it's clear: Microsoft means business. ماذا: The flagship laptop announced at Computex 2026 will feature Nvidia's new RTX Spark chip with up to 128GB of unified memory.. متى: 2026-06-08T02:00:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4a99a3b17abbd4fd2b7c361dbe3580bbc479f194/2026/06/04/0aea650b-49da-4cd4-9460-a176149ce065/dsc05305.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/hands-on-with-the-microsoft-surface-ultra/"
     ]
   }
 ]
