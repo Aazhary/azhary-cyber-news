@@ -1,5 +1,124 @@
 [
   {
+    "id": "524e2ebfc03796758994ae04",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "published": "2026-12-04T21:56:42+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: G.SKILL website hacked to distribute malware in software downloads. What: G.SKILL website hacked to distribute malware in software downloads. When: 2026-12-04T21:56:42+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: G.SKILL website hacked to distribute malware in software downloads. ماذا: G.SKILL website hacked to distribute malware in software downloads. متى: 2026-12-04T21:56:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    ]
+  },
+  {
+    "id": "466eabbfb019094d44521653",
+    "title": "Attackers batter open source medical record system a day after bugs disclosed",
+    "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+    "published": "2026-12-04T21:50:23+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: CVE-2026-24849, a vuln rated 9.9 by GitHub and 6.5 by NIST that can be abused by any authenticated user to read sensitive files.. What: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells.. When: 2026-12-04T21:50:23+00:00. How: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. Action: See Arabic action below.",
+    "summary_ar": "من: CVE-2026-24849, a vuln rated 9.9 by GitHub and 6.5 by NIST that can be abused by any authenticated user to read sensitive files.. ماذا: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells.. متى: 2026-12-04T21:50:23+00:00. كيف: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-124446",
+      "CVE-2026-124450",
+      "CVE-2026-124469",
+      "CVE-2026-124488",
+      "CVE-2026-124490",
+      "CVE-2026-126443",
+      "CVE-2026-24849",
+      "CVE-2026-32238"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5314814.jpg?imageId=5314814&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+    ]
+  },
+  {
+    "id": "7d247f4a25f946e37300ebfe",
+    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "published": "2026-12-04T20:39:25+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Millions of PLCs At Risk From 40 New CODESYS Bugs. What: Millions of PLCs At Risk From 40 New CODESYS Bugs. When: 2026-12-04T20:39:25+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Millions of PLCs At Risk From 40 New CODESYS Bugs. ماذا: Millions of PLCs At Risk From 40 New CODESYS Bugs. متى: 2026-12-04T20:39:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
+    ]
+  },
+  {
+    "id": "3a60597f214b974a249414c5",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+    "published": "2026-12-04T20:09:20+00:00",
+    "source": "arstechnica.com",
+    "summary_en": "Who: Google is preparing to shake up online security.. What: The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.. When: 2026-12-04T20:09:20+00:00. How: The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027. Action: See Arabic action below.",
+    "summary_ar": "من: Google is preparing to shake up online security.. ماذا: The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.. متى: 2026-12-04T20:09:20+00:00. كيف: The company has announced that its dominant Chrome browser will stop trusting Certification Authority (CA) keys using the popular ECDSA P-256 on March 15, 2027.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+    "sources": [
+      "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    ]
+  },
+  {
+    "id": "ab5e81407631092a089c7d80",
+    "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+    "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+    "published": "2026-12-04T19:41:01+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: 83% of businesses delete data to cut costs – and most regret it, study shows. What: 83% of businesses delete data to cut costs – and most regret it, study shows. When: 2026-12-04T19:41:01+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: 83% of businesses delete data to cut costs – and most regret it, study shows. ماذا: 83% of businesses delete data to cut costs – and most regret it, study shows. متى: 2026-12-04T19:41:01+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/"
+    ]
+  },
+  {
+    "id": "53cd409a3d55a8330d66cfac",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "published": "2026-12-04T19:18:19+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Critical JetBrains TeamCity flaw exploited to hijack build agents. What: [...] Critical JetBrains TeamCity flaw exploited to hijack build agents. When: 2026-12-04T19:18:19+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Critical JetBrains TeamCity flaw exploited to hijack build agents. ماذا: [...] Critical JetBrains TeamCity flaw exploited to hijack build agents. متى: 2026-12-04T19:18:19+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    ]
+  },
+  {
     "id": "3f7404679d944d5e160b6089",
     "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
     "link": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
@@ -225,7 +344,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call"
     ]
@@ -1004,7 +1123,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks"
     ]
@@ -1229,12 +1348,12 @@
   },
   {
     "id": "e76d0e1fbf9215d2eb78aa3c",
-    "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+    "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
     "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
     "published": "2026-12-03T17:46:26+00:00",
     "source": "zdnet.com",
-    "summary_en": "Who: 42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself. What: 42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself. When: 2026-12-03T17:46:26+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: 42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself. ماذا: 42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself. متى: 2026-12-03T17:46:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "summary_en": "Who: 42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself. What: 42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself. When: 2026-12-03T17:46:26+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: 42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself. ماذا: 42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself. متى: 2026-12-03T17:46:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "category": "General",
     "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "cves": [],
@@ -142057,132 +142176,6 @@
     "image": "https://www.zdnet.com/a/img/resize/4a99a3b17abbd4fd2b7c361dbe3580bbc479f194/2026/06/04/0aea650b-49da-4cd4-9460-a176149ce065/dsc05305.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/hands-on-with-the-microsoft-surface-ultra/"
-    ]
-  },
-  {
-    "id": "99a5d2fd7d8553db11f4a1b7",
-    "title": "I've used adaptive chargers with my iPhone and Android for a year - but should you?",
-    "link": "https://www.zdnet.com/article/i-converted-to-adaptive-chargers-and-already-feel-safer/",
-    "published": "2026-06-08T01:00:43+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I've used adaptive chargers with my iPhone and Android for a year - but should you?. What: I've used adaptive chargers with my iPhone and Android for a year - but should you?. When: 2026-06-08T01:00:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I've used adaptive chargers with my iPhone and Android for a year - but should you?. ماذا: I've used adaptive chargers with my iPhone and Android for a year - but should you?. متى: 2026-06-08T01:00:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/9fb272d1220a8202adf91726991ff2b6ef7ea6ff/2026/04/24/4cb77495-8789-441c-b86b-cec0a492a138/img-6239.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/i-converted-to-adaptive-chargers-and-already-feel-safer/"
-    ]
-  },
-  {
-    "id": "af4e56de64f11ad435517706",
-    "title": "Hands on with Intelligent Terminal, an AI-powered Windows Terminal",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/hands-on-with-intelligent-terminal-an-ai-powered-windows-terminal/",
-    "published": "2026-06-07T23:20:02+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Microsoft has created an open-source fork of Windows Terminal called \"Intelligent Terminal,\" and it allows you to use AI directly inside Terminal without interfering with the regular session.. What: Hands on with Intelligent Terminal, an AI-powered Windows Terminal. When: 2026-06-07T23:20:02+00:00. How: Microsoft has created an open-source fork of Windows Terminal called \"Intelligent Terminal,\" and it allows you to use AI directly inside Terminal without interfering with the regular session. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft has created an open-source fork of Windows Terminal called \"Intelligent Terminal,\" and it allows you to use AI directly inside Terminal without interfering with the regular session.. ماذا: Hands on with Intelligent Terminal, an AI-powered Windows Terminal. متى: 2026-06-07T23:20:02+00:00. كيف: Microsoft has created an open-source fork of Windows Terminal called \"Intelligent Terminal,\" and it allows you to use AI directly inside Terminal without interfering with the regular session.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2022/09/13/Windows_Terminal.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/microsoft/hands-on-with-intelligent-terminal-an-ai-powered-windows-terminal/"
-    ]
-  },
-  {
-    "id": "7e9ba7f52ed27521aee5ca52",
-    "title": "Amazon is selling a 2TB Samsung SSD for almost 40% off - and it's seriously fast for PC",
-    "link": "https://www.zdnet.com/article/samsung-990-pro-ssd-deal-2026/",
-    "published": "2026-06-07T21:31:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Amazon is selling a 2TB Samsung SSD for almost 40% off - and it's seriously fast for PC. What: Amazon is selling a 2TB Samsung SSD for almost 40% off - and it's seriously fast for PC. When: 2026-06-07T21:31:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Amazon is selling a 2TB Samsung SSD for almost 40% off - and it's seriously fast for PC. ماذا: Amazon is selling a 2TB Samsung SSD for almost 40% off - and it's seriously fast for PC. متى: 2026-06-07T21:31:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/108f42ba07e47432627655ba56400305618086aa/2026/06/03/8daea03c-cbfd-4860-b2b3-dd72d9ba0889/samsun-990-pro-ssd-prime-day-2026.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/samsung-990-pro-ssd-deal-2026/"
-    ]
-  },
-  {
-    "id": "08736f84b1c8568c4d193ed9",
-    "title": "Apple WWDC live blog 2026: Live updates on iOS 27, Siri, Apple Intelligence and smart glasses",
-    "link": "https://www.zdnet.com/article/apple-wwdc-live-blog-06-08-2026/",
-    "published": "2026-06-07T21:16:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: We're reporting live from Apple Park to cover the company's annual developer conference.. What: Apple WWDC live blog 2026: Live updates on iOS 27, Siri, Apple Intelligence and smart glasses. When: 2026-06-07T21:16:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: We're reporting live from Apple Park to cover the company's annual developer conference.. ماذا: Apple WWDC live blog 2026: Live updates on iOS 27, Siri, Apple Intelligence and smart glasses. متى: 2026-06-07T21:16:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/20bcb04010b26a28a75b20bc03ed95e81a24ae17/2025/06/11/64497a37-e073-4a82-b833-959ea79259e3/apple-wwdc25-03.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-wwdc-live-blog-06-08-2026/"
-    ]
-  },
-  {
-    "id": "5d635ba90f3b4c0eda582d13",
-    "title": "Apple WWDC live blog: Everything we're expecting, from iOS 27 to Siri to smart glasses",
-    "link": "https://www.zdnet.com/article/apple-wwdc-live-blog-06-07-2026/",
-    "published": "2026-06-07T21:16:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: ZDNET is on the ground at Apple Park to cover the company's annual developer conference live.. What: Apple WWDC live blog: Everything we're expecting, from iOS 27 to Siri to smart glasses. When: 2026-06-07T21:16:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: ZDNET is on the ground at Apple Park to cover the company's annual developer conference live.. ماذا: Apple WWDC live blog: Everything we're expecting, from iOS 27 to Siri to smart glasses. متى: 2026-06-07T21:16:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/20bcb04010b26a28a75b20bc03ed95e81a24ae17/2025/06/11/64497a37-e073-4a82-b833-959ea79259e3/apple-wwdc25-03.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-wwdc-live-blog-06-07-2026/"
-    ]
-  },
-  {
-    "id": "1b4aeaa9c21ecbdcd154db6c",
-    "title": "I never use a new iPhone until I change these settings - why they're such a big deal",
-    "link": "https://www.zdnet.com/article/new-iphone-settings-i-immediately-change-why/",
-    "published": "2026-06-07T20:24:04+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I never use a new iPhone until I change these settings - why they're such a big deal. What: I never use a new iPhone until I change these settings - why they're such a big deal. When: 2026-06-07T20:24:04+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I never use a new iPhone until I change these settings - why they're such a big deal. ماذا: I never use a new iPhone until I change these settings - why they're such a big deal. متى: 2026-06-07T20:24:04+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/cbf1e36efdca5d9eaadf13c0630232d6c386e1bf/2026/06/02/34747531-b07d-42ae-86fa-3eb7c4ceb8ee/1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/new-iphone-settings-i-immediately-change-why/"
-    ]
-  },
-  {
-    "id": "ee54d814c05d60597719f41a",
-    "title": "I drove with Apple CarPlay for over 25,000 miles last year - these apps were the most essential",
-    "link": "https://www.zdnet.com/article/carplay-best-apps-after-25000-miles-last-year/",
-    "published": "2026-06-07T19:49:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I drove with Apple CarPlay for over 25,000 miles last year - these apps were the most essential. What: I drove with Apple CarPlay for over 25,000 miles last year - these apps were the most essential. When: 2026-06-07T19:49:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I drove with Apple CarPlay for over 25,000 miles last year - these apps were the most essential. ماذا: I drove with Apple CarPlay for over 25,000 miles last year - these apps were the most essential. متى: 2026-06-07T19:49:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/c20213dc974d2ad423d164df9fcbbbf5468b9bac/2026/06/04/5495cab1-4520-44fe-b9f9-157c658c7ee0/img-4703.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/carplay-best-apps-after-25000-miles-last-year/"
     ]
   }
 ]
