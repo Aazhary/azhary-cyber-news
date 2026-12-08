@@ -1,5 +1,496 @@
 [
   {
+    "id": "927e1d5128991ba2b080dee9",
+    "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+    "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+    "published": "2026-12-08T01:44:54+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Seoul outsourced operation of the facility to NHN Cloud, which is part of the sprawling NHN Corporation that started life as a gaming company before spinning out Naver – South Korea’s equivalent of Google, both for search and cloud services.. What: Korea’s national AI datacenter cracked through an insecure Nvidia driver. When: 2026-12-08T01:44:54+00:00. How: The company advised customers that if their cloudy resources are communicating with the IP addresses 84.32.70.155 and/or 66.165.226.43, that’s a sign of trouble. Action: See Arabic action below.",
+    "summary_ar": "من: Seoul outsourced operation of the facility to NHN Cloud, which is part of the sprawling NHN Corporation that started life as a gaming company before spinning out Naver – South Korea’s equivalent of Google, both for search and cloud services.. ماذا: Korea’s national AI datacenter cracked through an insecure Nvidia driver. متى: 2026-12-08T01:44:54+00:00. كيف: The company advised customers that if their cloudy resources are communicating with the IP addresses 84.32.70.155 and/or 66.165.226.43, that’s a sign of trouble.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5315184.jpg?imageId=5315184&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+    ]
+  },
+  {
+    "id": "6a72d12fd233fffc773e88ec",
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "published": "2026-12-08T01:25:53+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: AARP takes systems offline over AI-related security concerns. What: AARP takes systems offline over AI-related security concerns. When: 2026-12-08T01:25:53+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: AARP takes systems offline over AI-related security concerns. ماذا: AARP takes systems offline over AI-related security concerns. متى: 2026-12-08T01:25:53+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/aarp.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    ]
+  },
+  {
+    "id": "7e96157f97ef3c1b8d50ee52",
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+    "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+    "published": "2026-12-07T23:00:42+00:00",
+    "source": "paloaltonetworks.com",
+    "summary_en": "Who: Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.. What: Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference. When: 2026-12-07T23:00:42+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.. ماذا: Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference. متى: 2026-12-07T23:00:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/08_General_Category_1505x922-1.jpg",
+    "sources": [
+      "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+    ]
+  },
+  {
+    "id": "ea24c16257a0ecc78c312c21",
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+    "published": "2026-12-07T22:53:21+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.. What: Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.. When: 2026-12-07T22:53:21+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.. ماذا: Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.. متى: 2026-12-07T22:53:21+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    ]
+  },
+  {
+    "id": "4bc01ed2f167acf7e60e90d0",
+    "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+    "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+    "published": "2026-12-07T22:38:15+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: An unknown attacker used AI tooling to compromise three organizations’ Apereo CAS single sign-on service instances to steal secret keys and other credentials over five days, rapidly adapting to each new environment, “often within seconds,” and executing malicious actions “at machine speed,” according to CrowdStrike’s threat-hunting team.. What: CrowdStrike’s report follows multiple other warnings and incident reports released over the past week that also show how attackers are increasingly using AI tooling to reverse engineer and exploit bugs soon after they are disclosed - and then also carry out intrusions much more rapidly, sometimes in just minutes, and at scale.. When: 2026-12-07T22:38:15+00:00. How: “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike’s threat hunters wrote. Action: See Arabic action below.",
+    "summary_ar": "من: An unknown attacker used AI tooling to compromise three organizations’ Apereo CAS single sign-on service instances to steal secret keys and other credentials over five days, rapidly adapting to each new environment, “often within seconds,” and executing malicious actions “at machine speed,” according to CrowdStrike’s threat-hunting team.. ماذا: CrowdStrike’s report follows multiple other warnings and incident reports released over the past week that also show how attackers are increasingly using AI tooling to reverse engineer and exploit bugs soon after they are disclosed - and then also carry out intrusions much more rapidly, sometimes in just minutes, and at scale.. متى: 2026-12-07T22:38:15+00:00. كيف: “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike’s threat hunters wrote.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5315169.jpg?imageId=5315169&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+    ]
+  },
+  {
+    "id": "6f738bba5922a48e9c4da81a",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "published": "2026-12-07T22:32:02+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.. What: Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.. When: 2026-12-07T22:32:02+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.. ماذا: Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.. متى: 2026-12-07T22:32:02+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2022/09/03/data-theft.jpeg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    ]
+  },
+  {
+    "id": "cf2ee3bf2ebd80720d0118f2",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "published": "2026-12-07T22:15:18+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: [...] Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach. What: Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach. When: 2026-12-07T22:15:18+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: [...] Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach. ماذا: Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach. متى: 2026-12-07T22:15:18+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/cloud.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    ]
+  },
+  {
+    "id": "167a8a0811fe28839a464666",
+    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+    "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+    "published": "2026-12-07T21:35:47+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: FBI: Artex Won't Wait for Human-Speed Containment Measures. What: FBI: Artex Won't Wait for Human-Speed Containment Measures. When: 2026-12-07T21:35:47+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: FBI: Artex Won't Wait for Human-Speed Containment Measures. ماذا: FBI: Artex Won't Wait for Human-Speed Containment Measures. متى: 2026-12-07T21:35:47+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Policy/Advisory",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
+    ]
+  },
+  {
+    "id": "cc94864bdd52d73a61afc5e2",
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "published": "2026-12-07T20:30:40+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: LG Energy Solution cyberattack disrupts global production. What: LG Energy Solution cyberattack disrupts global production. When: 2026-12-07T20:30:40+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: LG Energy Solution cyberattack disrupts global production. ماذا: LG Energy Solution cyberattack disrupts global production. متى: 2026-12-07T20:30:40+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    ]
+  },
+  {
+    "id": "9c2f962e27f29054944ab8e2",
+    "title": "Google pays $75K bounty for executing code in feedback forms",
+    "link": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+    "published": "2026-12-07T20:03:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution.. What: Google fixed the bug in late November and, as mentioned above, paid him $75,000 for his discovery.. When: 2026-12-07T20:03:00+00:00. How: “Formbox also ran stored form definitions through Python's eval, which turned database write access into code execution.” A one-two punch, there: Not only was he able to get errors to turn into Django templates, but he was also able to sneak commands into Python's eval() function. Action: See Arabic action below.",
+    "summary_ar": "من: A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution.. ماذا: Google fixed the bug in late November and, as mentioned above, paid him $75,000 for his discovery.. متى: 2026-12-07T20:03:00+00:00. كيف: “Formbox also ran stored form definitions through Python's eval, which turned database write access into code execution.” A one-two punch, there: Not only was he able to get errors to turn into Django templates, but he was also able to sneak commands into Python's eval() function.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5221063.jpg?imageId=5221063&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+    ]
+  },
+  {
+    "id": "1a212db22907df9be926f19f",
+    "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+    "link": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+    "published": "2026-12-07T19:30:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix. What: OpenText will receive the other half in the form of a promissory note issued by either Securonix or one of its affiliates.. When: 2026-12-07T19:30:00+00:00. How: According to OpenText's accompanying 8-K filing, the note carries an annual interest rate of 11.5 percent, compounded quarterly, rising by half a percentage point each year from the third anniversary of the deal closing. Action: See Arabic action below.",
+    "summary_ar": "من: OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix. ماذا: OpenText will receive the other half in the form of a promissory note issued by either Securonix or one of its affiliates.. متى: 2026-12-07T19:30:00+00:00. كيف: According to OpenText's accompanying 8-K filing, the note carries an annual interest rate of 11.5 percent, compounded quarterly, rising by half a percentage point each year from the third anniversary of the deal closing.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/252462.jpg?imageId=252462&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
+    ]
+  },
+  {
+    "id": "e33df7ce5f66c445d86ec187",
+    "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+    "link": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+    "published": "2026-12-07T19:02:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Max-severity TeamViewer bug chain gives attackers RCE: patch now. What: We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is available - but we don’t have too many details other than those.. When: 2026-12-07T19:02:00+00:00. How: We recommend enabling automatic updates so that they reach all your devices as quickly as possible.” Other software vendors, security researchers, and federal agencies have also sounded the alarm about attackers increasingly using AI to reverse engineer security patches and develop exploits, leaving defenders less time to patch, with miscreants in some cases battering vulnerable systems within 24 hours of bug disclosures. Action: See Arabic action below.",
+    "summary_ar": "من: Max-severity TeamViewer bug chain gives attackers RCE: patch now. ماذا: We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is available - but we don’t have too many details other than those.. متى: 2026-12-07T19:02:00+00:00. كيف: We recommend enabling automatic updates so that they reach all your devices as quickly as possible.” Other software vendors, security researchers, and federal agencies have also sounded the alarm about attackers increasingly using AI to reverse engineer security patches and develop exploits, leaving defenders less time to patch, with miscreants in some cases battering vulnerable systems within 24 hours of bug disclosures.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5310947.jpg?imageId=5310947&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+    ]
+  },
+  {
+    "id": "4f7e68e6c7ce423f69121dd7",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "published": "2026-12-07T18:25:28+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: [...] HashiCorp GitHub breach exposes keys used to publish software. What: HashiCorp GitHub breach exposes keys used to publish software. When: 2026-12-07T18:25:28+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: [...] HashiCorp GitHub breach exposes keys used to publish software. ماذا: HashiCorp GitHub breach exposes keys used to publish software. متى: 2026-12-07T18:25:28+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    ]
+  },
+  {
+    "id": "ac8b0746c5c2eae714ef4b70",
+    "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+    "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+    "published": "2026-12-07T18:20:28+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk. What: Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk. When: 2026-12-07T18:20:28+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk. ماذا: Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk. متى: 2026-12-07T18:20:28+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?disable=upscale&width=1200&height=630&fit=crop",
+    "sources": [
+      "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+    ]
+  },
+  {
+    "id": "d045c31613bfc344741b06b3",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "published": "2026-12-07T17:50:04+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets. What: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets. When: 2026-12-07T17:50:04+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets. ماذا: AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets. متى: 2026-12-07T17:50:04+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    ]
+  },
+  {
+    "id": "1aff003b6289a6305a3e588a",
+    "title": "DoorDash data haul tops 273M email addresses",
+    "link": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+    "published": "2026-12-07T17:42:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: DoorDash data haul tops 273M email addresses. What: Data linked to DoorDash's recently disclosed breach contains 273.9 million unique email addresses, according to Have I Been Pwned (HIBP).. When: 2026-12-07T17:42:00+00:00. How: We're continuing to monitor our systems.\" The delivery company offered the usual post-breach advice: remain vigilant for potential phishing attempts via email, phone, and SMS, and to not share passwords or sign-in codes. Action: See Arabic action below.",
+    "summary_ar": "من: DoorDash data haul tops 273M email addresses. ماذا: Data linked to DoorDash's recently disclosed breach contains 273.9 million unique email addresses, according to Have I Been Pwned (HIBP).. متى: 2026-12-07T17:42:00+00:00. كيف: We're continuing to monitor our systems.\" The delivery company offered the usual post-breach advice: remain vigilant for potential phishing attempts via email, phone, and SMS, and to not share passwords or sign-in codes.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/234203.jpg?imageId=234203&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+    ]
+  },
+  {
+    "id": "2baa12741e722b2716069770",
+    "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
+    "link": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
+    "published": "2026-12-07T17:30:27+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades. What: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades. When: 2026-12-07T17:30:27+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades. ماذا: Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades. متى: 2026-12-07T17:30:27+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/29349_589b80.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/"
+    ]
+  },
+  {
+    "id": "d33bb535f786dd415150d40b",
+    "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+    "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+    "published": "2026-12-07T17:23:45+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: 58% of Gen Z frontline workers plan to quit over AI frustrations, survey says. What: 58% of Gen Z frontline workers plan to quit over AI frustrations, survey says. When: 2026-12-07T17:23:45+00:00. How: Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce. Action: See Arabic action below.",
+    "summary_ar": "من: 58% of Gen Z frontline workers plan to quit over AI frustrations, survey says. ماذا: 58% of Gen Z frontline workers plan to quit over AI frustrations, survey says. متى: 2026-12-07T17:23:45+00:00. كيف: Poor AI implementation could prompt a ‘Gen Zexit’ from the workforce.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2251578559.jpg",
+    "sources": [
+      "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/"
+    ]
+  },
+  {
+    "id": "e4132cd09e235f22144b782c",
+    "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
+    "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+    "published": "2026-12-07T16:15:23+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: AI just got way better at remote work – but don’t freak out yet, CAIS researcher says. What: AI just got way better at remote work – but don’t freak out yet, CAIS researcher says. When: 2026-12-07T16:15:23+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: AI just got way better at remote work – but don’t freak out yet, CAIS researcher says. ماذا: AI just got way better at remote work – but don’t freak out yet, CAIS researcher says. متى: 2026-12-07T16:15:23+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2242259685.jpg",
+    "sources": [
+      "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/"
+    ]
+  },
+  {
+    "id": "c522a342f11df71e477eba46",
+    "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+    "link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+    "published": "2026-12-07T16:15:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Google plans to stop trusting certificate chains containing P-256 certificate authority keys in Chrome from March 15, 2027.. What: The Ethereum Foundation has warned that BN254 cryptography underpinning several blockchain privacy systems should be treated as insecure, and urged Tornado Cash users to withdraw their funds over the coming weeks.. When: 2026-12-07T16:15:00+00:00. How: \"Do not panic and do not rush: withdrawal is one transaction per deposit.\" Users were advised to withdraw to a wallet under their control, using a fresh address for each transaction. Action: See Arabic action below.",
+    "summary_ar": "من: Google plans to stop trusting certificate chains containing P-256 certificate authority keys in Chrome from March 15, 2027.. ماذا: The Ethereum Foundation has warned that BN254 cryptography underpinning several blockchain privacy systems should be treated as insecure, and urged Tornado Cash users to withdraw their funds over the coming weeks.. متى: 2026-12-07T16:15:00+00:00. كيف: \"Do not panic and do not rush: withdrawal is one transaction per deposit.\" Users were advised to withdraw to a wallet under their control, using a fresh address for each transaction.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/239887.jpg?imageId=239887&x=0&y=13.76&cropw=100&croph=68.25&panox=0&panoy=13.76&panow=100&panoh=68.25&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
+    ]
+  },
+  {
+    "id": "2859342fb0cec9d56cd905db",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "published": "2026-12-07T16:12:42+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More. What: ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More. When: 2026-12-07T16:12:42+00:00. How: Even the software we use to get ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More Action: See Arabic action below.",
+    "summary_ar": "من: ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More. ماذا: ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More. متى: 2026-12-07T16:12:42+00:00. كيف: Even the software we use to get ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    ]
+  },
+  {
+    "id": "e0c92a85d787fa0f0335fa8d",
+    "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+    "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+    "published": "2026-12-07T16:04:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault. What: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault. When: 2026-12-07T16:04:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault. ماذا: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault. متى: 2026-12-07T16:04:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/8a240182-0c10-4841-8981-f5f80b4a5db6.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/"
+    ]
+  },
+  {
+    "id": "cb6cd2d47e0e3b4fb2560032",
+    "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+    "link": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+    "published": "2026-12-07T16:00:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents. What: Too often it is self-reported, aggregated and incomplete.. When: 2026-12-07T16:00:00+00:00. How: Different observability data sources capture different aspects of system behavior, and it helps to think of observability telemetry as falling into one of two camps: sampled or observed. Action: See Arabic action below.",
+    "summary_ar": "من: Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents. ماذا: Too often it is self-reported, aggregated and incomplete.. متى: 2026-12-07T16:00:00+00:00. كيف: Different observability data sources capture different aspects of system behavior, and it helps to think of observability telemetry as falling into one of two camps: sampled or observed.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5314670.jpg?imageId=5314670&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650"
+    ]
+  },
+  {
+    "id": "e625dc42ba630a05c765c3c9",
+    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+    "published": "2026-12-07T15:55:18+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw. What: An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.. When: 2026-12-07T15:55:18+00:00. How: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw Action: See Arabic action below.",
+    "summary_ar": "من: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw. ماذا: An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.. متى: 2026-12-07T15:55:18+00:00. كيف: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+    ]
+  },
+  {
+    "id": "cfee0fa1eeb2844b9414d268",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "published": "2026-12-07T15:00:10+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem. What: Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem. When: 2026-12-07T15:00:10+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem. ماذا: Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem. متى: 2026-12-07T15:00:10+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/posts/2026/12/07/gaming-consoles.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    ]
+  },
+  {
+    "id": "c7c72cf36cc803b3c912d1dc",
+    "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+    "link": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
+    "published": "2026-12-07T15:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256 OpenAI and Anthropic Find Weaknesses in Internet Cryptography. What: OpenAI and Anthropic Find Weaknesses in Internet Cryptography. When: 2026-12-07T15:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256 OpenAI and Anthropic Find Weaknesses in Internet Cryptography. ماذا: OpenAI and Anthropic Find Weaknesses in Internet Cryptography. متى: 2026-12-07T15:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/7d6ff57d-c5c5-4e38-b145-e6faa5899fcb.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
+      "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    ]
+  },
+  {
+    "id": "a127ecd0208e7cd4d0ee4ba6",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "published": "2026-12-07T14:51:42+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: DoorDash hack allegedly exposed 274 million email addresses. What: Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.. When: 2026-12-07T14:51:42+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: DoorDash hack allegedly exposed 274 million email addresses. ماذا: Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.. متى: 2026-12-07T14:51:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    ]
+  },
+  {
     "id": "da2a59db87c3d9e909529f83",
     "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
     "link": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
@@ -36,6 +527,24 @@
     ]
   },
   {
+    "id": "138887a2efe225e62155abe5",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "published": "2026-12-07T13:44:30+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It. What: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It. When: 2026-12-07T13:44:30+00:00. How: Attackers using AI only have to change one thing to beat a single-stage detection. Action: See Arabic action below.",
+    "summary_ar": "من: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It. ماذا: The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It. متى: 2026-12-07T13:44:30+00:00. كيف: Attackers using AI only have to change one thing to beat a single-stage detection.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    ]
+  },
+  {
     "id": "b9d4193a2377062f3e32c6fb",
     "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
     "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
@@ -69,6 +578,26 @@
     "image": "https://image.theregister.com/5314935.jpg?imageId=5314935&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
     "sources": [
       "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+    ]
+  },
+  {
+    "id": "96c0b2e9bea558cc45db3edb",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "published": "2026-12-07T12:56:26+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution. What: TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.. When: 2026-12-07T12:56:26+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution. ماذا: TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.. متى: 2026-12-07T12:56:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     ]
   },
   {
@@ -291,9 +820,9 @@
     ]
   },
   {
-    "id": "e7d777eff5f3fd49b0600fcf",
-    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "id": "80850f42b87056b6b4d227c9",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
     "published": "2026-12-07T09:34:17+00:00",
     "source": "bleepingcomputer.com",
     "summary_en": "Who: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.. What: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.. When: 2026-12-07T09:34:17+00:00. How: Details in the source. Action: See Arabic action below.",
@@ -307,6 +836,7 @@
     "impacted": [],
     "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
     "sources": [
+      "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
     ]
   },
@@ -402,6 +932,24 @@
     "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
     "sources": [
       "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+    ]
+  },
+  {
+    "id": "7eafcaee2b59a1687fe9ceac",
+    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+    "published": "2026-12-07T06:00:00+00:00",
+    "source": "crowdstrike.com",
+    "summary_en": "Who: CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity. What: CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity. When: 2026-12-07T06:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity. ماذا: CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity. متى: 2026-12-07T06:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
+    "sources": [
+      "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/"
     ]
   },
   {
@@ -566,24 +1114,6 @@
     "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
     "sources": [
       "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
-    ]
-  },
-  {
-    "id": "50afcaf81d82fd0a708a85f1",
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "published": "2026-12-05T18:12:30+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S.. What: The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.. When: 2026-12-05T18:12:30+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S.. ماذا: The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.. متى: 2026-12-05T18:12:30+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     ]
   },
   {
@@ -781,12 +1311,12 @@
   },
   {
     "id": "7d247f4a25f946e37300ebfe",
-    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
     "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
     "published": "2026-12-04T20:39:25+00:00",
     "source": "darkreading.com",
-    "summary_en": "Who: Millions of PLCs At Risk From 40 New CODESYS Bugs. What: Millions of PLCs At Risk From 40 New CODESYS Bugs. When: 2026-12-04T20:39:25+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Millions of PLCs At Risk From 40 New CODESYS Bugs. ماذا: Millions of PLCs At Risk From 40 New CODESYS Bugs. متى: 2026-12-04T20:39:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "summary_en": "Who: Millions of PLCs at Risk From 40 New CODESYS Bugs. What: Millions of PLCs at Risk From 40 New CODESYS Bugs. When: 2026-12-04T20:39:25+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Millions of PLCs at Risk From 40 New CODESYS Bugs. ماذا: Millions of PLCs at Risk From 40 New CODESYS Bugs. متى: 2026-12-04T20:39:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "category": "Patch/Update",
     "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "cves": [],
@@ -7647,7 +8177,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide"
     ]
@@ -139197,484 +139727,6 @@
     "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
     "sources": [
       "https://www.crowdstrike.com/en-us/blog/crowdstrike-leads-2026-frost-radar-cloud-runtime-security/"
-    ]
-  },
-  {
-    "id": "22808b7187f0168921372ebf",
-    "title": "Chinese, N. Korean Threat Groups Build on Asia-Pacific Success",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/chinese-korean-threat-groups-asia-pacific-success",
-    "published": "2026-06-11T00:01:00+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Chinese, N. Korean Threat Groups Build on Asia-Pacific Success. What: Chinese, N. Korean Threat Groups Build on Asia-Pacific Success. When: 2026-06-11T00:01:00+00:00. How: North Korea's gross domestic product (GDP) has grown, in part because of the nation's state-sponsored cybercrime groups, which target financial firms and other businesses. Action: See Arabic action below.",
-    "summary_ar": "من: Chinese, N. Korean Threat Groups Build on Asia-Pacific Success. ماذا: Chinese, N. Korean Threat Groups Build on Asia-Pacific Success. متى: 2026-06-11T00:01:00+00:00. كيف: North Korea's gross domestic product (GDP) has grown, in part because of the nation's state-sponsored cybercrime groups, which target financial firms and other businesses.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyberattacks-data-breaches/chinese-korean-threat-groups-asia-pacific-success"
-    ]
-  },
-  {
-    "id": "28927819170eaee0af5a6d17",
-    "title": "Chinese agents caught rebuilding botnets and stirring the pot on AI datacenter debate",
-    "link": "https://www.theregister.com/security/2026/06/11/china-linked-operators-revive-botnet-stir-ai-datacenter-debate/5253873",
-    "published": "2026-06-11T00:00:45+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: “This targeted focus has been observed across a range of sectors, with the US military and associated entities as the most prominent.” While the botnet resurgence poses the most pressing threat, and the security shop recommends all enterprises implement CISA and NCSC guidance for mitigating Volt Typhoon activity and defending against China-nexus covert networks of compromised devices, another report indicates that China’s attempts at influence operations haven’t died down, either.. What: “This targeted focus has been observed across a range of sectors, with the US military and associated entities as the most prominent.” While the botnet resurgence poses the most pressing threat, and the security shop recommends all enterprises implement CISA and NCSC guidance for mitigating Volt Typhoon activity and defending against China-nexus covert networks of compromised devices, another report indicates that China’s attempts at influence operations haven’t died down, either.. When: 2026-06-11T00:00:45+00:00. How: Multiple reports indicate that Chinese operatives continue using every tech tool at their disposal – including American AI – to amass data on and manipulate everyone from security-clearance holders to everyday US citizens. Action: See Arabic action below.",
-    "summary_ar": "من: “This targeted focus has been observed across a range of sectors, with the US military and associated entities as the most prominent.” While the botnet resurgence poses the most pressing threat, and the security shop recommends all enterprises implement CISA and NCSC guidance for mitigating Volt Typhoon activity and defending against China-nexus covert networks of compromised devices, another report indicates that China’s attempts at influence operations haven’t died down, either.. ماذا: “This targeted focus has been observed across a range of sectors, with the US military and associated entities as the most prominent.” While the botnet resurgence poses the most pressing threat, and the security shop recommends all enterprises implement CISA and NCSC guidance for mitigating Volt Typhoon activity and defending against China-nexus covert networks of compromised devices, another report indicates that China’s attempts at influence operations haven’t died down, either.. متى: 2026-06-11T00:00:45+00:00. كيف: Multiple reports indicate that Chinese operatives continue using every tech tool at their disposal – including American AI – to amass data on and manipulate everyone from security-clearance holders to everyday US citizens.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5226078.jpg?imageId=5226078&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/11/china-linked-operators-revive-botnet-stir-ai-datacenter-debate/5253873"
-    ]
-  },
-  {
-    "id": "4a8906e34c790b2730449e73",
-    "title": "Alpine Linux is a crazy-fast distro for your desktop - with just one caveat",
-    "link": "https://www.zdnet.com/article/alpine-linux-crazy-fast-distro-for-your-desktop/",
-    "published": "2026-06-11T00:00:39+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Alpine Linux is a crazy-fast distro for your desktop - with just one caveat. What: Alpine Linux is a crazy-fast distro for your desktop - with just one caveat. When: 2026-06-11T00:00:39+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Alpine Linux is a crazy-fast distro for your desktop - with just one caveat. ماذا: Alpine Linux is a crazy-fast distro for your desktop - with just one caveat. متى: 2026-06-11T00:00:39+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/134f08de3200d9541c0f4a0f4bb2d5582279e339/2026/06/10/ee497585-5034-449a-9a50-c9c2ebfdeec7/alpineherolaptop.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/alpine-linux-crazy-fast-distro-for-your-desktop/"
-    ]
-  },
-  {
-    "id": "eac65fed3dbc71dd9b53a509",
-    "title": "Path traversal flaw in AI dev platform Langflow exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/path-traversal-flaw-in-ai-dev-platform-langflow-exploited-in-attacks/",
-    "published": "2026-06-10T21:23:44+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Path traversal flaw in AI dev platform Langflow exploited in attacks. What: [...] Path traversal flaw in AI dev platform Langflow exploited in attacks. When: 2026-06-10T21:23:44+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Path traversal flaw in AI dev platform Langflow exploited in attacks. ماذا: [...] Path traversal flaw in AI dev platform Langflow exploited in attacks. متى: 2026-06-10T21:23:44+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-5027"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/10/Langflow.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/path-traversal-flaw-in-ai-dev-platform-langflow-exploited-in-attacks/"
-    ]
-  },
-  {
-    "id": "3939d30345aa9a871a99636e",
-    "title": "CISA Rewrites Federal Patching Requirements for AI Threat Era",
-    "link": "https://www.darkreading.com/cyber-risk/cisa-rewrites-federal-patching-requirements-ai-threat-era",
-    "published": "2026-06-10T21:17:12+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: The new directive gives federal agencies three days to fix the most dangerous flaws, while less severe issues can be deferred.. What: The new directive gives federal agencies three days to fix the most dangerous flaws, while less severe issues can be deferred.. When: 2026-06-10T21:17:12+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The new directive gives federal agencies three days to fix the most dangerous flaws, while less severe issues can be deferred.. ماذا: The new directive gives federal agencies three days to fix the most dangerous flaws, while less severe issues can be deferred.. متى: 2026-06-10T21:17:12+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf078d399b77e8beb/6a29cba95f1b730af79d399f/usecyber_DC_Studio_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyber-risk/cisa-rewrites-federal-patching-requirements-ai-threat-era"
-    ]
-  },
-  {
-    "id": "0b43901b3fdb7d998551e3d1",
-    "title": "The ‘Miasma’ worm source code briefly leaked on GitHub",
-    "link": "https://www.bleepingcomputer.com/news/security/the-miasma-worm-source-code-briefly-leaked-on-github/",
-    "published": "2026-06-10T20:27:08+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: The Miasma credential-stealing attack framework, which has recently targeted open-source ecosystems through supply-chain attacks, was briefly open-sourced on GitHub.. What: The ‘Miasma’ worm source code briefly leaked on GitHub. When: 2026-06-10T20:27:08+00:00. How: The Miasma credential-stealing attack framework, which has recently targeted open-source ecosystems through supply-chain attacks, was briefly open-sourced on GitHub. Action: See Arabic action below.",
-    "summary_ar": "من: The Miasma credential-stealing attack framework, which has recently targeted open-source ecosystems through supply-chain attacks, was briefly open-sourced on GitHub.. ماذا: The ‘Miasma’ worm source code briefly leaked on GitHub. متى: 2026-06-10T20:27:08+00:00. كيف: The Miasma credential-stealing attack framework, which has recently targeted open-source ecosystems through supply-chain attacks, was briefly open-sourced on GitHub.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/05/19/box.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/the-miasma-worm-source-code-briefly-leaked-on-github/"
-    ]
-  },
-  {
-    "id": "1202c9d33b8e901dd057cd77",
-    "title": "Bug Bounty Research Triggers ServiceNow Security Alert",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/bug-bounty-research-triggers-servicenow-security-alert",
-    "published": "2026-06-10T20:07:53+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Bug Bounty Research Triggers ServiceNow Security Alert. What: Bug Bounty Research Triggers ServiceNow Security Alert. When: 2026-06-10T20:07:53+00:00. How: Security research inadvertently led organizations to believe they were being breached through their ServiceNow instances. Action: See Arabic action below.",
-    "summary_ar": "من: Bug Bounty Research Triggers ServiceNow Security Alert. ماذا: Bug Bounty Research Triggers ServiceNow Security Alert. متى: 2026-06-10T20:07:53+00:00. كيف: Security research inadvertently led organizations to believe they were being breached through their ServiceNow instances.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt290942caaad1a625/6a29bb178ad5d7051c4e33ad/ServiceNow_Office-JHVEPhoto-Getty-2198127643.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/vulnerabilities-threats/bug-bounty-research-triggers-servicenow-security-alert"
-    ]
-  },
-  {
-    "id": "24fec2e8d7c2e0320de2f135",
-    "title": "GitHub announces npm security changes to tackle supply-chain attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/github-announces-npm-security-changes-to-tackle-supply-chain-attacks/",
-    "published": "2026-06-10T19:41:44+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command.. What: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command.. When: 2026-06-10T19:41:44+00:00. How: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command. Action: See Arabic action below.",
-    "summary_ar": "من: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command.. ماذا: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command.. متى: 2026-06-10T19:41:44+00:00. كيف: GitHub has announced that npm v12, expected next month, will introduce several security-focused changes aimed at blocking supply-chain attacks abusing behaviors triggered by the 'npm install' command.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/10/npm.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/github-announces-npm-security-changes-to-tackle-supply-chain-attacks/"
-    ]
-  },
-  {
-    "id": "6bc0dca2f462a95f77fa4edc",
-    "title": "AI Risk Worries Insurers &amp; Businesses Alike",
-    "link": "https://www.darkreading.com/cyber-risk/ai-risk-worries-insurers-businesses-alike",
-    "published": "2026-06-10T19:34:43+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: AI Risk Worries Insurers &amp; Businesses Alike. What: AI Risk Worries Insurers &amp; Businesses Alike. When: 2026-06-10T19:34:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: AI Risk Worries Insurers &amp; Businesses Alike. ماذا: AI Risk Worries Insurers &amp; Businesses Alike. متى: 2026-06-10T19:34:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6e0ea1e027e86d13/668c59f3ea2a358fd7724488/insurance(1800)_MUNGKHOOD_STUDIO_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyber-risk/ai-risk-worries-insurers-businesses-alike"
-    ]
-  },
-  {
-    "id": "5d313803b0591753fe8be230",
-    "title": "Everything announced at Apple WWDC 2026 - including Siri, iOS 27 dev beta, and more",
-    "link": "https://www.zdnet.com/article/everything-announced-at-apple-wwdc-2026-including-siri-ios-27-dev-beta-and-more/",
-    "published": "2026-06-10T19:19:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: We reported live from Apple Park to cover the company's developer conference.. What: We reported live from Apple Park to cover the company's developer conference.. When: 2026-06-10T19:19:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: We reported live from Apple Park to cover the company's developer conference.. ماذا: We reported live from Apple Park to cover the company's developer conference.. متى: 2026-06-10T19:19:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/0a7df043d4c131376fa140fbb66c4bf3b7cb5d46/2026/06/08/9265f49a-3651-4652-89a1-8f24563f235d/image-20260608-135054-682.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/everything-announced-at-apple-wwdc-2026-including-siri-ios-27-dev-beta-and-more/"
-    ]
-  },
-  {
-    "id": "9fa9bfb391b8761fd7f7f438",
-    "title": "Angry bug hunter with Microsoft beef drops new Windows 0-day",
-    "link": "https://www.theregister.com/security/2026/06/10/nightmare-eclipse-publishes-new-windows-defender-zero-day/5253725",
-    "published": "2026-06-10T18:45:05+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday.. What: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday.. When: 2026-06-10T18:45:05+00:00. How: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday. Action: See Arabic action below.",
-    "summary_ar": "من: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday.. ماذا: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday.. متى: 2026-06-10T18:45:05+00:00. كيف: Nightmare Eclipse, the prolific bug hunter and possibly disgruntled ex-Microsoft employee, disclosed another zero-day vulnerability just hours after Redmond issued a record-breaking number of CVEs and fixes for June Patch Tuesday.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2020-17103",
-      "CVE-2026-45585",
-      "CVE-2026-45586"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5253747.jpg?imageId=5253747&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/10/nightmare-eclipse-publishes-new-windows-defender-zero-day/5253725"
-    ]
-  },
-  {
-    "id": "cbcc57de2841c5d0a463277c",
-    "title": "Oracle PeopleSoft servers hacked in ShinyHunters data theft attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/oracle-peoplesoft-servers-hacked-in-shinyhunters-data-theft-attacks/",
-    "published": "2026-06-10T18:31:57+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Oracle PeopleSoft servers are being targeted in ongoing data theft attacks by the ShinyHunters extortion gang, which claims to have stolen data from over 100 organizations.. What: Oracle PeopleSoft servers hacked in ShinyHunters data theft attacks. When: 2026-06-10T18:31:57+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Oracle PeopleSoft servers are being targeted in ongoing data theft attacks by the ShinyHunters extortion gang, which claims to have stolen data from over 100 organizations.. ماذا: Oracle PeopleSoft servers hacked in ShinyHunters data theft attacks. متى: 2026-06-10T18:31:57+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2025/03/21/Oracle.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/oracle-peoplesoft-servers-hacked-in-shinyhunters-data-theft-attacks/"
-    ]
-  },
-  {
-    "id": "4a0e4aafe27a3d386a0cbb65",
-    "title": "Best early Amazon Prime Day phone deals: Save over 20% on Samsung and Google devices",
-    "link": "https://www.zdnet.com/article/best-early-amazon-prime-day-phone-deals-2026/",
-    "published": "2026-06-10T18:03:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Amazon Prime Day is coming soon, but top phone deals from Samsung, Google, and Motorola are already live.. What: Best early Amazon Prime Day phone deals: Save over 20% on Samsung and Google devices. When: 2026-06-10T18:03:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Amazon Prime Day is coming soon, but top phone deals from Samsung, Google, and Motorola are already live.. ماذا: Best early Amazon Prime Day phone deals: Save over 20% on Samsung and Google devices. متى: 2026-06-10T18:03:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/47461e993bdc184a9bf939f6a59e52818f2b8e64/2026/05/26/b3ff652f-8a2a-4485-a817-2a75f4cb77e9/zdnet-primeday-phones.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/best-early-amazon-prime-day-phone-deals-2026/"
-    ]
-  },
-  {
-    "id": "1a5064a6f3beae8da47201f5",
-    "title": "The best early Amazon Prime Day deals: I found editor-approved tech already on sale",
-    "link": "https://www.zdnet.com/article/best-early-amazon-prime-day-deals-2026/",
-    "published": "2026-06-10T17:52:53+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The best early Amazon Prime Day deals: I found editor-approved tech already on sale. What: The best early Amazon Prime Day deals: I found editor-approved tech already on sale. When: 2026-06-10T17:52:53+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The best early Amazon Prime Day deals: I found editor-approved tech already on sale. ماذا: The best early Amazon Prime Day deals: I found editor-approved tech already on sale. متى: 2026-06-10T17:52:53+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4fe7bcf30a3f303363bad0049ce88e6a2f0bd95e/2026/05/26/2fd5eb5b-46bb-41db-bfb5-d8bbe0e813d7/zdnet-primeday-tech-promo.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/best-early-amazon-prime-day-deals-2026/"
-    ]
-  },
-  {
-    "id": "e05f2e44c09ef3de7e72dfc8",
-    "title": "Will your iPhone support Siri AI? The answer is complicated",
-    "link": "https://www.zdnet.com/article/will-your-iphone-support-siri-ai-the-answer-is-complicated/",
-    "published": "2026-06-10T17:01:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Will your iPhone support Siri AI? The answer is complicated. What: Will your iPhone support Siri AI? The answer is complicated. When: 2026-06-10T17:01:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Will your iPhone support Siri AI? The answer is complicated. ماذا: Will your iPhone support Siri AI? The answer is complicated. متى: 2026-06-10T17:01:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/9c115340c555a5fb0ff37ea61b22734da45b7366/2026/06/10/ec83100c-90e3-4e36-9e99-add67d277385/siri-ai-setting-on-iphone.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/will-your-iphone-support-siri-ai-the-answer-is-complicated/"
-    ]
-  },
-  {
-    "id": "c55f1e5ff8d78fafa2c9d3ca",
-    "title": "Nightmare-Eclipse Drops Yet Another Microsoft Exploit, RoguePlanet",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/nightmare-eclipse-microsoft-exploit-rogueplanet",
-    "published": "2026-06-10T16:31:02+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: The disgruntled researcher released yet another PoC for a Windows Defender bug that allows for system takeover, showing no signs of abandoning their ongoing feud with Microsoft.. What: The disgruntled researcher released yet another PoC for a Windows Defender bug that allows for system takeover, showing no signs of abandoning their ongoing feud with Microsoft.. When: 2026-06-10T16:31:02+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The disgruntled researcher released yet another PoC for a Windows Defender bug that allows for system takeover, showing no signs of abandoning their ongoing feud with Microsoft.. ماذا: The disgruntled researcher released yet another PoC for a Windows Defender bug that allows for system takeover, showing no signs of abandoning their ongoing feud with Microsoft.. متى: 2026-06-10T16:31:02+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd9f04666615ec204/6a2945035f1b736c589d3726/zeroday_Profit_Image_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/vulnerabilities-threats/nightmare-eclipse-microsoft-exploit-rogueplanet"
-    ]
-  },
-  {
-    "id": "93256e38ac69e2832b538607",
-    "title": "I found a free Android app that makes deleting photos as easy as swiping left",
-    "link": "https://www.zdnet.com/article/free-android-app-makes-deleting-photos-easy/",
-    "published": "2026-06-10T16:13:42+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I found a free Android app that makes deleting photos as easy as swiping left. What: I found a free Android app that makes deleting photos as easy as swiping left. When: 2026-06-10T16:13:42+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I found a free Android app that makes deleting photos as easy as swiping left. ماذا: I found a free Android app that makes deleting photos as easy as swiping left. متى: 2026-06-10T16:13:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/84fd2adaec940ae178eb3ee80ffdc5ca328f8e28/2026/06/10/73936280-6a02-46a8-8223-57019584737d/spongehero.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/free-android-app-makes-deleting-photos-easy/"
-    ]
-  },
-  {
-    "id": "a69c621cc171fb6e5f0ca03e",
-    "title": "Amazon just slashed the AirPods Pro 3 price to the lowest we've ever seen",
-    "link": "https://www.zdnet.com/article/airpods-pro-3-early-amazon-prime-day-deal-2026/",
-    "published": "2026-06-10T16:10:43+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The AirPods Pro 3 are the best earbuds for Apple users.. What: Amazon just slashed the AirPods Pro 3 price to the lowest we've ever seen. When: 2026-06-10T16:10:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The AirPods Pro 3 are the best earbuds for Apple users.. ماذا: Amazon just slashed the AirPods Pro 3 price to the lowest we've ever seen. متى: 2026-06-10T16:10:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/3b8d5209a24b7ba349cfcdf3023b042aca1d7d82/2025/09/27/476a91ef-6ebe-452c-98a6-55dcd0233ffd/app3-1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/airpods-pro-3-early-amazon-prime-day-deal-2026/"
-    ]
-  },
-  {
-    "id": "55101572cae65d12ee8bff50",
-    "title": "China-Linked JDY Botnet Expands to 1,500+ Devices for Cyber Reconnaissance",
-    "link": "https://thehackernews.com/2026/06/china-linked-jdy-botnet-expands-to-1500.html",
-    "published": "2026-06-10T16:08:42+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: China-Linked JDY Botnet Expands to 1,500+ Devices for Cyber Reconnaissance. What: Cybersecurity researchers have warned of a \"resurgence and expansion\" of JDY, a covert network associated with China-nexus state-sponsored threat actors.. When: 2026-06-10T16:08:42+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: China-Linked JDY Botnet Expands to 1,500+ Devices for Cyber Reconnaissance. ماذا: Cybersecurity researchers have warned of a \"resurgence and expansion\" of JDY, a covert network associated with China-nexus state-sponsored threat actors.. متى: 2026-06-10T16:08:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQC0_BYMuNpY7re4OHHsytEfC6fW3KsonxN6e2X0Dj03fJoMazI6EZnvPj_hOUZ99yJLq6RrH3ZSCsfDWOB6AgDJVk_1LY5TzgSpP7QFKcI_grjRI7Pm9QGputoI0LM4LH8ZCOAVb_PnzXAs_bMP6n_3u__fPEmxEKVUv5ZZjG5vOJT_fmhvAy551gjCmi/s1600/bot.png",
-    "sources": [
-      "https://thehackernews.com/2026/06/china-linked-jdy-botnet-expands-to-1500.html"
-    ]
-  },
-  {
-    "id": "2334f7fff040c7ae7f321df6",
-    "title": "Fake Software Tutorials on TikTok Spread Vidar Stealer",
-    "link": "https://www.infosecurity-magazine.com/news/fake-software-videos-tiktok-vidar/",
-    "published": "2026-06-10T16:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Fake Software Tutorials on TikTok Spread Vidar Stealer. What: Fake Software Tutorials on TikTok Spread Vidar Stealer. When: 2026-06-10T16:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Fake Software Tutorials on TikTok Spread Vidar Stealer. ماذا: Fake Software Tutorials on TikTok Spread Vidar Stealer. متى: 2026-06-10T16:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/fab8bb11-0cd4-4bd1-a7e6-e91f5858c87f.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/fake-software-videos-tiktok-vidar/"
-    ]
-  },
-  {
-    "id": "a2e71ec9c5b34b1ec5e00eec",
-    "title": "New SilabRAT Trojan Hijacks Sessions to Steal Crypto",
-    "link": "https://www.infosecurity-magazine.com/news/silabrat-trojan-session-hijacking/",
-    "published": "2026-06-10T15:30:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: New SilabRAT Trojan Hijacks Sessions to Steal Crypto. What: New SilabRAT Trojan Hijacks Sessions to Steal Crypto. When: 2026-06-10T15:30:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: New SilabRAT Trojan Hijacks Sessions to Steal Crypto. ماذا: New SilabRAT Trojan Hijacks Sessions to Steal Crypto. متى: 2026-06-10T15:30:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/92554461-62ee-4715-a152-0924b7ca78a9.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/silabrat-trojan-session-hijacking/"
-    ]
-  },
-  {
-    "id": "40d78b3f1a8ebacdd7907b1e",
-    "title": "Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks",
-    "link": "https://www.infosecurity-magazine.com/news/cybersecurity-fails-to-detect/",
-    "published": "2026-06-10T15:30:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks. What: Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks. When: 2026-06-10T15:30:00+00:00. How: Menlo Security research warns that as enterprise applications become increasingly browser based, traditional cybersecurity tools leave them vulnerable to cyber threats Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks Action: See Arabic action below.",
-    "summary_ar": "من: Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks. ماذا: Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks. متى: 2026-06-10T15:30:00+00:00. كيف: Menlo Security research warns that as enterprise applications become increasingly browser based, traditional cybersecurity tools leave them vulnerable to cyber threats Cybersecurity Software Fails to Detect Fifth of Brower-Based Phishing Attacks. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/282dd25e-de8b-47b4-8237-91d1db771b7b.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/cybersecurity-fails-to-detect/"
-    ]
-  },
-  {
-    "id": "20d4179499c569a3de7476aa",
-    "title": "The 8 best early Prime Day headphone deals: Sales on new models I'd upgrade to immediately",
-    "link": "https://www.zdnet.com/article/best-early-prime-day-headphone-deals-2026/",
-    "published": "2026-06-10T15:19:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Prime Day is right around the corner, and I've found the best headphone deals - many of which are recent, flagship releases from Apple, Sony, Bose, and more.. What: The 8 best early Prime Day headphone deals: Sales on new models I'd upgrade to immediately. When: 2026-06-10T15:19:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Prime Day is right around the corner, and I've found the best headphone deals - many of which are recent, flagship releases from Apple, Sony, Bose, and more.. ماذا: The 8 best early Prime Day headphone deals: Sales on new models I'd upgrade to immediately. متى: 2026-06-10T15:19:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/d7239c3f13fa081a972b25211b5dbf0dfa3a78fa/2026/05/26/a38798f1-d00a-4ee9-8fa2-2496ef2bbfa3/zdnet-primeday-headphones.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/best-early-prime-day-headphone-deals-2026/"
-    ]
-  },
-  {
-    "id": "2d6261af0b08e26794c5e890",
-    "title": "Ivanti, Fortinet, and SAP Release Patches for Multiple Critical Vulnerabilities",
-    "link": "https://thehackernews.com/2026/06/ivanti-fortinet-and-sap-release-patches.html",
-    "published": "2026-06-10T15:10:59+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Fortinet, Ivanti, and SAP have released security updates to address multiple critical security vulnerabilities that could result in arbitrary code execution and information disclosure.. What: Fortinet, Ivanti, and SAP have released security updates to address multiple critical security vulnerabilities that could result in arbitrary code execution and information disclosure.. When: 2026-06-10T15:10:59+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Fortinet, Ivanti, and SAP have released security updates to address multiple critical security vulnerabilities that could result in arbitrary code execution and information disclosure.. ماذا: Fortinet, Ivanti, and SAP have released security updates to address multiple critical security vulnerabilities that could result in arbitrary code execution and information disclosure.. متى: 2026-06-10T15:10:59+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-25089"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs2l0GUUy91D4hHU067eYWpRzvSJGcfOkHce2jcVXZGWI9sld0hgaomhoKTc3dYEXEbz05oZQ5mFzo34eXp-wNJ2j_ofUjXjR7ZR5obszwH7bCRRmah9Q9HY3RSDrwrAf8QD162ca7nvxTRELWzcVW8AbbVMpXJfHXtaYEiSxXAw49VpCG8ep33SbGeLSF/s1600/ivanti.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/ivanti-fortinet-and-sap-release-patches.html"
-    ]
-  },
-  {
-    "id": "99d3991fbf109f3c3fd943b9",
-    "title": "Langflow Vulnerability CVE-2026-5027 Exploited for Unauthenticated RCE",
-    "link": "https://thehackernews.com/2026/06/unpatched-langflow-flaw-cve-2026-5027.html",
-    "published": "2026-06-10T15:00:59+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Langflow Vulnerability CVE-2026-5027 Exploited for Unauthenticated RCE. What: \"The 'POST /api/v2/ Langflow Vulnerability CVE-2026-5027 Exploited for Unauthenticated RCE. When: 2026-06-10T15:00:59+00:00. How: A high-severity security flaw in Langflow, an open-source low-code platform to build artificial intelligence (AI) applications, has come under active exploitation in the wild, according to findings from VulnCheck. Action: See Arabic action below.",
-    "summary_ar": "من: Langflow Vulnerability CVE-2026-5027 Exploited for Unauthenticated RCE. ماذا: \"The 'POST /api/v2/ Langflow Vulnerability CVE-2026-5027 Exploited for Unauthenticated RCE. متى: 2026-06-10T15:00:59+00:00. كيف: A high-severity security flaw in Langflow, an open-source low-code platform to build artificial intelligence (AI) applications, has come under active exploitation in the wild, according to findings from VulnCheck.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-5027"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidDfz-Q5s2ON-nc6gW-4Lgw1yMocr3YiLP82vXcoWHcs6-_ICHWHZsciCnM2aU4kBZ2yyCJ622deCwKAXZdOFVyIoG41JC7SHyXIG6soj-RrFySsKHp2N51PpbGb7LxJWXvqOXE6GTap75h_QIjH78l0Ys__M_4EtgxMgymWgCS1vfdmWmwgpkW1TIq61I/s1600/lang.png",
-    "sources": [
-      "https://thehackernews.com/2026/06/unpatched-langflow-flaw-cve-2026-5027.html"
-    ]
-  },
-  {
-    "id": "96fd571c06ae9cfc14695c21",
-    "title": "China-linked JDY botnet expands targeting of U.S. military networks",
-    "link": "https://www.bleepingcomputer.com/news/security/china-linked-jdy-botnet-expands-targeting-of-us-military-networks/",
-    "published": "2026-06-10T15:00:00+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: China-linked JDY botnet expands targeting of U.S. military networks. What: China-linked JDY botnet expands targeting of U.S. military networks. When: 2026-06-10T15:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: China-linked JDY botnet expands targeting of U.S. military networks. ماذا: China-linked JDY botnet expands targeting of U.S. military networks. متى: 2026-06-10T15:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2025/03/05/chinese-hacker-flag.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/china-linked-jdy-botnet-expands-targeting-of-us-military-networks/"
     ]
   }
 ]
