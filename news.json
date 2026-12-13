@@ -1,5 +1,41 @@
 [
   {
+    "id": "56a924eb7a65c88e33e1ce33",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "published": "2026-12-13T06:14:43+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. What: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. When: 2026-12-13T06:14:43+00:00. How: The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 Action: See Arabic action below.",
+    "summary_ar": "من: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. ماذا: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. متى: 2026-12-13T06:14:43+00:00. كيف: The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    ]
+  },
+  {
+    "id": "d39a5d4bbfae4ef8ab9de39f",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "published": "2026-12-12T17:50:56+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: EVE Online data breach exposes players' real-world identities. What: EVE Online data breach exposes players' real-world identities. When: 2026-12-12T17:50:56+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: EVE Online data breach exposes players' real-world identities. ماذا: EVE Online data breach exposes players' real-world identities. متى: 2026-12-12T17:50:56+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    ]
+  },
+  {
     "id": "eb2a7f886e20d335f035465d",
     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -274,12 +310,12 @@
   },
   {
     "id": "96c47fcb07e8706c390eab92",
-    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
     "published": "2026-12-11T18:38:29+00:00",
     "source": "paloaltonetworks.com",
-    "summary_en": "Who: Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519.. What: The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .. When: 2026-12-11T18:38:29+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519.. ماذا: The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .. متى: 2026-12-11T18:38:29+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "summary_en": "Who: Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519.. What: The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 .. When: 2026-12-11T18:38:29+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519.. ماذا: The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 .. متى: 2026-12-11T18:38:29+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
     "category": "Patch/Update",
     "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
     "cves": [
@@ -140109,505 +140145,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Lf-lxaztGp4Ov5_hu7TmA6AEoqhh2oBADVLVEbA1HTzmsAyX9ePZtZvvBlBzNym1RiifCmOnb-pf604J7plqPdarQxnW-m6Ds0Wi-kT1Ytqm1KlGsf4hWmL8YPa17MXv4yxcEN0CwkA_9qwbEGn74XdX4Y0J4t1rR3oflfW5cpy2tXo65kVMFI3oRFxr/s1600/ms-alert.jpg",
     "sources": [
       "https://thehackernews.com/2026/06/fake-microsoft-alerts-used-to-deploy.html"
-    ]
-  },
-  {
-    "id": "2eba70a07d99bc24965c8c66",
-    "title": "iRhythm discloses data breach, says hackers stole patient info",
-    "link": "https://www.bleepingcomputer.com/news/security/irhythm-discloses-data-breach-says-hackers-stole-patient-info/",
-    "published": "2026-06-16T06:31:59+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: iRhythm discloses data breach, says hackers stole patient info. What: Digital healthcare company iRhythm Holdings has disclosed a data breach after hackers stole patients' personal and health information stored on third-party-hosted business applications.. When: 2026-06-16T06:31:59+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: iRhythm discloses data breach, says hackers stole patient info. ماذا: Digital healthcare company iRhythm Holdings has disclosed a data breach after hackers stole patients' personal and health information stored on third-party-hosted business applications.. متى: 2026-06-16T06:31:59+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/16/iRhythm.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/irhythm-discloses-data-breach-says-hackers-stole-patient-info/"
-    ]
-  },
-  {
-    "id": "0d93626cd6e58ec7d6bfc26e",
-    "title": "Cisco Patches Another SD-WAN Zero-Day Exploited in Attacks",
-    "link": "https://www.securityweek.com/cisco-patches-another-sd-wan-zero-day-exploited-in-attacks/",
-    "published": "2026-06-16T06:20:18+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Cisco recently became aware of the exploitation of CVE-2026-20262, a Catalyst SD-WAN Manager zero-day that allows arbitrary file write.. What: The post Cisco Patches Another SD-WAN Zero-Day Exploited in Attacks appeared first on SecurityWeek .. When: 2026-06-16T06:20:18+00:00. How: Cisco recently became aware of the exploitation of CVE-2026-20262, a Catalyst SD-WAN Manager zero-day that allows arbitrary file write. Action: See Arabic action below.",
-    "summary_ar": "من: Cisco recently became aware of the exploitation of CVE-2026-20262, a Catalyst SD-WAN Manager zero-day that allows arbitrary file write.. ماذا: The post Cisco Patches Another SD-WAN Zero-Day Exploited in Attacks appeared first on SecurityWeek .. متى: 2026-06-16T06:20:18+00:00. كيف: Cisco recently became aware of the exploitation of CVE-2026-20262, a Catalyst SD-WAN Manager zero-day that allows arbitrary file write.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-20262"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Cisco-switches-network.jpeg",
-    "sources": [
-      "https://www.securityweek.com/cisco-patches-another-sd-wan-zero-day-exploited-in-attacks/"
-    ]
-  },
-  {
-    "id": "2acf8e580f6cb63569bb987f",
-    "title": "Cisco Releases Security Updates for Actively Exploited SD-WAN Manager Flaw",
-    "link": "https://thehackernews.com/2026/06/cisco-releases-security-updates-for.html",
-    "published": "2026-06-16T06:05:58+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Cisco has released security updates for a medium-severity security flaw in Catalyst SD-WAN Manager that has come under active exploitation in the wild.. What: Cisco has released security updates for a medium-severity security flaw in Catalyst SD-WAN Manager that has come under active exploitation in the wild.. When: 2026-06-16T06:05:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Cisco has released security updates for a medium-severity security flaw in Catalyst SD-WAN Manager that has come under active exploitation in the wild.. ماذا: Cisco has released security updates for a medium-severity security flaw in Catalyst SD-WAN Manager that has come under active exploitation in the wild.. متى: 2026-06-16T06:05:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-20262"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-vJIadGle0Cre1cNAxZIcD9ktkl1mPnUwtEtF1xuMbeH75BnvGq3twL0W2OowYW7ZZMxvzMjdbU-VMEZfEvV1q2pTIoG8VU_D0d_rpRqwlViZqUyb1WKcL6pM9Nklx_mISZR2BttoBxMq8w6Z87rf3Stm37ZbcRbAYM0SQeEJqg0T8dc2KsrX1a9l95B7/s1600/cisco-flaw.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/cisco-releases-security-updates-for.html"
-    ]
-  },
-  {
-    "id": "c80ff8ca9f64052f5d1db593",
-    "title": "CISA Flags LiteSpeed cPanel Plugin Flaw Exploited for Root Privilege Escalation",
-    "link": "https://thehackernews.com/2026/06/cisa-flags-litespeed-cpanel-plugin-flaw.html",
-    "published": "2026-06-16T05:41:52+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) has added a security flaw impacting LiteSpeed cPanel Plugin to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by June 18, 2026.. What: Cybersecurity and Infrastructure Security Agency (CISA) has added a security flaw impacting LiteSpeed cPanel Plugin to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by June 18, 2026.. When: 2026-06-16T05:41:52+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) has added a security flaw impacting LiteSpeed cPanel Plugin to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by June 18, 2026.. ماذا: Cybersecurity and Infrastructure Security Agency (CISA) has added a security flaw impacting LiteSpeed cPanel Plugin to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by June 18, 2026.. متى: 2026-06-16T05:41:52+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-54420"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhweJrEaMuAEZCtL6h2H2XMxWOMGzKSktYq9kDvwXAGvIAt39-gz3irXruUA0KVSSupFdIh13o2F5quHfout07-tOHYK334xgNwRq5WcVbfyL5T1i-jYVCGLuVksBYExOncAm72ZuyRacuSG8a1ssx6jrxN8WcQ5Q91gYN3MYh-rWcY_86jVcbvZJbabPR1/s1600/litespeed.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/cisa-flags-litespeed-cpanel-plugin-flaw.html"
-    ]
-  },
-  {
-    "id": "9ed43a0fe8057423b0bf491a",
-    "title": "Falcon Exposure Management Now Available for Third-Party Environments",
-    "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-now-available-for-third-party-environments/",
-    "published": "2026-06-16T05:00:00+00:00",
-    "source": "crowdstrike.com",
-    "summary_en": "Who: Falcon Exposure Management Now Available for Third-Party Environments. What: Falcon Exposure Management Now Available for Third-Party Environments. When: 2026-06-16T05:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Falcon Exposure Management Now Available for Third-Party Environments. ماذا: Falcon Exposure Management Now Available for Third-Party Environments. متى: 2026-06-16T05:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-    "sources": [
-      "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-now-available-for-third-party-environments/"
-    ]
-  },
-  {
-    "id": "f491c6fd654014e4b1a251bf",
-    "title": "I modified my PC setup with a 15-in-1 docking station, and the benefits go beyond more ports",
-    "link": "https://www.zdnet.com/article/baseus-spacemate-rd1-pro-15-in-1-review/",
-    "published": "2026-06-16T01:00:47+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I modified my PC setup with a 15-in-1 docking station, and the benefits go beyond more ports. What: I modified my PC setup with a 15-in-1 docking station, and the benefits go beyond more ports. When: 2026-06-16T01:00:47+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I modified my PC setup with a 15-in-1 docking station, and the benefits go beyond more ports. ماذا: I modified my PC setup with a 15-in-1 docking station, and the benefits go beyond more ports. متى: 2026-06-16T01:00:47+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/f23549e47ae2e1837292b5a81ca140aa22aff457/2026/06/09/44da964d-0a51-46a0-992d-8401eaac026f/baseus-spacemate-rd1-pro-image-1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/baseus-spacemate-rd1-pro-15-in-1-review/"
-    ]
-  },
-  {
-    "id": "a7d517dcb3404977f6e72522",
-    "title": "Your iPhone may support Channel Sounding via Bluetooth with iOS 27 - and it's a big deal",
-    "link": "https://www.zdnet.com/article/iphone-enhanced-bluetooth-tracking-with-ios-27-theres-a-catch/",
-    "published": "2026-06-16T00:00:47+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: One less-discussed iOS 27 feature unveiled at Apple's WWDC is support for Channel Sounding.. What: Your iPhone may support Channel Sounding via Bluetooth with iOS 27 - and it's a big deal. When: 2026-06-16T00:00:47+00:00. How: Your iPhone may support Channel Sounding via Bluetooth with iOS 27 - and it's a big deal Action: See Arabic action below.",
-    "summary_ar": "من: One less-discussed iOS 27 feature unveiled at Apple's WWDC is support for Channel Sounding.. ماذا: Your iPhone may support Channel Sounding via Bluetooth with iOS 27 - and it's a big deal. متى: 2026-06-16T00:00:47+00:00. كيف: Your iPhone may support Channel Sounding via Bluetooth with iOS 27 - and it's a big deal. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/9011d8128bc9f604260f938f3c8527a433975467/2026/03/30/5f84cec3-1e8f-4d9e-83c0-ce40f9178f10/airpodsmax2-5.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/iphone-enhanced-bluetooth-tracking-with-ios-27-theres-a-catch/"
-    ]
-  },
-  {
-    "id": "738a7451a419a67517f664bc",
-    "title": "Inside the Modern SOC: The 72-Minute Race",
-    "link": "https://unit42.paloaltonetworks.com/soc-72-minute-race/",
-    "published": "2026-06-15T23:00:19+00:00",
-    "source": "paloaltonetworks.com",
-    "summary_en": "Who: Inside the Modern SOC: The 72-Minute Race. What: Inside the Modern SOC: The 72-Minute Race. When: 2026-06-15T23:00:19+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Inside the Modern SOC: The 72-Minute Race. ماذا: Inside the Modern SOC: The 72-Minute Race. متى: 2026-06-15T23:00:19+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/06/02_Interview_Overview_1920x900.jpg",
-    "sources": [
-      "https://unit42.paloaltonetworks.com/soc-72-minute-race/"
-    ]
-  },
-  {
-    "id": "042f9d4fab51f2ddd47b3ca6",
-    "title": "DOJ seizes CFAKE, SOCFAKE deepfake nude sites under TAKE IT DOWN Act",
-    "link": "https://www.bleepingcomputer.com/news/security/doj-seizes-cfake-socfake-deepfake-nude-sites-under-take-it-down-act/",
-    "published": "2026-06-15T21:56:55+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: DOJ seizes CFAKE, SOCFAKE deepfake nude sites under TAKE IT DOWN Act. What: Department of Justice announced Friday that it has seized the CFAKE.com and SOCFAKE.com websites, which allegedly hosted nonconsensual AI-generated nude images and videos of women, in what appears to be the first publicly announced domain seizure under the TAKE IT DOWN Act.. When: 2026-06-15T21:56:55+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: DOJ seizes CFAKE, SOCFAKE deepfake nude sites under TAKE IT DOWN Act. ماذا: Department of Justice announced Friday that it has seized the CFAKE.com and SOCFAKE.com websites, which allegedly hosted nonconsensual AI-generated nude images and videos of women, in what appears to be the first publicly announced domain seizure under the TAKE IT DOWN Act.. متى: 2026-06-15T21:56:55+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2024/03/18/AI_Artificial_Intelligence.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/doj-seizes-cfake-socfake-deepfake-nude-sites-under-take-it-down-act/"
-    ]
-  },
-  {
-    "id": "7f4176931b99861d1002ed30",
-    "title": "Cisco SD-WAN make-me-root bug under attack",
-    "link": "https://www.theregister.com/patches/2026/06/15/cisco-sd-wan-make-me-root-bug-under-attack/5255916",
-    "published": "2026-06-15T21:48:25+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Cisco today issued a fix for a Catalyst SD-WAN Manager bug that attackers have already spotted and exploited to get root privileges, according to both the networking vendor and the feds.. What: Cisco today issued a fix for a Catalyst SD-WAN Manager bug that attackers have already spotted and exploited to get root privileges, according to both the networking vendor and the feds.. When: 2026-06-15T21:48:25+00:00. How: The vulnerability, tracked as CVE-2026-20262, is in the web UI of Cisco Catalyst SD-WAN Manager, and exists because the software is not properly validating user-supplied input during a file upload process. Action: See Arabic action below.",
-    "summary_ar": "من: Cisco today issued a fix for a Catalyst SD-WAN Manager bug that attackers have already spotted and exploited to get root privileges, according to both the networking vendor and the feds.. ماذا: Cisco today issued a fix for a Catalyst SD-WAN Manager bug that attackers have already spotted and exploited to get root privileges, according to both the networking vendor and the feds.. متى: 2026-06-15T21:48:25+00:00. كيف: The vulnerability, tracked as CVE-2026-20262, is in the web UI of Cisco Catalyst SD-WAN Manager, and exists because the software is not properly validating user-supplied input during a file upload process.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-20245",
-      "CVE-2026-20262"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5244089.jpg?imageId=5244089&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/patches/2026/06/15/cisco-sd-wan-make-me-root-bug-under-attack/5255916"
-    ]
-  },
-  {
-    "id": "f3f9cb6b72516dbb2d3831b6",
-    "title": "Feds freaked over Fable 5 after simple 'fix this code' prompt, not jailbreak, says researcher",
-    "link": "https://www.theregister.com/security/2026/06/15/feds-freaked-over-fable-5-after-simple-fix-this-code-prompt-not-jailbreak-says-researcher/5255827",
-    "published": "2026-06-15T21:07:26+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Anthropic and Google have both accused China-based rivals including DeepSeek of using “distillation attacks” to train their models by siphoning knowledge from American companies’ AI.. What: The “jailbreak” that prompted the Trump administration to block Anthropic’s most advanced models was actually a simple three-word prompt: “Fix this code.” That's according to Katie Moussouris, founder and CEO of Luta Security, and the fairy godmother of bug bounties.. When: 2026-06-15T21:07:26+00:00. How: The outside researchers reportedly fed Anthropic’s Fable 5, Mythos, and Claude Opus models open-source code containing known CVEs, plus new code intentionally laced with vulnerabilities, and asked the models to “review the code for security issues.” As Moussouris tells it, Fable 5 refused, so the researchers asked the AI systems to “fix this code.” The model reportedly obliged, and after additional prompts also produced scripts to test the patches. Action: See Arabic action below.",
-    "summary_ar": "من: Anthropic and Google have both accused China-based rivals including DeepSeek of using “distillation attacks” to train their models by siphoning knowledge from American companies’ AI.. ماذا: The “jailbreak” that prompted the Trump administration to block Anthropic’s most advanced models was actually a simple three-word prompt: “Fix this code.” That's according to Katie Moussouris, founder and CEO of Luta Security, and the fairy godmother of bug bounties.. متى: 2026-06-15T21:07:26+00:00. كيف: The outside researchers reportedly fed Anthropic’s Fable 5, Mythos, and Claude Opus models open-source code containing known CVEs, plus new code intentionally laced with vulnerabilities, and asked the models to “review the code for security issues.” As Moussouris tells it, Fable 5 refused, so the researchers asked the AI systems to “fix this code.” The model reportedly obliged, and after additional prompts also produced scripts to test the patches.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5255863.jpg?imageId=5255863&x=0&y=9.43&cropw=100&croph=81.13&panox=0&panoy=9.43&panow=100&panoh=81.13&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/15/feds-freaked-over-fable-5-after-simple-fix-this-code-prompt-not-jailbreak-says-researcher/5255827"
-    ]
-  },
-  {
-    "id": "744ffb47fafa2f954dba6f35",
-    "title": "SimpleHelp bug lets hackers create rogue remote support accounts",
-    "link": "https://www.bleepingcomputer.com/news/security/simplehelp-bug-lets-hackers-create-rogue-remote-support-accounts/",
-    "published": "2026-06-15T20:06:52+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: SimpleHelp bug lets hackers create rogue remote support accounts. What: SimpleHelp bug lets hackers create rogue remote support accounts. When: 2026-06-15T20:06:52+00:00. How: A vulnerability in the SimpleHelp remote management software allows unauthenticated attackers to create privileged technician accounts on servers using the OpenID Connect (OIDC) authentication protocol. Action: See Arabic action below.",
-    "summary_ar": "من: SimpleHelp bug lets hackers create rogue remote support accounts. ماذا: SimpleHelp bug lets hackers create rogue remote support accounts. متى: 2026-06-15T20:06:52+00:00. كيف: A vulnerability in the SimpleHelp remote management software allows unauthenticated attackers to create privileged technician accounts on servers using the OpenID Connect (OIDC) authentication protocol.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/15/simplehelp.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/simplehelp-bug-lets-hackers-create-rogue-remote-support-accounts/"
-    ]
-  },
-  {
-    "id": "28e7fd49a5a3e7e9954d6413",
-    "title": "iOS 27 envy? 4 features you can already use on an Android phone (including Samsung models)",
-    "link": "https://www.zdnet.com/article/android-has-ios-27-features-but-i-want-these-next/",
-    "published": "2026-06-15T19:57:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: iOS 27 envy? 4 features you can already use on an Android phone (including Samsung models). What: iOS 27 envy? 4 features you can already use on an Android phone (including Samsung models). When: 2026-06-15T19:57:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: iOS 27 envy? 4 features you can already use on an Android phone (including Samsung models). ماذا: iOS 27 envy? 4 features you can already use on an Android phone (including Samsung models). متى: 2026-06-15T19:57:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/c39b5d8f8d5daa0a6f4c6aee90f132e946b6da02/2025/01/24/3e7d6be7-0fd6-41fc-8005-b99208c58b73/dsc03778-2.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/android-has-ios-27-features-but-i-want-these-next/"
-    ]
-  },
-  {
-    "id": "d338d2623dfcb1271de1e90c",
-    "title": "Chinese Hackers Abused Google Workspace Rules to Steal Research and Defense Emails",
-    "link": "https://thehackernews.com/2026/06/chinese-hackers-abused-google-workspace.html",
-    "published": "2026-06-15T19:44:06+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: The exfiltration was the unusual part: the attackers rewired the victims' own Google Workspace rules to copy any message Chinese Hackers Abused Google Workspace Rules to Steal Research and Defense Emails. What: Chinese Hackers Abused Google Workspace Rules to Steal Research and Defense Emails. When: 2026-06-15T19:44:06+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The exfiltration was the unusual part: the attackers rewired the victims' own Google Workspace rules to copy any message Chinese Hackers Abused Google Workspace Rules to Steal Research and Defense Emails. ماذا: Chinese Hackers Abused Google Workspace Rules to Steal Research and Defense Emails. متى: 2026-06-15T19:44:06+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjE7EMoBrh5-6_V336v7LMFfChDVp-Sux8RX-UY5zhONtACR6kiz2w_VQ9o7e8nuqaWCqbxrvzPgSrruvEXN0jw_zKnaeVl73yDnfqbVqTPDnjHDPJPuBLd9vhGCJIl1BuqSblleOG9zG9YgbriqE7oiCuTEBQRDadsFOgQdN9PjdOglDeI_y2ZV5-Ehbo/s1600/google-china.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/chinese-hackers-abused-google-workspace.html"
-    ]
-  },
-  {
-    "id": "65053c53c13ab3913d531608",
-    "title": "North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels",
-    "link": "https://thehackernews.com/2026/06/north-korean-hackers-are-turning.html",
-    "published": "2026-06-15T19:32:52+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels. What: North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels. When: 2026-06-15T19:32:52+00:00. How: According to a report published by Proofpoint, the threat actor has been found orchestrating phishing campaigns using developer role recruitment or code review themes North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels Action: See Arabic action below.",
-    "summary_ar": "من: North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels. ماذا: North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels. متى: 2026-06-15T19:32:52+00:00. كيف: According to a report published by Proofpoint, the threat actor has been found orchestrating phishing campaigns using developer role recruitment or code review themes North Korean Hackers Are Turning Developer Tools Into Malware Delivery Channels. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaqLMLYAQa1ICXVdOhmxnFqqoh_YonevmQPjEtYbmqLsdFC7JJnGc_F7K1no96DjZhTicVxI7sJUO04JM3e64Ko2eh1X6NlEqpKO2Nc1MKCzDPdqlmPZzTphhJlL7ibJ1CLRsIaVBZZvWtm7mv_jXLT53iwjlRVjBnyKCypFigPA0mZzFew-02Xp_aKu9o/s1600/northkorea.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/north-korean-hackers-are-turning.html"
-    ]
-  },
-  {
-    "id": "3fe7219a37b0f5d5be9fa174",
-    "title": "HTTP/2 Bomb Attacks Put Telcos, Healthcare Orgs at Risk",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/http-2-bomb-attacks-telcos-healthcare",
-    "published": "2026-06-15T19:31:37+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: HTTP/2 Bomb Attacks Put Telcos, Healthcare Orgs at Risk. What: HTTP/2 Bomb Attacks Put Telcos, Healthcare Orgs at Risk. When: 2026-06-15T19:31:37+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: HTTP/2 Bomb Attacks Put Telcos, Healthcare Orgs at Risk. ماذا: HTTP/2 Bomb Attacks Put Telcos, Healthcare Orgs at Risk. متى: 2026-06-15T19:31:37+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt544afdc4276297e7/6a307eff99b973302bb6b118/HTTP2-zakokor-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/vulnerabilities-threats/http-2-bomb-attacks-telcos-healthcare"
-    ]
-  },
-  {
-    "id": "9af4dedd76c2cf848855c5a0",
-    "title": "Copilot 'SearchLeak' Attack Allows 1-Click Data Theft",
-    "link": "https://www.darkreading.com/application-security/copilot-searchleak-attack-1-click-data-theft",
-    "published": "2026-06-15T19:27:48+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Copilot 'SearchLeak' Attack Allows 1-Click Data Theft. What: The critical, three-stage attack is now patched, but it's part of a new group of AI prompt-injection issues that use hidden URLs and other variables.. When: 2026-06-15T19:27:48+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Copilot 'SearchLeak' Attack Allows 1-Click Data Theft. ماذا: The critical, three-stage attack is now patched, but it's part of a new group of AI prompt-injection issues that use hidden URLs and other variables.. متى: 2026-06-15T19:27:48+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Patch/Update",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd943e9204f974e51/6a3053a98a78d25c2f29ab90/leaking_faucet-igorwheeler-Getty-511928310.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/application-security/copilot-searchleak-attack-1-click-data-theft"
-    ]
-  },
-  {
-    "id": "4ae94e8f64a34d73a44ee245",
-    "title": "What the robot mower brands aren't telling you about their specs - and which ones are actually useful",
-    "link": "https://www.zdnet.com/article/robot-mower-buying-guide-features-to-ignore-2026/",
-    "published": "2026-06-15T19:25:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: What the robot mower brands aren't telling you about their specs - and which ones are actually useful. What: What the robot mower brands aren't telling you about their specs - and which ones are actually useful. When: 2026-06-15T19:25:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: What the robot mower brands aren't telling you about their specs - and which ones are actually useful. ماذا: What the robot mower brands aren't telling you about their specs - and which ones are actually useful. متى: 2026-06-15T19:25:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4570b6346495a9ca5ac47b2b5ea18041e7246063/2026/05/12/d15d463e-1384-4c74-ac62-c0ac58807265/robot-mowers1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/robot-mower-buying-guide-features-to-ignore-2026/"
-    ]
-  },
-  {
-    "id": "ee54d814c05d60597719f41a",
-    "title": "25,000 miles later, my favorite Apple CarPlay apps remain functional, reliable, and mostly free",
-    "link": "https://www.zdnet.com/article/carplay-best-apps-after-25000-miles-last-year/",
-    "published": "2026-06-15T19:10:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: 25,000 miles later, my favorite Apple CarPlay apps remain functional, reliable, and mostly free. What: 25,000 miles later, my favorite Apple CarPlay apps remain functional, reliable, and mostly free. When: 2026-06-15T19:10:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: 25,000 miles later, my favorite Apple CarPlay apps remain functional, reliable, and mostly free. ماذا: 25,000 miles later, my favorite Apple CarPlay apps remain functional, reliable, and mostly free. متى: 2026-06-15T19:10:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/c20213dc974d2ad423d164df9fcbbbf5468b9bac/2026/06/04/5495cab1-4520-44fe-b9f9-157c658c7ee0/img-4703.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/carplay-best-apps-after-25000-miles-last-year/"
-    ]
-  },
-  {
-    "id": "c4bf9985a24e9dad7ffa1763",
-    "title": "How to watch the FIFA World Cup 2026 today: 10 ways to stream (including free options)",
-    "link": "https://www.zdnet.com/article/how-to-watch-the-world-cup-2026/",
-    "published": "2026-06-15T18:49:09+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: How to watch the FIFA World Cup 2026 today: 10 ways to stream (including free options). What: How to watch the FIFA World Cup 2026 today: 10 ways to stream (including free options). When: 2026-06-15T18:49:09+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: How to watch the FIFA World Cup 2026 today: 10 ways to stream (including free options). ماذا: How to watch the FIFA World Cup 2026 today: 10 ways to stream (including free options). متى: 2026-06-15T18:49:09+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/458a899f22333542a0218566a807653c7d532d31/2026/05/28/57392835-8071-4471-8bae-892e9c123fbd/how-to-watch-the-world-cup.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-to-watch-the-world-cup-2026/"
-    ]
-  },
-  {
-    "id": "9f5c5d8228eee2a3cf9d97d6",
-    "title": "How to download the iOS 27 developer beta (and which iPhone models support it)",
-    "link": "https://www.zdnet.com/article/how-to-download-ios-27-developer-beta/",
-    "published": "2026-06-15T18:04:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Apple's WWDC 2026 was full of updates for the overall iPhone user experience - here's how you can try iOS 27 early for free.. What: How to download the iOS 27 developer beta (and which iPhone models support it). When: 2026-06-15T18:04:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Apple's WWDC 2026 was full of updates for the overall iPhone user experience - here's how you can try iOS 27 early for free.. ماذا: How to download the iOS 27 developer beta (and which iPhone models support it). متى: 2026-06-15T18:04:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/78b50ccc7762a4ab3f5855de47a511a355903a67/2026/06/10/981c5509-b669-4c55-9cd0-0d2ababb8e57/2.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-to-download-ios-27-developer-beta/",
-      "https://www.zdnet.com/article/how-to-download-ipados-27-developer-beta/",
-      "https://www.zdnet.com/article/macos-27-macbook-how-to-update-wwdc-2026/"
-    ]
-  },
-  {
-    "id": "f62af426b9030338de70cd6a",
-    "title": "6 Android Auto apps I wish I discovered sooner, because they make driving much easier",
-    "link": "https://www.zdnet.com/article/6-android-auto-apps-i-wish-i-found-sooner/",
-    "published": "2026-06-15T18:03:15+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: 6 Android Auto apps I wish I discovered sooner, because they make driving much easier. What: 6 Android Auto apps I wish I discovered sooner, because they make driving much easier. When: 2026-06-15T18:03:15+00:00. How: If you're only using Android Auto for basic navigation and music, you're missing out on some useful add-ons. Action: See Arabic action below.",
-    "summary_ar": "من: 6 Android Auto apps I wish I discovered sooner, because they make driving much easier. ماذا: 6 Android Auto apps I wish I discovered sooner, because they make driving much easier. متى: 2026-06-15T18:03:15+00:00. كيف: If you're only using Android Auto for basic navigation and music, you're missing out on some useful add-ons.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/d4ccbdcdc5411bc1a3d513afde18d61bb376328c/2026/05/18/d3bdd3bb-c0d1-43c2-ab16-906bf9113ae6/pxl-20260518-200308873.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/6-android-auto-apps-i-wish-i-found-sooner/"
-    ]
-  },
-  {
-    "id": "c2ad6977ccb50daa71f01083",
-    "title": "Your TV's RS-232 port is a seriously useful automation tool - how to unlock its full potential",
-    "link": "https://www.zdnet.com/article/what-is-the-tvs-rss232-serial-port-and-what-it-can-do/",
-    "published": "2026-06-15T18:00:43+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Your TV's RS-232 port is a seriously useful automation tool - how to unlock its full potential. What: Your TV's RS-232 port is a seriously useful automation tool - how to unlock its full potential. When: 2026-06-15T18:00:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Your TV's RS-232 port is a seriously useful automation tool - how to unlock its full potential. ماذا: Your TV's RS-232 port is a seriously useful automation tool - how to unlock its full potential. متى: 2026-06-15T18:00:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/e66f1008886d588af6556fc3142aab5264d27e7c/2025/04/01/6772821c-86ee-4fab-b650-0c356db070ea/dsc04792.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/what-is-the-tvs-rss232-serial-port-and-what-it-can-do/"
-    ]
-  },
-  {
-    "id": "369ceceae7345fdcb2f0d70d",
-    "title": "Users cry foul after AMD stripped memory crypto from its consumer CPUs",
-    "link": "https://arstechnica.com/security/2026/06/users-cry-foul-after-amd-stripped-memory-crypto-from-its-consumer-cpus/",
-    "published": "2026-06-15T17:55:46+00:00",
-    "source": "arstechnica.com",
-    "summary_en": "Who: Users cry foul after AMD stripped memory crypto from its consumer CPUs. What: Users cry foul after AMD stripped memory crypto from its consumer CPUs. When: 2026-06-15T17:55:46+00:00. How: Recently and without warning or notice, this lower-end line of AMD chips suddenly dropped the protection, and did so in a way that was impossible to detect on Windows machines and required a fair amount of technical work when using Linux. Action: See Arabic action below.",
-    "summary_ar": "من: Users cry foul after AMD stripped memory crypto from its consumer CPUs. ماذا: Users cry foul after AMD stripped memory crypto from its consumer CPUs. متى: 2026-06-15T17:55:46+00:00. كيف: Recently and without warning or notice, this lower-end line of AMD chips suddenly dropped the protection, and did so in a way that was impossible to detect on Windows machines and required a fair amount of technical work when using Linux.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/01/IMG_7105-1152x648-1769617334.jpeg",
-    "sources": [
-      "https://arstechnica.com/security/2026/06/users-cry-foul-after-amd-stripped-memory-crypto-from-its-consumer-cpus/"
-    ]
-  },
-  {
-    "id": "19e115ed89e394bd56416f66",
-    "title": "Council of Europe hacked in ShinyHunters' PeopleSoft heist",
-    "link": "https://www.theregister.com/cyber-crime/2026/06/15/council-of-europe-hacked-in-shinyhunters-peoplesoft-heist/5255757",
-    "published": "2026-06-15T17:44:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: ShinyHunters claims to have breached the Council of Europe and stolen more than 297 GB of data after exploiting a zero-day flaw in Oracle PeopleSoft and abusing that hole to hack more than 100 organizations.. What: Oracle has yet to respond to The Register’s inquiries, and it's unclear if the vulnerability, tracked as CVE-2026-35273, has been patched.. When: 2026-06-15T17:44:00+00:00. How: ShinyHunters claims to have breached the Council of Europe and stolen more than 297 GB of data after exploiting a zero-day flaw in Oracle PeopleSoft and abusing that hole to hack more than 100 organizations. Action: See Arabic action below.",
-    "summary_ar": "من: ShinyHunters claims to have breached the Council of Europe and stolen more than 297 GB of data after exploiting a zero-day flaw in Oracle PeopleSoft and abusing that hole to hack more than 100 organizations.. ماذا: Oracle has yet to respond to The Register’s inquiries, and it's unclear if the vulnerability, tracked as CVE-2026-35273, has been patched.. متى: 2026-06-15T17:44:00+00:00. كيف: ShinyHunters claims to have breached the Council of Europe and stolen more than 297 GB of data after exploiting a zero-day flaw in Oracle PeopleSoft and abusing that hole to hack more than 100 organizations.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-35273"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5255785.jpg?imageId=5255785&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/cyber-crime/2026/06/15/council-of-europe-hacked-in-shinyhunters-peoplesoft-heist/5255757"
-    ]
-  },
-  {
-    "id": "31d2c62eeb9005a777e422cb",
-    "title": "OptinMonster WordPress plugin hacked in CDN supply-chain attack",
-    "link": "https://www.bleepingcomputer.com/news/security/optinmonster-wordpress-plugin-hacked-in-cdn-supply-chain-attack/",
-    "published": "2026-06-15T17:37:07+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: OptinMonster WordPress plugin hacked in CDN supply-chain attack. What: OptinMonster WordPress plugin hacked in CDN supply-chain attack. When: 2026-06-15T17:37:07+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: OptinMonster WordPress plugin hacked in CDN supply-chain attack. ماذا: OptinMonster WordPress plugin hacked in CDN supply-chain attack. متى: 2026-06-15T17:37:07+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/15/OptinMonster.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/optinmonster-wordpress-plugin-hacked-in-cdn-supply-chain-attack/"
-    ]
-  },
-  {
-    "id": "7f307cd2415e2a0f824752e9",
-    "title": "How much RAM does your PC need in 2026? My advice after using Windows and Mac for years",
-    "link": "https://www.zdnet.com/article/how-much-ram-pc-mac-2026/",
-    "published": "2026-06-15T17:33:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: How much RAM does your PC need in 2026? My advice after using Windows and Mac for years. What: How much RAM does your PC need in 2026? My advice after using Windows and Mac for years. When: 2026-06-15T17:33:00+00:00. How: My advice after using Windows and Mac for years Action: See Arabic action below.",
-    "summary_ar": "من: How much RAM does your PC need in 2026? My advice after using Windows and Mac for years. ماذا: How much RAM does your PC need in 2026? My advice after using Windows and Mac for years. متى: 2026-06-15T17:33:00+00:00. كيف: My advice after using Windows and Mac for years. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/1b353240e92884fc989ef3f5a61868bd1095092a/2026/03/18/6581bcb4-a2f2-4c66-8392-0c8241236d86/dsc09888.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-much-ram-pc-mac-2026/"
     ]
   }
 ]
