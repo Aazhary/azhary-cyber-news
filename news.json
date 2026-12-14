@@ -1,5 +1,171 @@
 [
   {
+    "id": "7ff28479fbe6fbd17c842c44",
+    "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+    "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+    "published": "2026-12-14T10:00:49+00:00",
+    "source": "securelist.com",
+    "summary_en": "Who: Where these components meet is where critical access control flaws most often arise.. What: The cloud’s External layer: how pentesters cross the first trust boundary. When: 2026-12-14T10:00:49+00:00. How: Now we turn to the External layer and how an ordinary customer can breach the first trust boundary: break out of their own resource and reach the service runtime, someone else’s object (such as another user’s S3 bucket), an IAM service account, or an internal infrastructure component. Action: See Arabic action below.",
+    "summary_ar": "من: Where these components meet is where critical access control flaws most often arise.. ماذا: The cloud’s External layer: how pentesters cross the first trust boundary. متى: 2026-12-14T10:00:49+00:00. كيف: Now we turn to the External layer and how an ordinary customer can breach the first trust boundary: break out of their own resource and reach the service runtime, someone else’s object (such as another user’s S3 bucket), an IAM service account, or an internal infrastructure component.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2024-38206"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/11144001/cloud2-trust-boundary_securelist-featured_1200x600.jpg",
+    "sources": [
+      "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
+    ]
+  },
+  {
+    "id": "f6507bc35208c30abd608680",
+    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+    "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+    "published": "2026-12-14T09:26:25+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States. What: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States. When: 2026-12-14T09:26:25+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States. ماذا: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States. متى: 2026-12-14T09:26:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2025/01/Whitehouse-Cybersecurity.jpg",
+    "sources": [
+      "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+    ]
+  },
+  {
+    "id": "0d972e5b3035891f268de0fc",
+    "title": "Five European Airlines Disclose Customer Data Breaches",
+    "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "published": "2026-12-14T09:02:47+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Five European Airlines Disclose Customer Data Breaches. What: Five European Airlines Disclose Customer Data Breaches. When: 2026-12-14T09:02:47+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Five European Airlines Disclose Customer Data Breaches. ماذا: Five European Airlines Disclose Customer Data Breaches. متى: 2026-12-14T09:02:47+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/11/airplanes.jpeg",
+    "sources": [
+      "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+    ]
+  },
+  {
+    "id": "705f0e959da241bdfae4a280",
+    "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
+    "link": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
+    "published": "2026-12-14T08:57:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: Scores of US Government Sites Compromised by NemesIIS and ARTEX. What: Scores of US Government Sites Compromised by NemesIIS and ARTEX. When: 2026-12-14T08:57:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Scores of US Government Sites Compromised by NemesIIS and ARTEX. ماذا: Scores of US Government Sites Compromised by NemesIIS and ARTEX. متى: 2026-12-14T08:57:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/6078586d-1ac5-4876-b203-431ccf5015e0.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/"
+    ]
+  },
+  {
+    "id": "17c50380101bd94431300077",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "published": "2026-12-14T08:44:29+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.. What: Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.. When: 2026-12-14T08:44:29+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.. ماذا: Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.. متى: 2026-12-14T08:44:29+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+    ]
+  },
+  {
+    "id": "3e56e12bb5cf3228699db5ad",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "published": "2026-12-14T07:57:25+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI.. What: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI.. When: 2026-12-14T07:57:25+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI.. ماذا: Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI.. متى: 2026-12-14T07:57:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ]
+  },
+  {
+    "id": "42c9ac6e168d14656895c17e",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "published": "2026-12-14T07:48:35+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.. What: Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.. When: 2026-12-14T07:48:35+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.. ماذا: Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.. متى: 2026-12-14T07:48:35+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    ]
+  },
+  {
+    "id": "4db73e3e7ccc4952eaef72e6",
+    "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+    "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+    "published": "2026-12-14T06:29:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Consultant replaced flying toasters screensaver with flying password humiliation. What: Consultant replaced flying toasters screensaver with flying password humiliation. When: 2026-12-14T06:29:00+00:00. How: Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. Action: See Arabic action below.",
+    "summary_ar": "من: Consultant replaced flying toasters screensaver with flying password humiliation. ماذا: Consultant replaced flying toasters screensaver with flying password humiliation. متى: 2026-12-14T06:29:00+00:00. كيف: Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/247949.jpg?imageId=247949&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010"
+    ]
+  },
+  {
+    "id": "81d6ea07747ea20dd6e84f97",
+    "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+    "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+    "published": "2026-12-14T01:08:39+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas.. What: The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas.. When: 2026-12-14T01:08:39+00:00. How: The first saw the retailer take down its loyalty program, the second saw it temporarily shutter e-commerce operations. Action: See Arabic action below.",
+    "summary_ar": "من: The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas.. ماذا: The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas.. متى: 2026-12-14T01:08:39+00:00. كيف: The first saw the retailer take down its loyalty program, the second saw it temporarily shutter e-commerce operations.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5316296.jpg?imageId=5316296&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291"
+    ]
+  },
+  {
     "id": "ee9febba20f1564cecdce628",
     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -138670,350 +138836,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM2DfFAWIuQ6v6hyh32CXcT_wKU72aTUxixyWIcnjW04ydv40r8RtVXjDrxKJzksW6zzqYciPMxgYAwcDGRz8kahhZVZXoi0FySWg5o8LpWo_KkHdX4wRX4Qgk6ONxHqyb7_cF5TN5qQp-9B4hOQpB3WljI8sDbHMlOh6n2jyTjV30kxC-ccJVJHu4bTs/s1600/INTRUDER.jpg",
     "sources": [
       "https://thehackernews.com/2026/06/the-top-10-attack-surface-exposures-in.html"
-    ]
-  },
-  {
-    "id": "411c8108adf1fa8c60c4b82f",
-    "title": "EU Security Experts to Support Ukrainian Organizations in Case of Cyber-Attacks",
-    "link": "https://www.infosecurity-magazine.com/news/ukraine-included-eu-cyber-reserve/",
-    "published": "2026-06-17T09:45:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: EU Security Experts to Support Ukrainian Organizations in Case of Cyber-Attacks. What: EU Security Experts to Support Ukrainian Organizations in Case of Cyber-Attacks. When: 2026-06-17T09:45:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: EU Security Experts to Support Ukrainian Organizations in Case of Cyber-Attacks. ماذا: EU Security Experts to Support Ukrainian Organizations in Case of Cyber-Attacks. متى: 2026-06-17T09:45:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/945b5328-e874-4adc-81dd-b7594f7831ca.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/ukraine-included-eu-cyber-reserve/"
-    ]
-  },
-  {
-    "id": "3cf186132219138ea1014d9e",
-    "title": "Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day",
-    "link": "https://www.securityweek.com/microsoft-working-on-patch-for-rogueplanet-zero-day/",
-    "published": "2026-06-17T09:41:07+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The public PoC code exploits a race condition in Microsoft Defender to spawn a command prompt with System privileges.. What: Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day. When: 2026-06-17T09:41:07+00:00. How: The post Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day appeared first on SecurityWeek . Action: See Arabic action below.",
-    "summary_ar": "من: The public PoC code exploits a race condition in Microsoft Defender to spawn a command prompt with System privileges.. ماذا: Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day. متى: 2026-06-17T09:41:07+00:00. كيف: The post Microsoft Working on Patch for ‘RoguePlanet’ Zero-Day appeared first on SecurityWeek .. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Windows-10.jpeg",
-    "sources": [
-      "https://www.securityweek.com/microsoft-working-on-patch-for-rogueplanet-zero-day/"
-    ]
-  },
-  {
-    "id": "7182e49eef0a5da8de7ce2a6",
-    "title": "Fifteen JetBrains Marketplace Plugins Found Stealing API Keys",
-    "link": "https://www.infosecurity-magazine.com/news/fifteen-jetbrains-marketplace/",
-    "published": "2026-06-17T09:10:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Fifteen JetBrains Marketplace Plugins Found Stealing API Keys. What: Fifteen JetBrains Marketplace Plugins Found Stealing API Keys. When: 2026-06-17T09:10:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Fifteen JetBrains Marketplace Plugins Found Stealing API Keys. ماذا: Fifteen JetBrains Marketplace Plugins Found Stealing API Keys. متى: 2026-06-17T09:10:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/05a600be-f990-45a0-bc11-78f4aa9e081c.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/fifteen-jetbrains-marketplace/"
-    ]
-  },
-  {
-    "id": "508e9df4f92ba5803363693f",
-    "title": "Oracle’s Second Monthly Security Updates Deliver 245 Patches",
-    "link": "https://www.securityweek.com/oracles-second-monthly-security-updates-deliver-245-patches/",
-    "published": "2026-06-17T09:04:43+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Oracle has released its June 2026 Critical Security Patch Update to fix vulnerabilities in Communications, EBS, Enterprise Manager and other products.. What: Oracle has released its June 2026 Critical Security Patch Update to fix vulnerabilities in Communications, EBS, Enterprise Manager and other products.. When: 2026-06-17T09:04:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Oracle has released its June 2026 Critical Security Patch Update to fix vulnerabilities in Communications, EBS, Enterprise Manager and other products.. ماذا: Oracle has released its June 2026 Critical Security Patch Update to fix vulnerabilities in Communications, EBS, Enterprise Manager and other products.. متى: 2026-06-17T09:04:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Oracle.jpeg",
-    "sources": [
-      "https://www.securityweek.com/oracles-second-monthly-security-updates-deliver-245-patches/"
-    ]
-  },
-  {
-    "id": "a7b10da523abd1c330666d8b",
-    "title": "Malicious apps got into the Arch User Repository - how to protect yourself",
-    "link": "https://www.zdnet.com/article/the-arch-user-repository-was-found-to-contain-even-more-malicious-apps/",
-    "published": "2026-06-17T09:00:43+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Malicious apps got into the Arch User Repository - how to protect yourself. What: Malicious apps got into the Arch User Repository - how to protect yourself. When: 2026-06-17T09:00:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Malicious apps got into the Arch User Repository - how to protect yourself. ماذا: Malicious apps got into the Arch User Repository - how to protect yourself. متى: 2026-06-17T09:00:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/755c015bb1a1ddbbfb44741ff405b5ac4d52ef77/2026/01/28/83c968f9-d89d-4efc-983c-26cd5e52311e/arch-linux.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/the-arch-user-repository-was-found-to-contain-even-more-malicious-apps/"
-    ]
-  },
-  {
-    "id": "8e874a16cda8e38c0b7b024c",
-    "title": "Staffing Is Top SOC Challenge Even as AI Proliferates, Says SANS",
-    "link": "https://www.infosecurity-magazine.com/news/staffing-top-soc-challenge-ai/",
-    "published": "2026-06-17T08:45:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Staffing Is Top SOC Challenge Even as AI Proliferates, Says SANS. What: Staffing Is Top SOC Challenge Even as AI Proliferates, Says SANS. When: 2026-06-17T08:45:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Staffing Is Top SOC Challenge Even as AI Proliferates, Says SANS. ماذا: Staffing Is Top SOC Challenge Even as AI Proliferates, Says SANS. متى: 2026-06-17T08:45:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/2ef7a38d-8580-4043-b7d0-6289bd934b08.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/staffing-top-soc-challenge-ai/"
-    ]
-  },
-  {
-    "id": "0cd882640b0c7c916da1e185",
-    "title": "Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities",
-    "link": "https://www.securityweek.com/chrome-and-firefox-updated-to-patch-critical-high-severity-vulnerabilities/",
-    "published": "2026-06-17T08:21:05+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities. What: Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities. When: 2026-06-17T08:21:05+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities. ماذا: Chrome and Firefox Updated to Patch Critical, High-Severity Vulnerabilities. متى: 2026-06-17T08:21:05+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/01/Chrome-Firefox.jpeg",
-    "sources": [
-      "https://www.securityweek.com/chrome-and-firefox-updated-to-patch-critical-high-severity-vulnerabilities/"
-    ]
-  },
-  {
-    "id": "71f394dd0eb32a0d55b31bf5",
-    "title": "UK Social Media Ban for Minors Has Privacy Experts Worried",
-    "link": "https://www.darkreading.com/cyber-risk/uk-social-media-ban-privacy-experts-worried",
-    "published": "2026-06-17T08:00:00+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: UK Social Media Ban for Minors Has Privacy Experts Worried. What: UK Social Media Ban for Minors Has Privacy Experts Worried. When: 2026-06-17T08:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: UK Social Media Ban for Minors Has Privacy Experts Worried. ماذا: UK Social Media Ban for Minors Has Privacy Experts Worried. متى: 2026-06-17T08:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt383eb6c33af28ca3/6a31c223a9a64d0008e86652/social-media-ban-UK-Samuel_Boivin-shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyber-risk/uk-social-media-ban-privacy-experts-worried"
-    ]
-  },
-  {
-    "id": "3becbb8d25d8b09c71b7b0bb",
-    "title": "145 Mastra npm Packages Compromised via Hijacked Contributor Account",
-    "link": "https://thehackernews.com/2026/06/144-mastra-npm-packages-compromised-via.html",
-    "published": "2026-06-17T07:38:24+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: 145 Mastra npm Packages Compromised via Hijacked Contributor Account. What: 145 Mastra npm Packages Compromised via Hijacked Contributor Account. When: 2026-06-17T07:38:24+00:00. How: As many as 145 npm packages associated with the Mastra namespace (\"@mastra/*\"), a popular open-source JavaScript and TypeScript framework for building artificial intelligence (AI) applications, have been compromised as part of a software supply chain attack codenamed easy-day-js, per findings from Endor Labs, JFrog, OX Security, SafeDep, Socket, StepSecurity, and Synk. Action: See Arabic action below.",
-    "summary_ar": "من: 145 Mastra npm Packages Compromised via Hijacked Contributor Account. ماذا: 145 Mastra npm Packages Compromised via Hijacked Contributor Account. متى: 2026-06-17T07:38:24+00:00. كيف: As many as 145 npm packages associated with the Mastra namespace (\"@mastra/*\"), a popular open-source JavaScript and TypeScript framework for building artificial intelligence (AI) applications, have been compromised as part of a software supply chain attack codenamed easy-day-js, per findings from Endor Labs, JFrog, OX Security, SafeDep, Socket, StepSecurity, and Synk.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKLWn0zHFuJ8rkb2bqILIyAGxt_-VJ13Ytmv1TRWtGJkI6Rva5Oag5LdLasE2rmenokuRvoEI2wH0Ayfe_P4_5q1Qc5FQ2MrQgUHrgD9wY6DTlYugAtj8CP7Fh0OPjKkU5LbeRKWvPEh0Ol0CmLTe4QVayeZiNlVFvU7MO5tWl-b8Lbn80hKd45q9Z1yOd/s1600/npms.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/144-mastra-npm-packages-compromised-via.html"
-    ]
-  },
-  {
-    "id": "15bc0150ed58a6405c151d58",
-    "title": "Joomla, LiteSpeed Vulnerabilities Exploited in Attacks",
-    "link": "https://www.securityweek.com/joomla-litespeed-vulnerabilities-exploited-in-attacks/",
-    "published": "2026-06-17T07:28:20+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The flaws allow attackers to execute arbitrary PHP code and gain root privileges on shared hosting servers.. What: The post Joomla, LiteSpeed Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .. When: 2026-06-17T07:28:20+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The flaws allow attackers to execute arbitrary PHP code and gain root privileges on shared hosting servers.. ماذا: The post Joomla, LiteSpeed Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .. متى: 2026-06-17T07:28:20+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Vulnerability-Databases.jpg",
-    "sources": [
-      "https://www.securityweek.com/joomla-litespeed-vulnerabilities-exploited-in-attacks/"
-    ]
-  },
-  {
-    "id": "2e773a69aabf096ff551e4e9",
-    "title": "3 Recently Patched Fortinet FortiSandbox Vulnerabilities in Hacker Crosshairs",
-    "link": "https://www.securityweek.com/3-recently-patched-fortinet-fortisandbox-vulnerabilities-in-hacker-crosshairs/",
-    "published": "2026-06-17T06:53:58+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: SOCRadar has detected 30,000 compromised Fortinet firewalls that expose networks to hacking.. What: SOCRadar has detected 30,000 compromised Fortinet firewalls that expose networks to hacking.. When: 2026-06-17T06:53:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: SOCRadar has detected 30,000 compromised Fortinet firewalls that expose networks to hacking.. ماذا: SOCRadar has detected 30,000 compromised Fortinet firewalls that expose networks to hacking.. متى: 2026-06-17T06:53:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
-    "sources": [
-      "https://www.securityweek.com/3-recently-patched-fortinet-fortisandbox-vulnerabilities-in-hacker-crosshairs/"
-    ]
-  },
-  {
-    "id": "56a4b76a9d65c6b4fac801d7",
-    "title": "CISA Warns of Actively Exploited Joomla JCE Flaw Allowing PHP Code Execution",
-    "link": "https://thehackernews.com/2026/06/cisa-warns-of-actively-exploited-joomla.html",
-    "published": "2026-06-17T05:50:46+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a maximum-severity security flaw impacting Widget Factory Joomla Content Editor (JCE) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. What: Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a maximum-severity security flaw impacting Widget Factory Joomla Content Editor (JCE) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. When: 2026-06-17T05:50:46+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a maximum-severity security flaw impacting Widget Factory Joomla Content Editor (JCE) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. ماذا: Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a maximum-severity security flaw impacting Widget Factory Joomla Content Editor (JCE) to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. متى: 2026-06-17T05:50:46+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-48907"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisS71RYEu_1Sts3eqAt878RoohdLgeUzyTbRQgFqUYQcwBxzKB1ug6AvOBRXqZvWcChuLVj6KFbIt7nO9RX66ZJZyMEIADvIXe-fdNDrQIYXGtcMt3StDzbK4lF9ZLpF9pqCR1cGEa4lLkFFRVqIyD5w0JqwhVgr-C9ga7pZ6IQWpFmbsojcsGePBnzsGW/s1600/joomla.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/cisa-warns-of-actively-exploited-joomla.html"
-    ]
-  },
-  {
-    "id": "2db7e11bc859a737dfe66624",
-    "title": "After Executive Order 14409: Next Steps for Securing AI",
-    "link": "https://www.crowdstrike.com/en-us/blog/after-executive-order-14409-next-steps-for-securing-ai/",
-    "published": "2026-06-17T05:00:00+00:00",
-    "source": "crowdstrike.com",
-    "summary_en": "Who: After Executive Order 14409: Next Steps for Securing AI. What: After Executive Order 14409: Next Steps for Securing AI. When: 2026-06-17T05:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: After Executive Order 14409: Next Steps for Securing AI. ماذا: After Executive Order 14409: Next Steps for Securing AI. متى: 2026-06-17T05:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-    "sources": [
-      "https://www.crowdstrike.com/en-us/blog/after-executive-order-14409-next-steps-for-securing-ai/"
-    ]
-  },
-  {
-    "id": "d0e9a4de395409faf3788b06",
-    "title": "Cyberattack sees crops kept in the ground",
-    "link": "https://www.theregister.com/cyber-crime/2026/06/17/cyberattack-sees-crops-kept-in-the-ground/5256321",
-    "published": "2026-06-17T02:16:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: The group caught the attention of Microsoft’s researchers, who last month published a deep dive into how it carries out attacks.. What: The company disclosed a cyberattack on June 10 and limited operations while it dealt with the fallout.. When: 2026-06-17T02:16:00+00:00. How: A cyberattack on Australia’s second-largest sugar producer has forced farmers to keep crops in the ground, and looks like denting their incomes. Action: See Arabic action below.",
-    "summary_ar": "من: The group caught the attention of Microsoft’s researchers, who last month published a deep dive into how it carries out attacks.. ماذا: The company disclosed a cyberattack on June 10 and limited operations while it dealt with the fallout.. متى: 2026-06-17T02:16:00+00:00. كيف: A cyberattack on Australia’s second-largest sugar producer has forced farmers to keep crops in the ground, and looks like denting their incomes.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5227626.jpg?imageId=5227626&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/cyber-crime/2026/06/17/cyberattack-sees-crops-kept-in-the-ground/5256321"
-    ]
-  },
-  {
-    "id": "cd80b9e32346fad61390c8f3",
-    "title": "KDE Plasma 6.7 has way more useful features than I expected - and you'll likely get it soon",
-    "link": "https://www.zdnet.com/article/kde-plasma-6-7/",
-    "published": "2026-06-17T01:00:49+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: KDE Plasma 6.7 has way more useful features than I expected - and you'll likely get it soon. What: KDE Plasma 6.7 has way more useful features than I expected - and you'll likely get it soon. When: 2026-06-17T01:00:49+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: KDE Plasma 6.7 has way more useful features than I expected - and you'll likely get it soon. ماذا: KDE Plasma 6.7 has way more useful features than I expected - and you'll likely get it soon. متى: 2026-06-17T01:00:49+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/1fb02b2648eac355057ced76e0a3d0756b811601/2026/05/19/2d45e812-555a-4322-beba-3a22ba8fd2f8/kde67hero.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/kde-plasma-6-7/"
-    ]
-  },
-  {
-    "id": "0e7406a58cca77f7b750f0b3",
-    "title": "I've spent years with immutable Linux - RakuOS fixed my biggest annoyance",
-    "link": "https://www.zdnet.com/article/rakuos-fixes-my-biggest-problem-with-immutable-linux-distros/",
-    "published": "2026-06-17T00:20:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I've spent years with immutable Linux - RakuOS fixed my biggest annoyance. What: I've spent years with immutable Linux - RakuOS fixed my biggest annoyance. When: 2026-06-17T00:20:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I've spent years with immutable Linux - RakuOS fixed my biggest annoyance. ماذا: I've spent years with immutable Linux - RakuOS fixed my biggest annoyance. متى: 2026-06-17T00:20:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/dd95f3acf4a56aeab8dfc6ebb816337928bf9f42/2026/06/09/8c06a64e-b472-41e0-acc3-1638b29ff094/rakuoshero.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/rakuos-fixes-my-biggest-problem-with-immutable-linux-distros/"
-    ]
-  },
-  {
-    "id": "e1100e55850197baa49c3e48",
-    "title": "This 55-inch Fire TV on Amazon costs just $280 - and I can actually recommend it",
-    "link": "https://www.zdnet.com/article/amazon-fire-tv-omni-qled-4k-amazon-prime-day-deal-2026/",
-    "published": "2026-06-17T00:14:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: This 55-inch Fire TV on Amazon costs just $280 - and I can actually recommend it. What: This 55-inch Fire TV on Amazon costs just $280 - and I can actually recommend it. When: 2026-06-17T00:14:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: This 55-inch Fire TV on Amazon costs just $280 - and I can actually recommend it. ماذا: This 55-inch Fire TV on Amazon costs just $280 - and I can actually recommend it. متى: 2026-06-17T00:14:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/e27beb030b717e71cbe1859cb3f54ee6aae3e514/2026/06/15/dfac5511-d54a-463a-b6fc-ca1f156979e0/tv1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/amazon-fire-tv-omni-qled-4k-amazon-prime-day-deal-2026/"
-    ]
-  },
-  {
-    "id": "ebf314f9858d431b01941905",
-    "title": "Your Android phone keyboard may be tracking your inputs - how to check (and 2 ways to stop it)",
-    "link": "https://www.zdnet.com/article/how-to-prevent-your-android-phone-keyboard-from-tracking-you/",
-    "published": "2026-06-17T00:10:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Your Android phone keyboard may be tracking your inputs - how to check (and 2 ways to stop it). What: Your Android phone keyboard may be tracking your inputs - how to check (and 2 ways to stop it). When: 2026-06-17T00:10:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Your Android phone keyboard may be tracking your inputs - how to check (and 2 ways to stop it). ماذا: Your Android phone keyboard may be tracking your inputs - how to check (and 2 ways to stop it). متى: 2026-06-17T00:10:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/c327fc5a756e2dbabff2014d9aab1f6291d83f39/2026/06/16/43e29a1e-522b-434c-8e95-bfe492ef1364/futohero.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-to-prevent-your-android-phone-keyboard-from-tracking-you/"
-    ]
-  },
-  {
-    "id": "50e9d86dbe421857e9ac6d04",
-    "title": "Amazon has discounted a Lenovo IdeaPad for 73% off, and it's actually worth considering",
-    "link": "https://www.zdnet.com/article/lenovo-ideapad-1i-amazon-prime-day-deal-2026/",
-    "published": "2026-06-16T22:42:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Amazon has discounted a Lenovo IdeaPad for 73% off, and it's actually worth considering. What: Amazon has discounted a Lenovo IdeaPad for 73% off, and it's actually worth considering. When: 2026-06-16T22:42:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Amazon has discounted a Lenovo IdeaPad for 73% off, and it's actually worth considering. ماذا: Amazon has discounted a Lenovo IdeaPad for 73% off, and it's actually worth considering. متى: 2026-06-16T22:42:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/e87fb8760a910cf6aba46012a7ba29d797bc7ced/2026/06/16/e9e21af0-f2d4-4253-a1ec-41618acf526b/lenovo-ideapad-prime-day-2026-image-1.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/lenovo-ideapad-1i-amazon-prime-day-deal-2026/"
     ]
   }
 ]
