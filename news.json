@@ -1,5 +1,479 @@
 [
   {
+    "id": "0e570f4b2e8a199a8c574632",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "published": "2026-12-16T21:37:40+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Hostelworld data breach exposes guest bookings, contact details. What: Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.. When: 2026-12-16T21:37:40+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Hostelworld data breach exposes guest bookings, contact details. ماذا: Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.. متى: 2026-12-16T21:37:40+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    ]
+  },
+  {
+    "id": "15568c30b1427a152ad7c646",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "published": "2026-12-16T20:46:03+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Resy dining reservation service taken offline after security incident. What: Resy dining reservation service taken offline after security incident. When: 2026-12-16T20:46:03+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Resy dining reservation service taken offline after security incident. ماذا: Resy dining reservation service taken offline after security incident. متى: 2026-12-16T20:46:03+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    ]
+  },
+  {
+    "id": "05223b703a89e957e0a66eb6",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "published": "2026-12-16T20:42:34+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.. What: Hackers exploit critical FortiWeb flaw to create rogue admin accounts. When: 2026-12-16T20:42:34+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.. ماذا: Hackers exploit critical FortiWeb flaw to create rogue admin accounts. متى: 2026-12-16T20:42:34+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    ]
+  },
+  {
+    "id": "548c8e1007f2fd37e8433070",
+    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "published": "2026-12-16T20:38:20+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: RandReaper UEFI Wiper Targets Israeli Security Ecosystem. What: RandReaper UEFI Wiper Targets Israeli Security Ecosystem. When: 2026-12-16T20:38:20+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: RandReaper UEFI Wiper Targets Israeli Security Ecosystem. ماذا: RandReaper UEFI Wiper Targets Israeli Security Ecosystem. متى: 2026-12-16T20:38:20+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?disable=upscale&width=1200&height=630&fit=crop",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+    ]
+  },
+  {
+    "id": "d61481dff7a11df7ea636451",
+    "title": "Strava’s new chatbot will discuss your fitness data with you",
+    "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+    "published": "2026-12-16T19:47:11+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Strava’s new chatbot will discuss your fitness data with you. What: Strava’s new chatbot will discuss your fitness data with you. When: 2026-12-16T19:47:11+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Strava’s new chatbot will discuss your fitness data with you. ماذا: Strava’s new chatbot will discuss your fitness data with you. متى: 2026-12-16T19:47:11+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg",
+    "sources": [
+      "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/"
+    ]
+  },
+  {
+    "id": "69f115acb15eaa536b32a846",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "published": "2026-12-16T19:26:51+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions. What: A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems.. When: 2026-12-16T19:26:51+00:00. How: A security researcher also reported using it to escape from Docker containers to the host under certain conditions. Action: See Arabic action below.",
+    "summary_ar": "من: New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions. ماذا: A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems.. متى: 2026-12-16T19:26:51+00:00. كيف: A security researcher also reported using it to escape from Docker containers to the host under certain conditions.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    ]
+  },
+  {
+    "id": "b8d645fae3361806bc38f3c1",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "published": "2026-12-16T19:04:36+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.. What: Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.. When: 2026-12-16T19:04:36+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.. ماذا: Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.. متى: 2026-12-16T19:04:36+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Cisco.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    ]
+  },
+  {
+    "id": "85e7263061ac3e81b3e66bf2",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "published": "2026-12-16T18:49:03+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.. What: A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.. When: 2026-12-16T18:49:03+00:00. How: The company said it learned of the attacks in Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls Action: See Arabic action below.",
+    "summary_ar": "من: A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.. ماذا: A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.. متى: 2026-12-16T18:49:03+00:00. كيف: The company said it learned of the attacks in Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    ]
+  },
+  {
+    "id": "d48dfdfb3e97620cac362bd2",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "published": "2026-12-16T18:15:05+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.. What: 24-year-old Oracle24Shell database flaw lets remote hackers run commands. When: 2026-12-16T18:15:05+00:00. How: A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. Action: See Arabic action below.",
+    "summary_ar": "من: A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.. ماذا: 24-year-old Oracle24Shell database flaw lets remote hackers run commands. متى: 2026-12-16T18:15:05+00:00. كيف: A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+    ]
+  },
+  {
+    "id": "cea950152f0528f4ee5c8e07",
+    "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+    "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+    "published": "2026-12-16T17:27:15+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Want to run lightweight local AI? This Linux distro requires no GPU. What: Want to run lightweight local AI? This Linux distro requires no GPU. When: 2026-12-16T17:27:15+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Want to run lightweight local AI? This Linux distro requires no GPU. ماذا: Want to run lightweight local AI? This Linux distro requires no GPU. متى: 2026-12-16T17:27:15+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/"
+    ]
+  },
+  {
+    "id": "9aeecdebea99c6ef139d8dbb",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "published": "2026-12-16T17:00:55+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself. What: Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself. When: 2026-12-16T17:00:55+00:00. How: The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself Action: See Arabic action below.",
+    "summary_ar": "من: The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself. ماذا: Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself. متى: 2026-12-16T17:00:55+00:00. كيف: The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    ]
+  },
+  {
+    "id": "8f368a1d38a4e7c961b57d71",
+    "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+    "link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+    "published": "2026-12-16T16:57:43+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Here’s what you need to know about Google’s upcoming changes to Gmail.. What: Gmail won’t let you “Send as” another email address anymore – but there’s a workaround. When: 2026-12-16T16:57:43+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Here’s what you need to know about Google’s upcoming changes to Gmail.. ماذا: Gmail won’t let you “Send as” another email address anymore – but there’s a workaround. متى: 2026-12-16T16:57:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/"
+    ]
+  },
+  {
+    "id": "6d181fbae688407776d2f95e",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "published": "2026-12-16T16:56:17+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.. What: Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.. When: 2026-12-16T16:56:17+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.. ماذا: Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.. متى: 2026-12-16T16:56:17+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    ]
+  },
+  {
+    "id": "b11e4ef71bd8d2d6e9b5a321",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "published": "2026-12-16T16:46:07+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives. What: A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation.. When: 2026-12-16T16:46:07+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives. ماذا: A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation.. متى: 2026-12-16T16:46:07+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    ]
+  },
+  {
+    "id": "c4c6e284a1902995b39efa87",
+    "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+    "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+    "published": "2026-12-16T16:04:42+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access. What: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access. When: 2026-12-16T16:04:42+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access. ماذا: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access. متى: 2026-12-16T16:04:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png",
+    "sources": [
+      "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/"
+    ]
+  },
+  {
+    "id": "5e030a040e301205994c4bb1",
+    "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+    "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+    "published": "2026-12-16T16:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: An attacker with no database account could run commands on unpatched servers, Xint showed Oracle Patches Database Bug That Went Unnoticed Since 2002. What: An attacker with no database account could run commands on unpatched servers, Xint showed Oracle Patches Database Bug That Went Unnoticed Since 2002. When: 2026-12-16T16:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: An attacker with no database account could run commands on unpatched servers, Xint showed Oracle Patches Database Bug That Went Unnoticed Since 2002. ماذا: An attacker with no database account could run commands on unpatched servers, Xint showed Oracle Patches Database Bug That Went Unnoticed Since 2002. متى: 2026-12-16T16:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/0dc729b9-ba3f-4d30-b6d4-3767006ad0b3.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/"
+    ]
+  },
+  {
+    "id": "e4df2e47d58da60eefa4cf53",
+    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+    "published": "2026-12-16T15:48:55+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: 'Operation Fake Badge' Targets Israelis for Remote System Takeover. What: 'Operation Fake Badge' Targets Israelis for Remote System Takeover. When: 2026-12-16T15:48:55+00:00. How: The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations. Action: See Arabic action below.",
+    "summary_ar": "من: 'Operation Fake Badge' Targets Israelis for Remote System Takeover. ماذا: 'Operation Fake Badge' Targets Israelis for Remote System Takeover. متى: 2026-12-16T15:48:55+00:00. كيف: The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?disable=upscale&width=1200&height=630&fit=crop",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
+    ]
+  },
+  {
+    "id": "bded8154ecec102d6cf15cb9",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "published": "2026-12-16T15:28:51+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.. What: [...] CISA warns of critical VMware vCenter Server flaw exploited in attacks. When: 2026-12-16T15:28:51+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.. ماذا: [...] CISA warns of critical VMware vCenter Server flaw exploited in attacks. متى: 2026-12-16T15:28:51+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+    ]
+  },
+  {
+    "id": "e6870311d610386d37c41200",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "published": "2026-12-16T15:16:11+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection. What: Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.. When: 2026-12-16T15:16:11+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection. ماذا: Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.. متى: 2026-12-16T15:16:11+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    ]
+  },
+  {
+    "id": "d258602b7feeb718f6c75707",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "published": "2026-12-16T15:00:10+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure.. What: As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure.. When: 2026-12-16T15:00:10+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure.. ماذا: As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure.. متى: 2026-12-16T15:00:10+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/14/vulnerability-countdown-72-hours.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+    ]
+  },
+  {
+    "id": "39af4bfcb87daacba904ea7b",
+    "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+    "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+    "published": "2026-12-16T15:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: Attacker Rigged Bex Log Redactor to Leak Cloud Secrets. What: Attacker Rigged Bex Log Redactor to Leak Cloud Secrets. When: 2026-12-16T15:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Attacker Rigged Bex Log Redactor to Leak Cloud Secrets. ماذا: Attacker Rigged Bex Log Redactor to Leak Cloud Secrets. متى: 2026-12-16T15:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/efaa7eec-9fd4-483b-bf00-15cf8e6707bb.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/"
+    ]
+  },
+  {
+    "id": "f8741f9382425553999db8f2",
+    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+    "published": "2026-12-16T14:46:24+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Privacy Is Hard. NIST Updates Framework to Make It Easier. What: Privacy Is Hard. NIST Updates Framework to Make It Easier. When: 2026-12-16T14:46:24+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Privacy Is Hard. NIST Updates Framework to Make It Easier. ماذا: Privacy Is Hard. NIST Updates Framework to Make It Easier. متى: 2026-12-16T14:46:24+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help"
+    ]
+  },
+  {
+    "id": "c267cac1c7987e9085401dd3",
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "published": "2026-12-16T14:22:28+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Recently Patched FortiWeb Vulnerability Comes Under Attack. What: The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .. When: 2026-12-16T14:22:28+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Recently Patched FortiWeb Vulnerability Comes Under Attack. ماذا: The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .. متى: 2026-12-16T14:22:28+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
+    "sources": [
+      "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+    ]
+  },
+  {
+    "id": "d059eeb5b459f0b499ac4a27",
+    "title": "Starlink wins in small countries – but struggles elsewhere, Cloudflare finds",
+    "link": "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/",
+    "published": "2026-12-16T14:01:55+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Starlink wins in small countries – but struggles elsewhere, Cloudflare finds. What: Starlink wins in small countries – but struggles elsewhere, Cloudflare finds. When: 2026-12-16T14:01:55+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Starlink wins in small countries – but struggles elsewhere, Cloudflare finds. ماذا: Starlink wins in small countries – but struggles elsewhere, Cloudflare finds. متى: 2026-12-16T14:01:55+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2307420510.jpg",
+    "sources": [
+      "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/"
+    ]
+  },
+  {
+    "id": "f19cfa4edcda5127233ace44",
+    "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+    "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+    "published": "2026-12-16T14:00:00+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet. What: Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet. When: 2026-12-16T14:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet. ماذا: Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet. متى: 2026-12-16T14:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg",
+    "sources": [
+      "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/"
+    ]
+  },
+  {
+    "id": "e8825ad3db969dcd762d5c6c",
+    "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+    "link": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+    "published": "2026-12-16T14:00:00+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift. What: How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift. When: 2026-12-16T14:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift. ماذا: How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift. متى: 2026-12-16T14:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg",
+    "sources": [
+      "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/"
+    ]
+  },
+  {
     "id": "a217d4e2b9a9162906893c18",
     "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
     "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
@@ -643,7 +1117,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"
     ]
@@ -679,7 +1153,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
     ]
@@ -697,7 +1171,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots"
     ]
@@ -735,7 +1209,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
     ]
@@ -789,7 +1263,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltedefd4007884d920/6b219c234cf215dc470a677f/Fisherman-ArtistGNDphotography-GettyImages-2215359383.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
     ]
@@ -917,7 +1391,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
     ]
@@ -1680,7 +2154,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
     ]
@@ -1793,7 +2267,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
     ]
@@ -2117,7 +2591,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
     ]
@@ -3072,7 +3546,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
     ]
@@ -3188,7 +3662,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1552860f23981290/6b1c340a5d1fbe8010634876/keys-Cavan_Images-Getty-1202277730.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
     ]
@@ -4155,7 +4629,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
     ]
@@ -4229,7 +4703,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
     ]
@@ -4509,7 +4983,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
     ]
@@ -5553,7 +6027,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
     ]
@@ -5645,7 +6119,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"
     ]
@@ -6434,7 +6908,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
     ]
@@ -6534,7 +7008,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8d9929efddb02cbd/6b186367ac89dc0975a2cd06/info_stealer_man_in_mask-Diy13-GettyImages-1494969238.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
     ]
@@ -6765,7 +7239,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
     ]
@@ -7649,7 +8123,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
     ]
@@ -9213,7 +9687,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
     ]
@@ -10991,7 +11465,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
     ]
@@ -11063,7 +11537,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
     ]
@@ -138414,168 +138888,6 @@
     "image": "https://www.bleepstatic.com/content/posts/2026/06/19/klue-salesforce-header.jpg",
     "sources": [
       "https://www.bleepingcomputer.com/news/security/klue-oauth-breach-victim-list-grows-as-icarus-hackers-claim-attack/"
-    ]
-  },
-  {
-    "id": "0d4cb7fe0bf15b46a351c3f8",
-    "title": "Hackers exploit info disclosure bug in Gravity SMTP WordPress plugin",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-info-disclosure-bug-in-gravity-smtp-wordpress-plugin/",
-    "published": "2026-06-19T20:25:02+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Hackers exploit info disclosure bug in Gravity SMTP WordPress plugin. What: Hackers exploit info disclosure bug in Gravity SMTP WordPress plugin. When: 2026-06-19T20:25:02+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Hackers exploit info disclosure bug in Gravity SMTP WordPress plugin. ماذا: Hackers exploit info disclosure bug in Gravity SMTP WordPress plugin. متى: 2026-06-19T20:25:02+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2025/11/03/WordPress.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/hackers-exploit-info-disclosure-bug-in-gravity-smtp-wordpress-plugin/"
-    ]
-  },
-  {
-    "id": "abb60e9d68a176dba54134ca",
-    "title": "Unpatchable 'usbliter8' Exploit Breaks Apple A12 and A13 SecureROM Boot Chain",
-    "link": "https://thehackernews.com/2026/06/unpatchable-usbliter8-exploit-breaks.html",
-    "published": "2026-06-19T18:37:41+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Security researchers at&nbsp;Paradigm Shift&nbsp;have published a working exploit, dubbed&nbsp;usbliter8, that achieves arbitrary code execution inside the SecureROM of Apple's A12 and A13 chips.. What: Unpatchable 'usbliter8' Exploit Breaks Apple A12 and A13 SecureROM Boot Chain. When: 2026-06-19T18:37:41+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Security researchers at&nbsp;Paradigm Shift&nbsp;have published a working exploit, dubbed&nbsp;usbliter8, that achieves arbitrary code execution inside the SecureROM of Apple's A12 and A13 chips.. ماذا: Unpatchable 'usbliter8' Exploit Breaks Apple A12 and A13 SecureROM Boot Chain. متى: 2026-06-19T18:37:41+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIM725Ni41-PBwM_6zXNdsydP1eZO7oSsWIlAqpwdOu9dOcZM6ZI1iaqwSsL3yZKT4lbFRM-eZVq3ARKDbLRnid1pJ0Us3XX135nD0tV71gb1lnADzig_vE9c6CAiJdlJ-Wco11InBKUyGX9V5nRFn9qZxuxeJKCzsCV4tQTfFIgU3F05Wnp2VfsxyTPs/s1600/apple-chip.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/unpatchable-usbliter8-exploit-breaks.html"
-    ]
-  },
-  {
-    "id": "5dadda2619384870ac476363",
-    "title": "The Gentlemen RaaS Uses GentleKiller EDR Framework Targeting 400 Security Processes",
-    "link": "https://thehackernews.com/2026/06/the-gentlemen-raas-uses-gentlekiller.html",
-    "published": "2026-06-19T18:33:07+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: The Gentlemen RaaS Uses GentleKiller EDR Framework Targeting 400 Security Processes. What: The Gentlemen RaaS Uses GentleKiller EDR Framework Targeting 400 Security Processes. When: 2026-06-19T18:33:07+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Gentlemen RaaS Uses GentleKiller EDR Framework Targeting 400 Security Processes. ماذا: The Gentlemen RaaS Uses GentleKiller EDR Framework Targeting 400 Security Processes. متى: 2026-06-19T18:33:07+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjNWtaK_WkFnKnaLTIwg043i_I6YVi5XuZGVzh30SGeK-iutwr6t2Ed3S6Qk0V9uykYueDD5WETtQ4sW1QwG4jldPXW_IM2woF1Dk1PXcNxbwv6sgoprJ6m8pmogRc0vblucj3nf6Tox_ptxOX9bib6iO4bV4SXVVFoVzUGw0C8cSiJEvq3nDgUZ36G9xp/s1600/edr-killer.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/the-gentlemen-raas-uses-gentlekiller.html"
-    ]
-  },
-  {
-    "id": "d2023d9e1e1651e7359e5e87",
-    "title": "Texas govt data breach exposes over 3 million driver’s licenses",
-    "link": "https://www.bleepingcomputer.com/news/security/texas-govt-data-breach-exposes-over-3-million-drivers-licenses/",
-    "published": "2026-06-19T16:12:41+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Texas govt data breach exposes over 3 million driver’s licenses. What: The Texas Parks and Wildlife Department (TPWD) disclosed a data breach at its license system vendor that exposed personal information for more than three million individuals.. When: 2026-06-19T16:12:41+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Texas govt data breach exposes over 3 million driver’s licenses. ماذا: The Texas Parks and Wildlife Department (TPWD) disclosed a data breach at its license system vendor that exposed personal information for more than three million individuals.. متى: 2026-06-19T16:12:41+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/06/19/texas.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/texas-govt-data-breach-exposes-over-3-million-drivers-licenses/"
-    ]
-  },
-  {
-    "id": "7f6e57bda841eb3d8e8ba1a3",
-    "title": "Researchers drop checkm8-style BootROM exploit for A12 and A13 iPhones",
-    "link": "https://www.theregister.com/security/2026/06/19/researchers-drop-checkm8-style-bootrom-exploit-for-a12-and-a13-iphones/5259028",
-    "published": "2026-06-19T16:02:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: A newly disclosed BootROM exploit affecting Apple's A12 and A13 chips gives researchers a way to break the secure boot chain on millions of iPhones and other Apple devices.. What: A newly disclosed BootROM exploit affecting Apple's A12 and A13 chips gives researchers a way to break the secure boot chain on millions of iPhones and other Apple devices.. When: 2026-06-19T16:02:00+00:00. How: Because the vulnerability resides in immutable BootROM code burned into silicon during manufacturing, it cannot be patched. Action: See Arabic action below.",
-    "summary_ar": "من: A newly disclosed BootROM exploit affecting Apple's A12 and A13 chips gives researchers a way to break the secure boot chain on millions of iPhones and other Apple devices.. ماذا: A newly disclosed BootROM exploit affecting Apple's A12 and A13 chips gives researchers a way to break the secure boot chain on millions of iPhones and other Apple devices.. متى: 2026-06-19T16:02:00+00:00. كيف: Because the vulnerability resides in immutable BootROM code burned into silicon during manufacturing, it cannot be patched.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Patch/Update",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5241038.jpg?imageId=5241038&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/19/researchers-drop-checkm8-style-bootrom-exploit-for-a12-and-a13-iphones/5259028"
-    ]
-  },
-  {
-    "id": "89ac8762173368d49822b42f",
-    "title": "AutoJack Attack Lets One Web Page Hijack AI Agent for Host Code Execution",
-    "link": "https://thehackernews.com/2026/06/autojack-attack-lets-one-web-page.html",
-    "published": "2026-06-19T15:30:47+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Microsoft researchers have detailed an exploit chain, named&nbsp;AutoJack, that turns an AI browsing agent into a delivery vehicle for remote code execution.. What: AutoJack Attack Lets One Web Page Hijack AI Agent for Host Code Execution. When: 2026-06-19T15:30:47+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft researchers have detailed an exploit chain, named&nbsp;AutoJack, that turns an AI browsing agent into a delivery vehicle for remote code execution.. ماذا: AutoJack Attack Lets One Web Page Hijack AI Agent for Host Code Execution. متى: 2026-06-19T15:30:47+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3wJOg5Y5vAn_dM0DcIB6SwV2B34iO0H-moeyuWLJ_DF1KgEEZMBGtKPDXYk0pL4wclWbnSmOB74sqReSZoGI2_SwUSzKSscUxEdvuJFx_sCIfU7UplU2k5s4UA0cOVAZT_s80PDTek6OGfrsnE8f6QxrQU58rBqPiuk_J__Yja3YNzZLzd-6s8Ji1PBhc/s1600/agent.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/autojack-attack-lets-one-web-page.html"
-    ]
-  },
-  {
-    "id": "9007e463735dad9a968e2495",
-    "title": "In Other News: Apple Patches Beats Eavesdropping Flaw, DOT Closes Delta CrowdStrike Probe, AWS Continuum",
-    "link": "https://www.securityweek.com/in-other-news-apple-patches-beats-eavesdropping-flaw-dot-closes-delta-crowdstrike-probe-aws-continuum/",
-    "published": "2026-06-19T15:23:36+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The post In Other News: Apple Patches Beats Eavesdropping Flaw, DOT Closes Delta CrowdStrike Probe, AWS Continuum appeared first on SecurityWeek .. What: Other noteworthy stories that might have slipped under the radar: Android TV botnet Popa linked to Israeli firm, Velvet Ant maintained decade-long stealth, unpatched GCP Config Connector flaw enables takeover.. When: 2026-06-19T15:23:36+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The post In Other News: Apple Patches Beats Eavesdropping Flaw, DOT Closes Delta CrowdStrike Probe, AWS Continuum appeared first on SecurityWeek .. ماذا: Other noteworthy stories that might have slipped under the radar: Android TV botnet Popa linked to Israeli firm, Velvet Ant maintained decade-long stealth, unpatched GCP Config Connector flaw enables takeover.. متى: 2026-06-19T15:23:36+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Patch/Update",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-    "sources": [
-      "https://www.securityweek.com/in-other-news-apple-patches-beats-eavesdropping-flaw-dot-closes-delta-crowdstrike-probe-aws-continuum/"
-    ]
-  },
-  {
-    "id": "e09f4627e2dcbe64b47b89c2",
-    "title": "The Ninja Creami just dropped to an all time low price for Prime Day - and I recommend one",
-    "link": "https://www.zdnet.com/article/ninja-creami-amazon-prime-day-2026-deal/",
-    "published": "2026-06-19T15:21:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The Ninja Creami just dropped to an all time low price for Prime Day - and I recommend one. What: The Ninja Creami just dropped to an all time low price for Prime Day - and I recommend one. When: 2026-06-19T15:21:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Ninja Creami just dropped to an all time low price for Prime Day - and I recommend one. ماذا: The Ninja Creami just dropped to an all time low price for Prime Day - and I recommend one. متى: 2026-06-19T15:21:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/38bc96e655f0154439e4cb3120293b588fc48165/2026/06/15/7eb18e8f-542d-4554-a07b-084d7aa0b47b/ninja-creami.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/ninja-creami-amazon-prime-day-2026-deal/"
-    ]
-  },
-  {
-    "id": "fab4d939adcab77392fce4be",
-    "title": "Operation Endgame Disrupts SocGholish Servers, Cleans 14,971 WordPress Sites",
-    "link": "https://thehackernews.com/2026/06/operation-endgame-disrupts-socgholish.html",
-    "published": "2026-06-19T15:07:54+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Operation Endgame Disrupts SocGholish Servers, Cleans 14,971 WordPress Sites. What: Operation Endgame Disrupts SocGholish Servers, Cleans 14,971 WordPress Sites. When: 2026-06-19T15:07:54+00:00. How: Dutch law enforcement authorities, along with counterparts from Canada , Germany, and the U.S., have disrupted malicious infrastructure associated with SocGholish and cleaned up nearly 15,000 infected WordPress websites. Action: See Arabic action below.",
-    "summary_ar": "من: Operation Endgame Disrupts SocGholish Servers, Cleans 14,971 WordPress Sites. ماذا: Operation Endgame Disrupts SocGholish Servers, Cleans 14,971 WordPress Sites. متى: 2026-06-19T15:07:54+00:00. كيف: Dutch law enforcement authorities, along with counterparts from Canada , Germany, and the U.S., have disrupted malicious infrastructure associated with SocGholish and cleaned up nearly 15,000 infected WordPress websites.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-D7cu6ZQpoZXfPa_eYHuQijjkt6mJRjmoIS9eSnCGPPgyXNz-AChti_zkCGmlefTdBm5bvbyxXbrJVbpVJIneqvDmIMR8t7gXEyBn2JJFrZLW-hTbo_e8UHBFuh9tfki-QyVk2g5_XqbbSX52HYTNSpNzJng8lMfZiIHT3pMQBTjTeZwSqx2khJt2uAk/s1600/endgame.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/operation-endgame-disrupts-socgholish.html"
     ]
   }
 ]
