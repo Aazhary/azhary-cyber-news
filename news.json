@@ -1,5 +1,151 @@
 [
   {
+    "id": "45b9ec9960f02c633b589eb7",
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "published": "2026-12-17T22:35:32+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall. What: Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall. When: 2026-12-17T22:35:32+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall. ماذا: Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall. متى: 2026-12-17T22:35:32+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+    ]
+  },
+  {
+    "id": "1841d98a15da8fdf6d78ceb9",
+    "title": "Inception joins the ARTEX hacking party",
+    "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+    "published": "2026-12-17T22:28:50+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers.. What: Inception joins the ARTEX hacking party. When: 2026-12-17T22:28:50+00:00. How: Like ShinyHunters, Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments. Action: See Arabic action below.",
+    "summary_ar": "من: Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers.. ماذا: Inception joins the ARTEX hacking party. متى: 2026-12-17T22:28:50+00:00. كيف: Like ShinyHunters, Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/226936.jpg?imageId=226936&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"
+    ]
+  },
+  {
+    "id": "70b76dc05735757c9aef9a04",
+    "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+    "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+    "published": "2026-12-17T22:02:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report.. What: They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after.. When: 2026-12-17T22:02:00+00:00. How: Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains. Action: See Arabic action below.",
+    "summary_ar": "من: “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report.. ماذا: They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after.. متى: 2026-12-17T22:02:00+00:00. كيف: Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-51936"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/249321.jpg?imageId=249321&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+    ]
+  },
+  {
+    "id": "166f2de1005adfa4930321d3",
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "published": "2026-12-17T21:30:07+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.. What: What We Missed: Chinese Code Found in Air Force's Platform One. When: 2026-12-17T21:30:07+00:00. How: What We Missed: Chinese Code Found in Air Force's Platform One Action: See Arabic action below.",
+    "summary_ar": "من: In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.. ماذا: What We Missed: Chinese Code Found in Air Force's Platform One. متى: 2026-12-17T21:30:07+00:00. كيف: What We Missed: Chinese Code Found in Air Force's Platform One. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
+    ]
+  },
+  {
+    "id": "cf5b9fac024d8cc82f4cb45d",
+    "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+    "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+    "published": "2026-12-17T21:06:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: OpenAI's GPT-6.3 Astra can infer some four-digit iPhone passcodes from videos showing thumb movements but not the screen, according to a small test by benchmarking platform Intelligence.. What: The team tested five videos and reported that the model identified the correct passcode within ten guesses in four cases.. When: 2026-12-17T21:06:00+00:00. How: John Fish, a member of Intelligence's technical staff, said the videos fed to the models were taken using a MacBook webcam, and that it would be feasible to record the same type of clip in public or on a video call \"without being noticed.\" The Register asked OpenAI if it was aware of the use case, but it did not respond. Action: See Arabic action below.",
+    "summary_ar": "من: OpenAI's GPT-6.3 Astra can infer some four-digit iPhone passcodes from videos showing thumb movements but not the screen, according to a small test by benchmarking platform Intelligence.. ماذا: The team tested five videos and reported that the model identified the correct passcode within ten guesses in four cases.. متى: 2026-12-17T21:06:00+00:00. كيف: John Fish, a member of Intelligence's technical staff, said the videos fed to the models were taken using a MacBook webcam, and that it would be feasible to record the same type of clip in public or on a video call \"without being noticed.\" The Register asked OpenAI if it was aware of the use case, but it did not respond.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5220288.jpg?imageId=5220288&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+    ]
+  },
+  {
+    "id": "5647344ed0c6eaa75262b642",
+    "title": "Imagine a social network without the surveillance",
+    "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+    "published": "2026-12-17T20:32:23+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Related work includes Apple's peer-to-peer file exchange protocol for AirDrop, and variations on the implementation of private set intersection.. What: Imagine a social network without the surveillance. When: 2026-12-17T20:32:23+00:00. How: Benoliel suggests an alternative approach, Mutual Contact Discovery (MCD), an open source protocol for finding contacts on a network (Nodle in this case) and connecting with them, without revealing your personal contacts to the network. Action: See Arabic action below.",
+    "summary_ar": "من: Related work includes Apple's peer-to-peer file exchange protocol for AirDrop, and variations on the implementation of private set intersection.. ماذا: Imagine a social network without the surveillance. متى: 2026-12-17T20:32:23+00:00. كيف: Benoliel suggests an alternative approach, Mutual Contact Discovery (MCD), an open source protocol for finding contacts on a network (Nodle in this case) and connecting with them, without revealing your personal contacts to the network.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317498.jpg?imageId=5317498&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494"
+    ]
+  },
+  {
+    "id": "03ae1b5cd9473d939bfcba06",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "published": "2026-12-17T20:19:23+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Booking.com warns of third-party breach exposing ID verification data. What: Booking.com warns of third-party breach exposing ID verification data. When: 2026-12-17T20:19:23+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Booking.com warns of third-party breach exposing ID verification data. ماذا: Booking.com warns of third-party breach exposing ID verification data. متى: 2026-12-17T20:19:23+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    ]
+  },
+  {
+    "id": "abc6c2fe5d52cfc4475a38d5",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "published": "2026-12-17T19:48:21+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution. What: One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.. When: 2026-12-17T19:48:21+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution. ماذا: One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.. متى: 2026-12-17T19:48:21+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    ]
+  },
+  {
     "id": "2dd4c3192c332eabb412d125",
     "title": "Redis suffers security breach exposing customer database backups",
     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
