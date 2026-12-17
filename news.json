@@ -1,12 +1,204 @@
 [
   {
+    "id": "f4b5158ae10b7913e337e79e",
+    "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+    "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+    "published": "2026-12-17T15:05:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language PHP Releases Patches Fixing New Series of Critical Vulnerabilities. What: A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language PHP Releases Patches Fixing New Series of Critical Vulnerabilities. When: 2026-12-17T15:05:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language PHP Releases Patches Fixing New Series of Critical Vulnerabilities. ماذا: A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language PHP Releases Patches Fixing New Series of Critical Vulnerabilities. متى: 2026-12-17T15:05:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [
+      "CVE-2026-73749"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/24a9eccf-c840-4b1a-b36b-b4ac0596a8e3.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+      "https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/",
+      "https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/",
+      "https://www.securityweek.com/hpe-patches-critical-rce-vulnerabilities-in-aos-cx/",
+      "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/"
+    ]
+  },
+  {
+    "id": "0a2deefea7204723ca72ca6f",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "published": "2026-12-17T15:01:11+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: NemesIIS exploitation: From reconnaissance to ransomware. What: NemesIIS exploitation: From reconnaissance to ransomware. When: 2026-12-17T15:01:11+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: NemesIIS exploitation: From reconnaissance to ransomware. ماذا: NemesIIS exploitation: From reconnaissance to ransomware. متى: 2026-12-17T15:01:11+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Patch/Update",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/posts/2026/12/16/header-image.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    ]
+  },
+  {
+    "id": "02aab09c59176a55608955b8",
+    "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+    "link": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+    "published": "2026-12-17T15:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes. What: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes. When: 2026-12-17T15:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes. ماذا: DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes. متى: 2026-12-17T15:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/7593267c-0940-4598-83ca-23f78d562714.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/"
+    ]
+  },
+  {
+    "id": "a82e564db209e945f641c3ed",
+    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "published": "2026-12-17T14:55:00+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.. What: The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.. When: 2026-12-17T14:55:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.. ماذا: The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.. متى: 2026-12-17T14:55:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    ]
+  },
+  {
+    "id": "d5942b39bff049f3b00debce",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "published": "2026-12-17T14:49:19+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment. What: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.. When: 2026-12-17T14:49:19+00:00. How: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. Action: See Arabic action below.",
+    "summary_ar": "من: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment. ماذا: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.. متى: 2026-12-17T14:49:19+00:00. كيف: Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    ]
+  },
+  {
+    "id": "8b06de24739f252f54b193af",
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "published": "2026-12-17T14:41:17+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Redis Development Systems Hacked, Customer Data Exposed. What: Redis Development Systems Hacked, Customer Data Exposed. When: 2026-12-17T14:41:17+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Redis Development Systems Hacked, Customer Data Exposed. ماذا: Redis Development Systems Hacked, Customer Data Exposed. متى: 2026-12-17T14:41:17+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Redis.jpeg",
+    "sources": [
+      "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    ]
+  },
+  {
+    "id": "47e946e8474111da13238ae4",
+    "title": "Threat landscape for industrial automation systems. Q3 2026",
+    "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+    "published": "2026-12-17T14:28:47+00:00",
+    "source": "securelist.com",
+    "summary_en": "Who: Malicious objects from different categories In Q3 2026, Kaspersky security solutions blocked malware from 10,410 malware families of various categories on industrial automation systems.. What: Threat landscape for industrial automation systems. Q3 2026. When: 2026-12-17T14:28:47+00:00. How: All threats In Q3 2026, the percentage of ICS computers on which malicious objects were blocked increased slightly and reached 19.17%. Action: See Arabic action below.",
+    "summary_ar": "من: Malicious objects from different categories In Q3 2026, Kaspersky security solutions blocked malware from 10,410 malware families of various categories on industrial automation systems.. ماذا: Threat landscape for industrial automation systems. Q3 2026. متى: 2026-12-17T14:28:47+00:00. كيف: All threats In Q3 2026, the percentage of ICS computers on which malicious objects were blocked increased slightly and reached 19.17%.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2017-11882"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/17101704/industrial-threat-report_3_securelist-featured_1200x600_x2.jpg",
+    "sources": [
+      "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "https://securelist.com/industrial-threat-report-q2-2026/121159/",
+      "https://securelist.com/industrial-threat-report-q1-2026/120643/",
+      "https://securelist.com/industrial-threat-report-q4-2025/119392/",
+      "https://securelist.com/industrial-threat-report-q3-2025/118602/"
+    ]
+  },
+  {
+    "id": "4c83a0ad4a3da12a49a5e1da",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "published": "2026-12-17T14:27:54+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Hackers now exploit max-severity SAP NetWeaver flaw in attacks. What: Hackers now exploit max-severity SAP NetWeaver flaw in attacks. When: 2026-12-17T14:27:54+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Hackers now exploit max-severity SAP NetWeaver flaw in attacks. ماذا: Hackers now exploit max-severity SAP NetWeaver flaw in attacks. متى: 2026-12-17T14:27:54+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    ]
+  },
+  {
+    "id": "f585c5791cb60ecd2f126948",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "published": "2026-12-17T14:24:20+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical. What: AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical. When: 2026-12-17T14:24:20+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical. ماذا: AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical. متى: 2026-12-17T14:24:20+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    ]
+  },
+  {
+    "id": "b0e69f87d5662700da826b3f",
+    "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+    "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+    "published": "2026-12-17T14:20:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it.. What: Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January. When: 2026-12-17T14:20:00+00:00. How: The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it.. ماذا: Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January. متى: 2026-12-17T14:20:00+00:00. كيف: The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317300.jpg?imageId=5317300&x=0&y=6.39&cropw=100&croph=71.67&panox=0&panoy=6.39&panow=100&panoh=71.67&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
+    ]
+  },
+  {
     "id": "d9b985d9de324dc01306a37e",
     "title": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming",
     "link": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
-    "published": "2026-12-17T08:06:00+00:00",
+    "published": "2026-12-17T14:00:01+00:00",
     "source": "sentinelone.com",
-    "summary_en": "Who: ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming. What: In November, the FBI warned that ARTEX, an AI-driven attack framework, lets \"threat actors with minimal technical expertise\" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours.. When: 2026-12-17T08:06:00+00:00. How: Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe. Action: See Arabic action below.",
-    "summary_ar": "من: ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming. ماذا: In November, the FBI warned that ARTEX, an AI-driven attack framework, lets \"threat actors with minimal technical expertise\" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours.. متى: 2026-12-17T08:06:00+00:00. كيف: Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "summary_en": "Who: ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming. What: In November, the FBI warned that ARTEX, an AI-driven attack framework, lets \"threat actors with minimal technical expertise\" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours.. When: 2026-12-17T14:00:01+00:00. How: Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe. Action: See Arabic action below.",
+    "summary_ar": "من: ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming. ماذا: In November, the FBI warned that ARTEX, an AI-driven attack framework, lets \"threat actors with minimal technical expertise\" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours.. متى: 2026-12-17T14:00:01+00:00. كيف: Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
     "category": "Data Breach",
     "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
     "cves": [],
@@ -18,13 +210,85 @@
     ]
   },
   {
+    "id": "771b1127b839f670344daf4f",
+    "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+    "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+    "published": "2026-12-17T14:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups Redis Swaps Signing Key After Attack on Its Build Systems. What: Redis Swaps Signing Key After Attack on Its Build Systems. When: 2026-12-17T14:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups Redis Swaps Signing Key After Attack on Its Build Systems. ماذا: Redis Swaps Signing Key After Attack on Its Build Systems. متى: 2026-12-17T14:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/6232a8c5-41fc-4160-a555-421b15baaf9a.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+    ]
+  },
+  {
+    "id": "55e2313eebdbc5543e99d3a0",
+    "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
+    "link": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
+    "published": "2026-12-17T13:57:54+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027. What: Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027. When: 2026-12-17T13:57:54+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027. ماذا: Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027. متى: 2026-12-17T13:57:54+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/"
+    ]
+  },
+  {
+    "id": "7df030751b5ec4884d8aaa7a",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "published": "2026-12-17T13:51:19+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.. What: Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.. When: 2026-12-17T13:51:19+00:00. How: Candiru is an Israeli company that sells Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests Action: See Arabic action below.",
+    "summary_ar": "من: Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.. ماذا: Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.. متى: 2026-12-17T13:51:19+00:00. كيف: Candiru is an Israeli company that sells Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    ]
+  },
+  {
+    "id": "6183de788c54d1c264c27b4b",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "published": "2026-12-17T13:24:48+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: TikTok fined $2 bilion in Europe over addictive design. What: TikTok fined $2 bilion in Europe over addictive design. When: 2026-12-17T13:24:48+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: TikTok fined $2 bilion in Europe over addictive design. ماذا: TikTok fined $2 bilion in Europe over addictive design. متى: 2026-12-17T13:24:48+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    ]
+  },
+  {
     "id": "5489ddf4d8e51fec264d36be",
     "title": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
     "link": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
-    "published": "2026-12-17T08:05:00+00:00",
+    "published": "2026-12-17T13:00:01+00:00",
     "source": "sentinelone.com",
-    "summary_en": "Who: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. What: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. When: 2026-12-17T08:05:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. ماذا: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. متى: 2026-12-17T08:05:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "summary_en": "Who: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. What: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. When: 2026-12-17T13:00:01+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. ماذا: SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses. متى: 2026-12-17T13:00:01+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "category": "Policy/Advisory",
     "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "cves": [],
@@ -33,6 +297,388 @@
     "image": "",
     "sources": [
       "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/"
+    ]
+  },
+  {
+    "id": "f70f60f0ffc4619ee24d0fea",
+    "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+    "link": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+    "published": "2026-12-17T13:00:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: ARTEX-Like Frameworks Account for Third of Critical Incidents. What: ARTEX-Like Frameworks Account for Third of Critical Incidents. When: 2026-12-17T13:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: ARTEX-Like Frameworks Account for Third of Critical Incidents. ماذا: ARTEX-Like Frameworks Account for Third of Critical Incidents. متى: 2026-12-17T13:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/4b076d83-cc5a-47b2-a1f5-6fead1f4cc44.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/"
+    ]
+  },
+  {
+    "id": "ca8922956f250cd86acb18a0",
+    "title": "Oura’s year-end report reveals the workout that dominated 2026",
+    "link": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
+    "published": "2026-12-17T13:00:00+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: Oura’s year-end report reveals the workout that dominated 2026. What: Oura’s year-end report reveals the workout that dominated 2026. When: 2026-12-17T13:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Oura’s year-end report reveals the workout that dominated 2026. ماذا: Oura’s year-end report reveals the workout that dominated 2026. متى: 2026-12-17T13:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/"
+    ]
+  },
+  {
+    "id": "f0b359787748b7df35083089",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "published": "2026-12-17T12:57:41+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers. What: Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).. When: 2026-12-17T12:57:41+00:00. How: Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). Action: See Arabic action below.",
+    "summary_ar": "من: Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers. ماذا: Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).. متى: 2026-12-17T12:57:41+00:00. كيف: Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    ]
+  },
+  {
+    "id": "09daa46bdf04485bef93f484",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "published": "2026-12-17T12:40:00+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry.. What: While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp; On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027. When: 2026-12-17T12:40:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry.. ماذا: While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp; On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027. متى: 2026-12-17T12:40:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Threat/Attack",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    ]
+  },
+  {
+    "id": "4181c01c2849daffda231053",
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "published": "2026-12-17T12:34:51+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: US Justice Department Reportedly Hacked via NemesIIS Vulnerability. What: Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.. When: 2026-12-17T12:34:51+00:00. How: The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek . Action: See Arabic action below.",
+    "summary_ar": "من: US Justice Department Reportedly Hacked via NemesIIS Vulnerability. ماذا: Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.. متى: 2026-12-17T12:34:51+00:00. كيف: The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/US-Justice-Department.jpeg",
+    "sources": [
+      "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+    ]
+  },
+  {
+    "id": "9f5a42575fc3ec9506ae8eff",
+    "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+    "link": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+    "published": "2026-12-17T12:30:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations. What: Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations. When: 2026-12-17T12:30:00+00:00. How: Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations Action: See Arabic action below.",
+    "summary_ar": "من: Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations. ماذا: Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations. متى: 2026-12-17T12:30:00+00:00. كيف: Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/9bdd3e04-c886-4675-8983-23334496de6c.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/"
+    ]
+  },
+  {
+    "id": "8ddd4bedfa18bb2b157f73af",
+    "title": "MySQL database dump left online for anyone to download",
+    "link": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+    "published": "2026-12-17T12:27:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: MySQL database dump left online for anyone to download. What: MySQL database dump left online for anyone to download. When: 2026-12-17T12:27:00+00:00. How: \"The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root.\" To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had. Action: See Arabic action below.",
+    "summary_ar": "من: MySQL database dump left online for anyone to download. ماذا: MySQL database dump left online for anyone to download. متى: 2026-12-17T12:27:00+00:00. كيف: \"The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root.\" To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317152.jpg?imageId=5317152&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
+    ]
+  },
+  {
+    "id": "d38ef773975dc9b698c33056",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "published": "2026-12-17T12:21:42+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.. What: [...] Microsoft: Users may need to reinstall Windows to fix update failures. When: 2026-12-17T12:21:42+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.. ماذا: [...] Microsoft: Users may need to reinstall Windows to fix update failures. متى: 2026-12-17T12:21:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    ]
+  },
+  {
+    "id": "0187562893802501f5fdbf28",
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "published": "2026-12-17T11:53:15+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .. What: Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability. When: 2026-12-17T11:53:15+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .. ماذا: Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability. متى: 2026-12-17T11:53:15+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/exploit-cyberattack-hacking.webp",
+    "sources": [
+      "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+    ]
+  },
+  {
+    "id": "a4cbce35b16860cf6eacb994",
+    "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+    "link": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+    "published": "2026-12-17T11:43:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Hackers net Liverpool FC fans' personal data in Yotpo break-in. What: The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected.. When: 2026-12-17T11:43:00+00:00. How: In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. Action: See Arabic action below.",
+    "summary_ar": "من: Hackers net Liverpool FC fans' personal data in Yotpo break-in. ماذا: The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected.. متى: 2026-12-17T11:43:00+00:00. كيف: In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317262.jpg?imageId=5317262&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
+    ]
+  },
+  {
+    "id": "ec7ab52d85d4e7915eec05a0",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "published": "2026-12-17T11:30:39+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Google has agreed to pay $1 billion to settle with the U.S.. What: Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations. When: 2026-12-17T11:30:39+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Google has agreed to pay $1 billion to settle with the U.S.. ماذا: Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations. متى: 2026-12-17T11:30:39+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    ]
+  },
+  {
+    "id": "c89dadd631bb27bb2fdb934e",
+    "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+    "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+    "published": "2026-12-17T11:20:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: N0n Group Makes Up Quarter of Ransomware Attacks in November. What: N0n Group Makes Up Quarter of Ransomware Attacks in November. When: 2026-12-17T11:20:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: N0n Group Makes Up Quarter of Ransomware Attacks in November. ماذا: N0n Group Makes Up Quarter of Ransomware Attacks in November. متى: 2026-12-17T11:20:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/01be0890-0e2b-401b-bc4f-8638e7367623.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/"
+    ]
+  },
+  {
+    "id": "f5301bb035a0cab95635d75b",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "published": "2026-12-17T11:19:46+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.. What: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.. When: 2026-12-17T11:19:46+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.. ماذا: Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.. متى: 2026-12-17T11:19:46+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    ]
+  },
+  {
+    "id": "8d05e35d6bc5176e42167fa4",
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "published": "2026-12-17T10:54:33+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Abbott Data Breach Reportedly Impacts 14.5 Million People. What: The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .. When: 2026-12-17T10:54:33+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Abbott Data Breach Reportedly Impacts 14.5 Million People. ماذا: The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .. متى: 2026-12-17T10:54:33+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Abbott.jpeg",
+    "sources": [
+      "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+    ]
+  },
+  {
+    "id": "399e2435fe2b33363edde3fc",
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "published": "2026-12-17T10:37:49+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .. What: The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .. When: 2026-12-17T10:37:49+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .. ماذا: The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .. متى: 2026-12-17T10:37:49+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Cisco-switches-network.jpeg",
+    "sources": [
+      "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+    ]
+  },
+  {
+    "id": "94b0f5e33b2f4b6133b712cd",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "published": "2026-12-17T10:00:00+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: New GhostBroker Android malware uses 133 exploits to root devices. What: New GhostBroker Android malware uses 133 exploits to root devices. When: 2026-12-17T10:00:00+00:00. How: A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. Action: See Arabic action below.",
+    "summary_ar": "من: New GhostBroker Android malware uses 133 exploits to root devices. ماذا: New GhostBroker Android malware uses 133 exploits to root devices. متى: 2026-12-17T10:00:00+00:00. كيف: A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    ]
+  },
+  {
+    "id": "f3a2d2021289b864d0dbf4b4",
+    "title": "Kids' card details caught up in HyperJar payment processor breach",
+    "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+    "published": "2026-12-17T09:30:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality.. What: HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children.. When: 2026-12-17T09:30:00+00:00. How: \"HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams.\" It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. Action: See Arabic action below.",
+    "summary_ar": "من: In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality.. ماذا: HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children.. متى: 2026-12-17T09:30:00+00:00. كيف: \"HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams.\" It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317056.jpg?imageId=5317056&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+    ]
+  },
+  {
+    "id": "7852360d63cf3c339dda48b6",
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "published": "2026-12-17T08:47:35+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17. What: The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.. When: 2026-12-17T08:47:35+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17. ماذا: The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.. متى: 2026-12-17T08:47:35+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Policy/Advisory",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    ]
+  },
+  {
+    "id": "7829509fb294d566f17e9d13",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "published": "2026-12-17T08:36:28+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs. What: Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.. When: 2026-12-17T08:36:28+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs. ماذا: Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.. متى: 2026-12-17T08:36:28+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Patch/Update",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    ]
+  },
+  {
+    "id": "f999c1ba40bf221c7327df73",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "published": "2026-12-17T08:30:11+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing. What: Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.. When: 2026-12-17T08:30:11+00:00. How: The activity, observed by Proofpoint between November 2025 and September 2026, revolves Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing Action: See Arabic action below.",
+    "summary_ar": "من: Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing. ماذا: Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.. متى: 2026-12-17T08:30:11+00:00. كيف: The activity, observed by Proofpoint between November 2025 and September 2026, revolves Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    ]
+  },
+  {
+    "id": "d84bdc102e8211378d313d27",
+    "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
+    "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
+    "published": "2026-12-17T08:23:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft. What: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft. When: 2026-12-17T08:23:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft. ماذا: ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft. متى: 2026-12-17T08:23:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/53e84d8a-43d5-4491-af48-439540917b7c.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/"
     ]
   },
   {
@@ -441,12 +1087,12 @@
   },
   {
     "id": "8f368a1d38a4e7c961b57d71",
-    "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+    "title": "Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround",
     "link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
     "published": "2026-12-16T16:57:43+00:00",
     "source": "zdnet.com",
-    "summary_en": "Who: Here’s what you need to know about Google’s upcoming changes to Gmail.. What: Gmail won’t let you “Send as” another email address anymore – but there’s a workaround. When: 2026-12-16T16:57:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Here’s what you need to know about Google’s upcoming changes to Gmail.. ماذا: Gmail won’t let you “Send as” another email address anymore – but there’s a workaround. متى: 2026-12-16T16:57:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "summary_en": "Who: Here’s what you need to know about Google’s upcoming changes to Gmail.. What: Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround. When: 2026-12-16T16:57:43+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Here’s what you need to know about Google’s upcoming changes to Gmail.. ماذا: Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround. متى: 2026-12-16T16:57:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "category": "General",
     "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "cves": [],
@@ -5373,7 +6019,9 @@
       "CVE-2024-38475",
       "CVE-2026-105519",
       "CVE-2026-142748",
-      "CVE-2026-41948"
+      "CVE-2026-41948",
+      "cve-2026-105519",
+      "cve-2026-142748"
     ],
     "cvss": [],
     "impacted": [],
@@ -7461,7 +8109,18 @@
     "impacted": [],
     "image": "https://www.bleepstatic.com/content/hl-images/2023/02/13/0_Windows_11.jpg",
     "sources": [
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127648-and-kb5126653-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-cumulative-updates-kb5124008-and-kb5122880-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5121003-and-kb5120240-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5094126-and-kb5093998-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5089549-and-kb5087420-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-cumulative-updates-kb5083769-and-kb5082052-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5079473-and-kb5078883-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5077181-and-kb5075941-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5074109-and-kb5073455-cumulative-updates-released/",
+      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5072033-and-kb5071417-cumulative-updates-released/"
     ]
   },
   {
@@ -20417,28 +21076,6 @@
     ]
   },
   {
-    "id": "3049d4149a83870d7f460dc6",
-    "title": "PHP Patches Seven Critical RCE Vulnerabilities",
-    "link": "https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/",
-    "published": "2026-11-19T15:54:20+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: PHP Patches Seven Critical RCE Vulnerabilities. What: PHP Patches Seven Critical RCE Vulnerabilities. When: 2026-11-19T15:54:20+00:00. How: The post PHP Patches Seven Critical RCE Vulnerabilities appeared first on SecurityWeek . Action: See Arabic action below.",
-    "summary_ar": "من: PHP Patches Seven Critical RCE Vulnerabilities. ماذا: PHP Patches Seven Critical RCE Vulnerabilities. متى: 2026-11-19T15:54:20+00:00. كيف: The post PHP Patches Seven Critical RCE Vulnerabilities appeared first on SecurityWeek .. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-73749"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
-    "sources": [
-      "https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/",
-      "https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/",
-      "https://www.securityweek.com/hpe-patches-critical-rce-vulnerabilities-in-aos-cx/"
-    ]
-  },
-  {
     "id": "235c84100afc4ae3b9ccd89a",
     "title": "CyberPower PowerPanel Exploited to Run Malicious Code on Domain Controller",
     "link": "https://www.infosecurity-magazine.com/news/ups-software-abused-domain/",
@@ -20454,24 +21091,6 @@
     "image": "https://assets.infosecurity-magazine.com/webpage/og/d1123b85-ca66-448e-a350-d86e19320167.jpg",
     "sources": [
       "https://www.infosecurity-magazine.com/news/ups-software-abused-domain/"
-    ]
-  },
-  {
-    "id": "71178773ef2a8420359c1d4d",
-    "title": "PHP Releases Patches to Fix 18 Vulnerabilities",
-    "link": "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/",
-    "published": "2026-11-19T15:28:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: PHP has released security updates addressing 18 vulnerabilities, including critical remote code execution flaws affecting session handling PHP Releases Patches to Fix 18 Vulnerabilities. What: PHP has released security updates addressing 18 vulnerabilities, including critical remote code execution flaws affecting session handling PHP Releases Patches to Fix 18 Vulnerabilities. When: 2026-11-19T15:28:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: PHP has released security updates addressing 18 vulnerabilities, including critical remote code execution flaws affecting session handling PHP Releases Patches to Fix 18 Vulnerabilities. ماذا: PHP has released security updates addressing 18 vulnerabilities, including critical remote code execution flaws affecting session handling PHP Releases Patches to Fix 18 Vulnerabilities. متى: 2026-11-19T15:28:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/7046afc7-16fd-4c37-89d5-5e8cce1a9444.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/"
     ]
   },
   {
@@ -28411,34 +29030,6 @@
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt048c697c8a84cb6c/6af31954c9740413639c4243/Gorodenkoff-developer-coding-shutterstock.png?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github"
-    ]
-  },
-  {
-    "id": "33bc3cf0f92e3e703e61a372",
-    "title": "Windows 11 KB5132061 & KB5131087 cumulative updates released",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released/",
-    "published": "2026-11-10T18:33:26+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Microsoft has released the Patch Tuesday Windows 11 and cumulative updates for versions 26H2/25H2/24H2 and 23H2 to fix security vulnerabilities and bugs, and add new features.. What: Microsoft has released the Patch Tuesday Windows 11 and cumulative updates for versions 26H2/25H2/24H2 and 23H2 to fix security vulnerabilities and bugs, and add new features.. When: 2026-11-10T18:33:26+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft has released the Patch Tuesday Windows 11 and cumulative updates for versions 26H2/25H2/24H2 and 23H2 to fix security vulnerabilities and bugs, and add new features.. ماذا: Microsoft has released the Patch Tuesday Windows 11 and cumulative updates for versions 26H2/25H2/24H2 and 23H2 to fix security vulnerabilities and bugs, and add new features.. متى: 2026-11-10T18:33:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2024/07/18/Windows11.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127648-and-kb5126653-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-cumulative-updates-kb5124008-and-kb5122880-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5121003-and-kb5120240-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5094126-and-kb5093998-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5089549-and-kb5087420-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-cumulative-updates-kb5083769-and-kb5082052-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5079473-and-kb5078883-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5077181-and-kb5075941-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5074109-and-kb5073455-cumulative-updates-released/",
-      "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5072033-and-kb5071417-cumulative-updates-released/"
     ]
   },
   {
@@ -38894,7 +39485,17 @@
     "impacted": [],
     "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
     "sources": [
-      "https://www.securityweek.com/upwind-security-raises-400-million-at-3-8-billion-valuation/"
+      "https://www.securityweek.com/upwind-security-raises-400-million-at-3-8-billion-valuation/",
+      "https://www.securityweek.com/island-raises-400-million-at-6-4-billion-valuation/",
+      "https://www.securityweek.com/cyera-raises-400-million-at-12-billion-valuation/",
+      "https://www.securityweek.com/dream-raises-260-million-at-3-billion-valuation/",
+      "https://www.securityweek.com/cyera-raises-600-million-at-12-billion-valuation/",
+      "https://www.securityweek.com/socket-raises-60-million-at-1-billion-valuation/",
+      "https://www.securityweek.com/blockchain-intelligence-firm-trm-labs-raises-70-million-at-1-billion-valuation/",
+      "https://www.securityweek.com/aikido-security-raises-60-million-at-1-billion-valuation/",
+      "https://www.securityweek.com/identity-security-firm-saviynt-raises-700-million-at-3-billion-valuation/",
+      "https://www.securityweek.com/torq-raises-140-million-at-1-2-billion-valuation/",
+      "https://www.securityweek.com/cyera-raises-400-million-at-9-billion-valuation/"
     ]
   },
   {
@@ -44643,6 +45244,24 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-PokIxnQKc5RkxwrgRCR7Aaw8sjbkT1F4TQWCIG2V_rhQVKp8CJgtivgF5Zns45rObi0Tf-e9FDBXdX0L7OUshol00GvpiQhAi3SUAa72DV-bjeDu2oNzET9uV_cIQV2U9jSXGC2qiWWOr00M1ZYPAtcaWJNSn2_IH_BwPWVaUEqqjpmUSgfhIvRUdbY/s1600/tor-ssh.jpg",
     "sources": [
       "https://thehackernews.com/2026/10/attackers-hijacked-over-300-tor-exit.html"
+    ]
+  },
+  {
+    "id": "1208df3b3557942f6d14e942",
+    "title": "Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches",
+    "link": "https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/",
+    "published": "2026-10-21T10:20:00+00:00",
+    "source": "infosecurity-magazine.com",
+    "summary_en": "Who: Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches. What: Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches. When: 2026-10-21T10:20:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches. ماذا: Critical PHP Vulnerabilities Leaked Ahead of Scheduled Security Patches. متى: 2026-10-21T10:20:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Patch/Update",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://assets.infosecurity-magazine.com/webpage/og/25ae8a4a-1e79-434b-8264-96b509c1fa71.jpg",
+    "sources": [
+      "https://www.infosecurity-magazine.com/news/critical-php-vulnerabilities-leaked/"
     ]
   },
   {
@@ -62767,33 +63386,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhitRqKj3-JlcQ69xxlsxJs80aq7MNxgAc_VrV-TCrHGTVEwdWKIdvAiwB4szXMT3cRKpkzCRVObZxAO47CLl3JWLRerxVSITKy9xorsP-XY212M07JzDkZ7VXOA-r0maycB0jMv0r5Kl3q0VgrxpoeYfHJ_gkeXbzXLKz_3gAhDGy1ML06lfta_5w8u_Xo/s1600/1000110893.jpg",
     "sources": [
       "https://thehackernews.com/2026/09/corp-mdm-spyware-targets-logistics.html"
-    ]
-  },
-  {
-    "id": "ce8801eb63447fa938fed462",
-    "title": "Island Raises $400 Million at $6.4 Billion Valuation",
-    "link": "https://www.securityweek.com/island-raises-400-million-at-6-4-billion-valuation/",
-    "published": "2026-09-24T11:39:09+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Island Raises $400 Million at $6.4 Billion Valuation. What: Island Raises $400 Million at $6.4 Billion Valuation. When: 2026-09-24T11:39:09+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Island Raises $400 Million at $6.4 Billion Valuation. ماذا: Island Raises $400 Million at $6.4 Billion Valuation. متى: 2026-09-24T11:39:09+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/12/funding-round.jpeg",
-    "sources": [
-      "https://www.securityweek.com/island-raises-400-million-at-6-4-billion-valuation/",
-      "https://www.securityweek.com/cyera-raises-400-million-at-12-billion-valuation/",
-      "https://www.securityweek.com/dream-raises-260-million-at-3-billion-valuation/",
-      "https://www.securityweek.com/cyera-raises-600-million-at-12-billion-valuation/",
-      "https://www.securityweek.com/socket-raises-60-million-at-1-billion-valuation/",
-      "https://www.securityweek.com/blockchain-intelligence-firm-trm-labs-raises-70-million-at-1-billion-valuation/",
-      "https://www.securityweek.com/aikido-security-raises-60-million-at-1-billion-valuation/",
-      "https://www.securityweek.com/identity-security-firm-saviynt-raises-700-million-at-3-billion-valuation/",
-      "https://www.securityweek.com/torq-raises-140-million-at-1-2-billion-valuation/",
-      "https://www.securityweek.com/cyera-raises-400-million-at-9-billion-valuation/"
     ]
   },
   {
@@ -81895,29 +82487,6 @@
     "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Boston-Scientific.jpeg",
     "sources": [
       "https://www.securityweek.com/cyberattack-causes-global-disruption-at-boston-scientific/"
-    ]
-  },
-  {
-    "id": "aee085f6ab52f10b145c2119",
-    "title": "Threat landscape for industrial automation systems. Q2 2026",
-    "link": "https://securelist.com/industrial-threat-report-q2-2026/121159/",
-    "published": "2026-08-27T10:05:43+00:00",
-    "source": "securelist.com",
-    "summary_en": "Who: Threat categories In Q2 2026, Kaspersky security solutions blocked malware from 10,904 different malware families of various categories on industrial automation systems.. What: Threat landscape for industrial automation systems. Q2 2026. When: 2026-08-27T10:05:43+00:00. How: All threats In Q2 2026, the percentage of ICS computers on which malicious objects were blocked continued to decrease, falling to 19.15%, its lowest level since 2022. Action: See Arabic action below.",
-    "summary_ar": "من: Threat categories In Q2 2026, Kaspersky security solutions blocked malware from 10,904 different malware families of various categories on industrial automation systems.. ماذا: Threat landscape for industrial automation systems. Q2 2026. متى: 2026-08-27T10:05:43+00:00. كيف: All threats In Q2 2026, the percentage of ICS computers on which malicious objects were blocked continued to decrease, falling to 19.15%, its lowest level since 2022.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2017-11882"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/08/26190520/SL-industrial-threat-report-q2-2026-featured.jpg",
-    "sources": [
-      "https://securelist.com/industrial-threat-report-q2-2026/121159/",
-      "https://securelist.com/industrial-threat-report-q1-2026/120643/",
-      "https://securelist.com/industrial-threat-report-q4-2025/119392/",
-      "https://securelist.com/industrial-threat-report-q3-2025/118602/"
     ]
   },
   {
@@ -138962,134 +139531,6 @@
     "image": "https://www.zdnet.com/a/img/resize/77cd92a440d81049a32046b75deb067e9f4fe1aa/2026/06/18/388935df-8f31-4163-b6af-02b91cf2c236/dsc05350.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/thinkpad-x1-carbon-gen-14-aura-edition-review/"
-    ]
-  },
-  {
-    "id": "46bad1a20f9cd683d3607ef5",
-    "title": "New Prinz Eugen ransomware prioritizes recent files for encryption",
-    "link": "https://www.bleepingcomputer.com/news/security/new-prinz-eugen-ransomware-prioritizes-recent-files-for-encryption/",
-    "published": "2026-06-20T15:23:46+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: New Prinz Eugen ransomware prioritizes recent files for encryption. What: New Prinz Eugen ransomware prioritizes recent files for encryption. When: 2026-06-20T15:23:46+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: New Prinz Eugen ransomware prioritizes recent files for encryption. ماذا: New Prinz Eugen ransomware prioritizes recent files for encryption. متى: 2026-06-20T15:23:46+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/04/28/ransomware.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/new-prinz-eugen-ransomware-prioritizes-recent-files-for-encryption/"
-    ]
-  },
-  {
-    "id": "32a0763e2d0d261d4f1c290d",
-    "title": "Why Amazon hates 'human-in-the-loop' AI governance",
-    "link": "https://www.theregister.com/security/2026/06/20/why-amazon-hates-human-in-the-loop-ai-governance/5258639",
-    "published": "2026-06-20T14:25:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Normalization of deviance In 2017, Brandwine gave a talk on the normalization of deviance at AWS’ annual re:Invent conference.. What: Why Amazon hates 'human-in-the-loop' AI governance. When: 2026-06-20T14:25:00+00:00. How: Normalization of deviance In 2017, Brandwine gave a talk on the normalization of deviance at AWS’ annual re:Invent conference. Action: See Arabic action below.",
-    "summary_ar": "من: Normalization of deviance In 2017, Brandwine gave a talk on the normalization of deviance at AWS’ annual re:Invent conference.. ماذا: Why Amazon hates 'human-in-the-loop' AI governance. متى: 2026-06-20T14:25:00+00:00. كيف: Normalization of deviance In 2017, Brandwine gave a talk on the normalization of deviance at AWS’ annual re:Invent conference.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5258685.jpg?imageId=5258685&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/20/why-amazon-hates-human-in-the-loop-ai-governance/5258639"
-    ]
-  },
-  {
-    "id": "e2defdd765c0454520b9d288",
-    "title": "Microsoft links Mastra AI supply chain attack to North Korean hackers",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-links-mastra-ai-supply-chain-attack-to-north-korean-hackers/",
-    "published": "2026-06-20T14:09:19+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Microsoft has attributed a recent Mastra AI supply chain attack that compromised more than 140 npm packages to the North Korean hacking group Sapphire Sleet, also known as BlueNoroff.. What: Microsoft links Mastra AI supply chain attack to North Korean hackers. When: 2026-06-20T14:09:19+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft has attributed a recent Mastra AI supply chain attack that compromised more than 140 npm packages to the North Korean hacking group Sapphire Sleet, also known as BlueNoroff.. ماذا: Microsoft links Mastra AI supply chain attack to North Korean hackers. متى: 2026-06-20T14:09:19+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2023/11/07/North_Korean_hackers.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/microsoft-links-mastra-ai-supply-chain-attack-to-north-korean-hackers/"
-    ]
-  },
-  {
-    "id": "a20670d1b674541598c33ced",
-    "title": "4 easy tweaks you can make to your TV soundbar for more immersive audio",
-    "link": "https://www.zdnet.com/article/soundbar-settings-sports-tips/",
-    "published": "2026-06-20T12:00:41+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: 4 easy tweaks you can make to your TV soundbar for more immersive audio. What: Here's my fix.. When: 2026-06-20T12:00:41+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: 4 easy tweaks you can make to your TV soundbar for more immersive audio. ماذا: Here's my fix.. متى: 2026-06-20T12:00:41+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/f710d25b820851e6c12b783558d9218310a13541/2025/03/24/d4206165-e96e-4682-bc13-13a492277cf0/dsc04624.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/soundbar-settings-sports-tips/"
-    ]
-  },
-  {
-    "id": "195a9116dae5395ef2c22023",
-    "title": "I made 7 changes to my Android Auto setup for better functionality when I'm driving",
-    "link": "https://www.zdnet.com/article/android-auto-6-ways-to-customize/",
-    "published": "2026-06-20T11:00:51+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I made 7 changes to my Android Auto setup for better functionality when I'm driving. What: I made 7 changes to my Android Auto setup for better functionality when I'm driving. When: 2026-06-20T11:00:51+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I made 7 changes to my Android Auto setup for better functionality when I'm driving. ماذا: I made 7 changes to my Android Auto setup for better functionality when I'm driving. متى: 2026-06-20T11:00:51+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/d5421db12b0908adbeab4ce699b26c8d0388daa7/2026/04/29/44fb6af2-c408-4980-8d93-d67ba702b8b4/29351.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/android-auto-6-ways-to-customize/"
-    ]
-  },
-  {
-    "id": "3b6dc0ee99bc2a8e78d080a9",
-    "title": "Hackers Exploit Gravity SMTP WordPress Plugin Bug to Expose API Keys",
-    "link": "https://thehackernews.com/2026/06/hackers-exploit-gravity-smtp-wordpress.html",
-    "published": "2026-06-20T09:56:04+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Hackers Exploit Gravity SMTP WordPress Plugin Bug to Expose API Keys. What: Threat actors are exploiting a recently patched security flaw impacting Gravity SMTP, a WordPress plugin that's installed on about 100,000 sites.. When: 2026-06-20T09:56:04+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Hackers Exploit Gravity SMTP WordPress Plugin Bug to Expose API Keys. ماذا: Threat actors are exploiting a recently patched security flaw impacting Gravity SMTP, a WordPress plugin that's installed on about 100,000 sites.. متى: 2026-06-20T09:56:04+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-4020"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL1kN23KhnFjdjHcR0i-iySK1Zv-kkApPs6yBq11670ubXx0NiAbgDMoYSfwQNyq9asso5AG9KcPRXEL4LU8-BmcsC0Q_1YIYDfY89hIFd_hSNJ2yZJRAO5l6JaQbpItuI8cpwIvNDBOqNfc-0d1DMv_DOh04J5_2EvpEcxCtoQUziipbjfNod-tzdH1__/s1600/1000082862.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/hackers-exploit-gravity-smtp-wordpress.html"
-    ]
-  },
-  {
-    "id": "dd5579291b54d1a70a486e73",
-    "title": "French President Urges US to Share Cutting-Edge AI and Democracies to Cooperate on Regulation",
-    "link": "https://www.securityweek.com/french-president-urges-us-to-share-cutting-edge-ai-and-democracies-to-cooperate-on-regulation/",
-    "published": "2026-06-20T09:48:40+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: French President Urges US to Share Cutting-Edge AI and Democracies to Cooperate on Regulation. What: French President Urges US to Share Cutting-Edge AI and Democracies to Cooperate on Regulation. When: 2026-06-20T09:48:40+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: French President Urges US to Share Cutting-Edge AI and Democracies to Cooperate on Regulation. ماذا: French President Urges US to Share Cutting-Edge AI and Democracies to Cooperate on Regulation. متى: 2026-06-20T09:48:40+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/08/AI-assistant-chatbot-artificial-intelligence.jpg",
-    "sources": [
-      "https://www.securityweek.com/french-president-urges-us-to-share-cutting-edge-ai-and-democracies-to-cooperate-on-regulation/"
     ]
   }
 ]
