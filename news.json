@@ -1,5 +1,162 @@
 [
   {
+    "id": "d188e5713effe4b44cee108c",
+    "title": "1password links November security breach to fake job interview",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "published": "2026-12-18T08:13:51+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: 1password links November security breach to fake job interview. What: 1password links November security breach to fake job interview. When: 2026-12-18T08:13:51+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: 1password links November security breach to fake job interview. ماذا: 1password links November security breach to fake job interview. متى: 2026-12-18T08:13:51+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    ]
+  },
+  {
+    "id": "1817df35820351f16ddcdcea",
+    "title": "A new Rekoobe variant seen in the wild",
+    "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+    "published": "2026-12-18T08:00:20+00:00",
+    "source": "securelist.com",
+    "summary_en": "Who: Introduction During a recent incident response engagement, we at Kaspersky GERT spotted an interesting ELF (Executable and Linkable Format) artifact on a Linux system.. What: Encoded data between the 0x55AA markers By following the execution of FUN_004099b0 , we reach a call to FUN_00409610 , passing 0x200 bytes as an argument, which corresponds to the size of the previously mentioned marked region: Call to the decoding function This function decodes the block using XOR with the fixed value of 0xAA .. When: 2026-12-18T08:00:20+00:00. How: Our analysis indicates that this malware is a new variant of Rekoobe, a Linux malware family based on the open-source backdoor Tiny SHell. Action: See Arabic action below.",
+    "summary_ar": "من: Introduction During a recent incident response engagement, we at Kaspersky GERT spotted an interesting ELF (Executable and Linkable Format) artifact on a Linux system.. ماذا: Encoded data between the 0x55AA markers By following the execution of FUN_004099b0 , we reach a call to FUN_00409610 , passing 0x200 bytes as an argument, which corresponds to the size of the previously mentioned marked region: Call to the decoding function This function decodes the block using XOR with the fixed value of 0xAA .. متى: 2026-12-18T08:00:20+00:00. كيف: Our analysis indicates that this malware is a new variant of Rekoobe, a Linux malware family based on the open-source backdoor Tiny SHell.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/18070803/rekoobe-featured-image.jpg",
+    "sources": [
+      "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
+    ]
+  },
+  {
+    "id": "00d2cc132d7ec24f7598ffb8",
+    "title": "Three critical VMware vulns allow attackers to execute code on the host",
+    "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+    "published": "2026-12-18T06:11:16+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Three critical VMware vulns allow attackers to execute code on the host. What: If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host.. When: 2026-12-18T06:11:16+00:00. How: It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. Action: See Arabic action below.",
+    "summary_ar": "من: Three critical VMware vulns allow attackers to execute code on the host. ماذا: If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host.. متى: 2026-12-18T06:11:16+00:00. كيف: It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-126533",
+      "CVE-2026-149556",
+      "CVE-2026-149557",
+      "CVE-2026-149558"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5305212.jpg?imageId=5305212&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+    ]
+  },
+  {
+    "id": "1cd8a463c6b19422f2f542f4",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "published": "2026-12-18T06:04:58+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft. What: The company disclosed the theft on 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft. When: 2026-12-18T06:04:58+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft. ماذا: The company disclosed the theft on 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft. متى: 2026-12-18T06:04:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    ]
+  },
+  {
+    "id": "2621a255233d0a9a834720ed",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "published": "2026-12-18T06:00:54+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.. What: A fixed build, 1.9.3.1039, is Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks. When: 2026-12-18T06:00:54+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.. ماذا: A fixed build, 1.9.3.1039, is Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks. متى: 2026-12-18T06:00:54+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    ]
+  },
+  {
+    "id": "e20f692d93d667d9d5733372",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "published": "2026-12-18T05:21:43+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.. What: ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.. When: 2026-12-18T05:21:43+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.. ماذا: ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.. متى: 2026-12-18T05:21:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-6875"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "https://thehackernews.com/2026/07/critical-servicenow-ai-platform-flaw.html"
+    ]
+  },
+  {
+    "id": "7ad7d1ad5b6798697dea49bc",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "published": "2026-12-18T05:21:26+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability. What: SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.. When: 2026-12-18T05:21:26+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability. ماذا: SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.. متى: 2026-12-18T05:21:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    ]
+  },
+  {
+    "id": "559a1aa04ff3deee7b41919f",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "published": "2026-12-18T05:18:19+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts. What: Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.. When: 2026-12-18T05:18:19+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts. ماذا: Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.. متى: 2026-12-18T05:18:19+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-149556"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    ]
+  },
+  {
     "id": "bbec9b24ca7905a7cbb89755",
     "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
     "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
@@ -113644,26 +113801,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDTNXJkg3w9ziG7euHnlaoQkTjogtjIhtwE-ZudPv_9wOpJUCUNVc-i_BtBkDTCflKzRSfUOEp5xHyRWAOcQWv18pf2kv9-yuI75SOM52X3akV3VrguZf6GDH9MZejxFG7FoJGMIgARuiWyncCOmNznSofFT8Fn9Zu2ZGmk0V_Ni3niha2I9qAO59VKHw/s1600/ransomware-ai.jpg",
     "sources": [
       "https://thehackernews.com/2026/07/new-encforge-ransomware-targets-ai.html"
-    ]
-  },
-  {
-    "id": "3fdf359519ec07c1083b0852",
-    "title": "Critical ServiceNow AI Platform Flaw Exploited for Unauthenticated Code Execution",
-    "link": "https://thehackernews.com/2026/07/critical-servicenow-ai-platform-flaw.html",
-    "published": "2026-07-21T06:29:26+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Critical ServiceNow AI Platform Flaw Exploited for Unauthenticated Code Execution. What: Threat actors are now exploiting a recently disclosed critical security flaw impacting ServiceNow AI Platform, according to Defused Cyber.. When: 2026-07-21T06:29:26+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Critical ServiceNow AI Platform Flaw Exploited for Unauthenticated Code Execution. ماذا: Threat actors are now exploiting a recently disclosed critical security flaw impacting ServiceNow AI Platform, according to Defused Cyber.. متى: 2026-07-21T06:29:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-6875"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAYYV6u5s-uKU-FXeqsoZ9Bk7nvzW1gPYVuoykmnuzLBQCK0jvX7rAO12mK5FVX06ovTJHZLUUXDkFmYk88oyKdFSYByRPSL5MUuAqikrTIVEpVzOcR9j4Rn0Fmje7-VwBAO09Yl8Y4cTUVNFwTXf2FV2c9C8oyNi5coAMCMLn5WF5Fbqtyt-tDZ3MVsO0/s1600/servicenow.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/07/critical-servicenow-ai-platform-flaw.html"
     ]
   },
   {
