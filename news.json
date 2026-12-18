@@ -1,5 +1,65 @@
 [
   {
+    "id": "bbec9b24ca7905a7cbb89755",
+    "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+    "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+    "published": "2026-12-18T01:00:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: The cloud-based detection module is available as part of Palo Alto Networks' Advanced Prevention Plus (+ATP) offering.. What: The first is the time between the vulnerability being disclosed and the software vendor releasing a patch, which can take weeks.. When: 2026-12-18T01:00:00+00:00. How: This problem is even more urgent because the dual exposure window will keep evolving as malicious actors exploit vulnerabilities faster and enterprises race to close the gap. Action: See Arabic action below.",
+    "summary_ar": "من: The cloud-based detection module is available as part of Palo Alto Networks' Advanced Prevention Plus (+ATP) offering.. ماذا: The first is the time between the vulnerability being disclosed and the software vendor releasing a patch, which can take weeks.. متى: 2026-12-18T01:00:00+00:00. كيف: This problem is even more urgent because the dual exposure window will keep evolving as malicious actors exploit vulnerabilities faster and enterprises race to close the gap.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317238.jpg?imageId=5317238&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061"
+    ]
+  },
+  {
+    "id": "8fc324294cac6f6d7d11d8ab",
+    "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+    "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+    "published": "2026-12-18T00:01:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Secure hybrid clouds and AI workloads with next-gen software firewalls. What: Traditional firewalls were designed for a fixed network perimeter, not distributed cloud environments with containers and dynamic AI workloads.. When: 2026-12-18T00:01:00+00:00. How: Nearly all enterprises (95 percent) are now multicloud, with over half (56 percent) supporting workloads across at least three cloud providers. Action: See Arabic action below.",
+    "summary_ar": "من: Secure hybrid clouds and AI workloads with next-gen software firewalls. ماذا: Traditional firewalls were designed for a fixed network perimeter, not distributed cloud environments with containers and dynamic AI workloads.. متى: 2026-12-18T00:01:00+00:00. كيف: Nearly all enterprises (95 percent) are now multicloud, with over half (56 percent) supporting workloads across at least three cloud providers.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317083.jpg?imageId=5317083&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
+    ]
+  },
+  {
+    "id": "e5b5ba882dacf750ab7a022e",
+    "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+    "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+    "published": "2026-12-17T23:32:20+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited.. What: Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited.. When: 2026-12-17T23:32:20+00:00. How: “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524. Action: See Arabic action below.",
+    "summary_ar": "من: Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited.. ماذا: Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited.. متى: 2026-12-17T23:32:20+00:00. كيف: “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131526",
+      "CVE-2026-131527",
+      "CVE-2026-131529"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5317553.jpg?imageId=5317553&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+    ]
+  },
+  {
     "id": "45b9ec9960f02c633b589eb7",
     "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
