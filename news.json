@@ -1,5 +1,41 @@
 [
   {
+    "id": "f595eb2636fcbbf5e8d75ad4",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "published": "2026-12-19T15:26:32+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.. What: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.. When: 2026-12-19T15:26:32+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.. ماذا: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.. متى: 2026-12-19T15:26:32+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Threat/Attack",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    ]
+  },
+  {
+    "id": "dd53c142f6d7bf422518ab1d",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "published": "2026-12-19T15:17:34+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Konami breach impacts up to 2.24 million accounts dating back to 2003. What: Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.. When: 2026-12-19T15:17:34+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Konami breach impacts up to 2.24 million accounts dating back to 2003. ماذا: Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.. متى: 2026-12-19T15:17:34+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    ]
+  },
+  {
     "id": "bfbb9f36e58091c0ffa9d83a",
     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
     "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -687,7 +723,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
     ]
@@ -140054,367 +140090,6 @@
     "image": "https://www.zdnet.com/a/img/resize/d4d0b212db918ab1b9e20a2a70250976e0fbd184/2026/06/22/7d09207d-0f98-4a7e-90e4-1497b9595915/redtokens-gettyimages-2219663429.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/why-ai-tokens-will-send-enterprise-cloud-bill-sky-high/"
-    ]
-  },
-  {
-    "id": "32c3a4582fcbd1cb0321dc1a",
-    "title": "Microsoft says Windows 11 26H2 is coming soon, details upgrade process",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-windows-11-26h2-is-coming-soon-details-upgrade-process/",
-    "published": "2026-06-22T17:41:31+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Microsoft has confirmed that Windows 11 version 26H2 will be the next feature update and that devices running Windows 11 24H2 and 25H2 will be able to upgrade using a small enablement package.. What: Microsoft says Windows 11 26H2 is coming soon, details upgrade process. When: 2026-06-22T17:41:31+00:00. How: Microsoft has confirmed that Windows 11 version 26H2 will be the next feature update and that devices running Windows 11 24H2 and 25H2 will be able to upgrade using a small enablement package. Action: See Arabic action below.",
-    "summary_ar": "من: Microsoft has confirmed that Windows 11 version 26H2 will be the next feature update and that devices running Windows 11 24H2 and 25H2 will be able to upgrade using a small enablement package.. ماذا: Microsoft says Windows 11 26H2 is coming soon, details upgrade process. متى: 2026-06-22T17:41:31+00:00. كيف: Microsoft has confirmed that Windows 11 version 26H2 will be the next feature update and that devices running Windows 11 24H2 and 25H2 will be able to upgrade using a small enablement package.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2023/02/13/0_Windows_11.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-windows-11-26h2-is-coming-soon-details-upgrade-process/"
-    ]
-  },
-  {
-    "id": "5011f5ae241a301aa1268053",
-    "title": "The newest AirTag just dropped to $24 for Prime Day - and it's a steal",
-    "link": "https://www.zdnet.com/article/apple-airtag-amazon-prime-day-2026-deal/",
-    "published": "2026-06-22T17:40:37+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The latest Apple AirTag is finally on sale for Prime Day.. What: The newest AirTag just dropped to $24 for Prime Day - and it's a steal. When: 2026-06-22T17:40:37+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The latest Apple AirTag is finally on sale for Prime Day.. ماذا: The newest AirTag just dropped to $24 for Prime Day - and it's a steal. متى: 2026-06-22T17:40:37+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/5e2fafdd13e785377cc7961a89c3329eebbeb3b5/2026/02/04/2d9c19d6-6d0e-4b96-a35d-14b86d93cb21/img-2136.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-airtag-amazon-prime-day-2026-deal/"
-    ]
-  },
-  {
-    "id": "9aa3cf2f833cd4aa37434fdb",
-    "title": "Microsoft fixes AutoGen Studio flaw that enabled code execution",
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-fixes-autogen-studio-flaw-that-enabled-code-execution/",
-    "published": "2026-06-22T17:28:57+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: A vulnerability chain dubbed AutoJack in Microsoft's AutoGen Studio interface for prototyping AI agents could let attackers manipulate an agent into executing arbitrary commands on its host system simply by visiting a malicious webpage.. What: [...] Microsoft fixes AutoGen Studio flaw that enabled code execution. When: 2026-06-22T17:28:57+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: A vulnerability chain dubbed AutoJack in Microsoft's AutoGen Studio interface for prototyping AI agents could let attackers manipulate an agent into executing arbitrary commands on its host system simply by visiting a malicious webpage.. ماذا: [...] Microsoft fixes AutoGen Studio flaw that enabled code execution. متى: 2026-06-22T17:28:57+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/02/11/ai-extract.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/microsoft-fixes-autogen-studio-flaw-that-enabled-code-execution/"
-    ]
-  },
-  {
-    "id": "a0471f2a431e54128a770f6f",
-    "title": "Samsung OLED vs. QLED vs. Micro RGB: I compared the 3 TV types and found a surprise winner",
-    "link": "https://www.zdnet.com/article/oled-vs-qled-micro-rgb-samsung-tvs/",
-    "published": "2026-06-22T16:58:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Samsung OLED vs. QLED vs. Micro RGB: I compared the 3 TV types and found a surprise winner. What: Samsung OLED vs. QLED vs. Micro RGB: I compared the 3 TV types and found a surprise winner. When: 2026-06-22T16:58:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Samsung OLED vs. QLED vs. Micro RGB: I compared the 3 TV types and found a surprise winner. ماذا: Samsung OLED vs. QLED vs. Micro RGB: I compared the 3 TV types and found a surprise winner. متى: 2026-06-22T16:58:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4e652c7d892f181841eb10cba2784abee0225c1c/2026/04/23/3bb1eb50-1447-49a1-ab05-094ed5e70bd6/samsung-micro-rgb-vs-oled-vs-qled.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/oled-vs-qled-micro-rgb-samsung-tvs/",
-      "https://www.zdnet.com/article/micro-rgb-vs-qled-vs-oled-which-samsung-tv-is-better/"
-    ]
-  },
-  {
-    "id": "481b11e1d166f32789502f48",
-    "title": "This is the smartwatch most iPhone users should buy (and it's $120 off)",
-    "link": "https://www.zdnet.com/article/apple-watch-series-11-prime-day-deal-2026/",
-    "published": "2026-06-22T16:29:57+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The Apple Watch Series 11 arrived last year with a full suite of health-tracking features and an extended battery life.. What: This is the smartwatch most iPhone users should buy (and it's $120 off). When: 2026-06-22T16:29:57+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Apple Watch Series 11 arrived last year with a full suite of health-tracking features and an extended battery life.. ماذا: This is the smartwatch most iPhone users should buy (and it's $120 off). متى: 2026-06-22T16:29:57+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/6ceddc60bd9a0231022591f7cd9acf8f88af8bca/2025/09/16/16d0a141-409a-4197-a2b0-362014b4e8ff/43daabdc-a2fd-4353-a794-6850b32aeaf1-1-105-c.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-watch-series-11-prime-day-deal-2026/"
-    ]
-  },
-  {
-    "id": "726cc507af6d690a889780c4",
-    "title": "29-Year-Old Squid Proxy Bug 'Squidbleed' Can Leak Cleartext HTTP Requests",
-    "link": "https://thehackernews.com/2026/06/29-year-old-squid-proxy-bug-squidbleed.html",
-    "published": "2026-06-22T16:29:00+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: 29-Year-Old Squid Proxy Bug 'Squidbleed' Can Leak Cleartext HTTP Requests. What: Researchers at Calif.io&nbsp;disclosed it in June&nbsp;and named it Squidbleed ( 29-Year-Old Squid Proxy Bug 'Squidbleed' Can Leak Cleartext HTTP Requests. When: 2026-06-22T16:29:00+00:00. How: A heap over-read in the Squid web proxy can leak another user's cleartext HTTP request, including any credentials or session tokens it carries, to anyone already allowed to send traffic through the same proxy. Action: See Arabic action below.",
-    "summary_ar": "من: 29-Year-Old Squid Proxy Bug 'Squidbleed' Can Leak Cleartext HTTP Requests. ماذا: Researchers at Calif.io&nbsp;disclosed it in June&nbsp;and named it Squidbleed ( 29-Year-Old Squid Proxy Bug 'Squidbleed' Can Leak Cleartext HTTP Requests. متى: 2026-06-22T16:29:00+00:00. كيف: A heap over-read in the Squid web proxy can leak another user's cleartext HTTP request, including any credentials or session tokens it carries, to anyone already allowed to send traffic through the same proxy.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA4IfKMjQxVhpOYdrcCC4ty0vlGBDg_qCZuuvSTvyVWXYPXQlli7qyCZkPdHHuGJp-HVH1s-HGmf_Zqn97o2Qz5JOHaZ-Mk1mecm4W4yUBiCaejJL5guczISx2Q8ZH7RvS_4fXiNdHemr1aWKwz0CcyBJI_4_jFjQhY5JedBz_-pSiSQ1eQCF_BPYEbRs/s1600/sq.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/29-year-old-squid-proxy-bug-squidbleed.html"
-    ]
-  },
-  {
-    "id": "a2f5ec93d0c690142b796b76",
-    "title": "Amazon just dropped the price of this 2TB Samsung SSD to 42% off - and it's seriously fast for PC",
-    "link": "https://www.zdnet.com/article/samsung-990-pro-ssd-deal-amazon-prime-day-2026/",
-    "published": "2026-06-22T16:26:58+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Amazon just dropped the price of this 2TB Samsung SSD to 42% off - and it's seriously fast for PC. What: Amazon just dropped the price of this 2TB Samsung SSD to 42% off - and it's seriously fast for PC. When: 2026-06-22T16:26:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Amazon just dropped the price of this 2TB Samsung SSD to 42% off - and it's seriously fast for PC. ماذا: Amazon just dropped the price of this 2TB Samsung SSD to 42% off - and it's seriously fast for PC. متى: 2026-06-22T16:26:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/5342f38255e448d7a7e7124f47c8dd36000920a5/2026/06/22/10e4aca9-fb6c-41e7-8a24-849e889c9142/samsung-990-pro-ssd.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/samsung-990-pro-ssd-deal-amazon-prime-day-2026/"
-    ]
-  },
-  {
-    "id": "c63ab8f2419e5c1cd7af45be",
-    "title": "Researchers Detail DifyTap Flaws in Dify That Could Expose AI Chats Across Tenants",
-    "link": "https://thehackernews.com/2026/06/researchers-detail-difytap-flaws-in.html",
-    "published": "2026-06-22T16:13:28+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication.. What: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication.. When: 2026-06-22T16:13:28+00:00. How: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication. Action: See Arabic action below.",
-    "summary_ar": "من: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication.. ماذا: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication.. متى: 2026-06-22T16:13:28+00:00. كيف: Cybersecurity researchers have disclosed details of four vulnerabilities in Dify, an open-source agentic workflow platform with more than 146,000 GitHub stars, that could allow attackers to stealthily read artificial intelligence (AI) conversions from other customers' applications without requiring authentication.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrjCumekV1hjkgdgebp4RqfYc_Yt9Swv4lG7ds3XMDHG9f-JxSuJSWY3UcWIoivJoJkJjdlBvtiQAHKy7NNgApCoD8ADtOpicXvKf9RJwAZT1DEGUkgX87bmSR8cO75Ss__mnLn8MyDEddnzhyphenhyphenRfcf_gWEtoLiKu53yXNQJtT0DP7nZufqBhB3P8VmvV48/s1600/dify.png",
-    "sources": [
-      "https://thehackernews.com/2026/06/researchers-detail-difytap-flaws-in.html"
-    ]
-  },
-  {
-    "id": "b6c18fa205c7a4aec6809b1c",
-    "title": "Crypto Heist Fueled by Elaborate Fake Reputation-Boosting Campaign",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/crypto-heist-fake-reputation-boosting-campaign",
-    "published": "2026-06-22T16:10:10+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Attackers are using multiple online channels — including GitHub, YouTube, and VirusTotal — to build an illusion of trust to spread a cross-platform clipboard hijacker.. What: Crypto Heist Fueled by Elaborate Fake Reputation-Boosting Campaign. When: 2026-06-22T16:10:10+00:00. How: Attackers are using multiple online channels — including GitHub, YouTube, and VirusTotal — to build an illusion of trust to spread a cross-platform clipboard hijacker. Action: See Arabic action below.",
-    "summary_ar": "من: Attackers are using multiple online channels — including GitHub, YouTube, and VirusTotal — to build an illusion of trust to spread a cross-platform clipboard hijacker.. ماذا: Crypto Heist Fueled by Elaborate Fake Reputation-Boosting Campaign. متى: 2026-06-22T16:10:10+00:00. كيف: Attackers are using multiple online channels — including GitHub, YouTube, and VirusTotal — to build an illusion of trust to spread a cross-platform clipboard hijacker.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt488625da6dcc5e36/6a3956fde4fc4e3dbf65d2b3/bitcoinstolen_KeremYucel-Getty-902191710.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyberattacks-data-breaches/crypto-heist-fake-reputation-boosting-campaign"
-    ]
-  },
-  {
-    "id": "4a8f444565157b6d021a0687",
-    "title": "Forget Neo: This is the best MacBook deal I found ahead of Amazon Prime Day",
-    "link": "https://www.zdnet.com/article/apple-macbook-m3-amazon-prime-day-2026/",
-    "published": "2026-06-22T15:32:37+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Forget Neo: This is the best MacBook deal I found ahead of Amazon Prime Day. What: Forget Neo: This is the best MacBook deal I found ahead of Amazon Prime Day. When: 2026-06-22T15:32:37+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Forget Neo: This is the best MacBook deal I found ahead of Amazon Prime Day. ماذا: Forget Neo: This is the best MacBook deal I found ahead of Amazon Prime Day. متى: 2026-06-22T15:32:37+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/ae0bf8c359eb9be184b437de37a1323213c9d53a/2024/03/04/06992c6b-711c-4034-a2d0-c3f13ed4386c/dsc09978-2.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-macbook-m3-amazon-prime-day-2026/"
-    ]
-  },
-  {
-    "id": "5b71132fcf371a51eb3c775a",
-    "title": "I've driven thousands of miles with Android Auto - these 8 tips keep my phone cool",
-    "link": "https://www.zdnet.com/article/how-to-cool-down-phone-android-auto/",
-    "published": "2026-06-22T15:00:06+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I've driven thousands of miles with Android Auto - these 8 tips keep my phone cool. What: I've driven thousands of miles with Android Auto - these 8 tips keep my phone cool. When: 2026-06-22T15:00:06+00:00. How: Android Auto uses a lot of resources, which can often make your phone overheat. Action: See Arabic action below.",
-    "summary_ar": "من: I've driven thousands of miles with Android Auto - these 8 tips keep my phone cool. ماذا: I've driven thousands of miles with Android Auto - these 8 tips keep my phone cool. متى: 2026-06-22T15:00:06+00:00. كيف: Android Auto uses a lot of resources, which can often make your phone overheat.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/941117c1a1989eaf5fdc0f9a2e6dab56efe65f3d/2026/05/14/bbce6701-f868-4131-a220-34900c08b5ec/img-2132.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-to-cool-down-phone-android-auto/"
-    ]
-  },
-  {
-    "id": "6729574e53dae8baa1a95f66",
-    "title": "GentleKiller Framework Disables Victims' Security Software",
-    "link": "https://www.infosecurity-magazine.com/news/gentlekiller-gentlemen-ransomware/",
-    "published": "2026-06-22T15:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: GentleKiller Framework Disables Victims' Security Software. What: GentleKiller Framework Disables Victims' Security Software. When: 2026-06-22T15:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: GentleKiller Framework Disables Victims' Security Software. ماذا: GentleKiller Framework Disables Victims' Security Software. متى: 2026-06-22T15:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/bd579f5c-9285-4b07-bd73-a998d595b460.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/gentlekiller-gentlemen-ransomware/"
-    ]
-  },
-  {
-    "id": "7eeb66d9dc89aca15defd26f",
-    "title": "One of the smallest power stations we've tested charges incredibly fast - and it's $120 off",
-    "link": "https://www.zdnet.com/article/oupes-mega-1-amazon-prime-day-2026-deal/",
-    "published": "2026-06-22T14:56:18+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: One of the smallest power stations we've tested charges incredibly fast - and it's $120 off. What: One of the smallest power stations we've tested charges incredibly fast - and it's $120 off. When: 2026-06-22T14:56:18+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: One of the smallest power stations we've tested charges incredibly fast - and it's $120 off. ماذا: One of the smallest power stations we've tested charges incredibly fast - and it's $120 off. متى: 2026-06-22T14:56:18+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/f55c0b22151ae52e98cd340cfd678bfb8c111aef/2025/07/06/e3084e52-94d1-43fb-b0f8-a7128135c1d9/img-4365.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/oupes-mega-1-amazon-prime-day-2026-deal/"
-    ]
-  },
-  {
-    "id": "d10af006e84fff4662d89065",
-    "title": "The best Lenovo laptops on sale for Prime Day: 8 models we've tested personally",
-    "link": "https://www.zdnet.com/article/best-early-lenovo-deals-amazon-prime-day-2026/",
-    "published": "2026-06-22T14:46:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The best Lenovo laptops on sale for Prime Day: 8 models we've tested personally. What: The best Lenovo laptops on sale for Prime Day: 8 models we've tested personally. When: 2026-06-22T14:46:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The best Lenovo laptops on sale for Prime Day: 8 models we've tested personally. ماذا: The best Lenovo laptops on sale for Prime Day: 8 models we've tested personally. متى: 2026-06-22T14:46:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/d5b20a301af1ea8f4b75d8cfd98f6af0483069c1/2026/06/17/4293351f-6c44-4c23-9169-27676ef98ee6/untitled-design-8.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/best-early-lenovo-deals-amazon-prime-day-2026/"
-    ]
-  },
-  {
-    "id": "b1340945ad8af4a305f7963c",
-    "title": "Canadian utility fesses up to data breach, but key details remain off-grid",
-    "link": "https://www.theregister.com/security/2026/06/22/canadian-utility-fesses-up-to-data-breach-but-key-details-remain-off-grid/5259309",
-    "published": "2026-06-22T14:24:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Canadian utility fesses up to data breach, but key details remain off-grid. What: The good news, according to London Hydro, is that the incident did not involve banking information, payment card details, dates of birth, government-issued identification numbers, or other sensitive financial data.. When: 2026-06-22T14:24:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Canadian utility fesses up to data breach, but key details remain off-grid. ماذا: The good news, according to London Hydro, is that the incident did not involve banking information, payment card details, dates of birth, government-issued identification numbers, or other sensitive financial data.. متى: 2026-06-22T14:24:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5259385.jpg?imageId=5259385&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/22/canadian-utility-fesses-up-to-data-breach-but-key-details-remain-off-grid/5259309"
-    ]
-  },
-  {
-    "id": "89b359526b890401344c9e2b",
-    "title": "I've worn dozens of smartwatches, but the Pebble Time 2 is the most fun I've had testing one",
-    "link": "https://www.zdnet.com/article/pebble-time-2-review/",
-    "published": "2026-06-22T14:24:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I've worn dozens of smartwatches, but the Pebble Time 2 is the most fun I've had testing one. What: I've worn dozens of smartwatches, but the Pebble Time 2 is the most fun I've had testing one. When: 2026-06-22T14:24:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I've worn dozens of smartwatches, but the Pebble Time 2 is the most fun I've had testing one. ماذا: I've worn dozens of smartwatches, but the Pebble Time 2 is the most fun I've had testing one. متى: 2026-06-22T14:24:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/d60a07649787f29a794af9f9fc68fab4bd9cc1be/2026/06/21/e4d78cef-b1f4-4baa-b149-1d3fe307b020/pebble-time-26.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/pebble-time-2-review/"
-    ]
-  },
-  {
-    "id": "65b4a3410f21a7adfad45750",
-    "title": "The Ninja Slushi makes resort-style frozen drinks at home, and I highly recommend it (especially at this price)",
-    "link": "https://www.zdnet.com/article/ninja-slushi-amazon-prime-day-2026/",
-    "published": "2026-06-22T14:21:08+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The Ninja Slushi makes resort-style frozen drinks at home, and I highly recommend it (especially at this price). What: The Ninja Slushi makes resort-style frozen drinks at home, and I highly recommend it (especially at this price). When: 2026-06-22T14:21:08+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Ninja Slushi makes resort-style frozen drinks at home, and I highly recommend it (especially at this price). ماذا: The Ninja Slushi makes resort-style frozen drinks at home, and I highly recommend it (especially at this price). متى: 2026-06-22T14:21:08+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/89d15c3f81585e89fccc2f0c443f367da58f492f/2026/06/15/d52d0e54-2a2a-468e-9f14-534d5555d849/ninja-slushi-promo.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/ninja-slushi-amazon-prime-day-2026/"
-    ]
-  },
-  {
-    "id": "56405d14e75a27f5f85306eb",
-    "title": "He Thought He Was Secure; His Phone Number Was Stolen Anyway",
-    "link": "https://www.darkreading.com/cyber-risk/how-a-sim-swap-attack-led-to-a-near-account-takeover",
-    "published": "2026-06-22T14:12:11+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: He Thought He Was Secure; His Phone Number Was Stolen Anyway. What: He Thought He Was Secure; His Phone Number Was Stolen Anyway. When: 2026-06-22T14:12:11+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: He Thought He Was Secure; His Phone Number Was Stolen Anyway. ماذا: He Thought He Was Secure; His Phone Number Was Stolen Anyway. متى: 2026-06-22T14:12:11+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6dddf9d981db26e1/68ee58f2ca973956d757c9a3/sim-swapping-attacks_.png?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyber-risk/how-a-sim-swap-attack-led-to-a-near-account-takeover"
-    ]
-  },
-  {
-    "id": "da7067ee02b6fd64fe4befd5",
-    "title": "A Glimpse into the “Search Your Target” Market for Stolen Credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/a-glimpse-into-the-search-your-target-market-for-stolen-credentials/",
-    "published": "2026-06-22T14:05:15+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: A Glimpse into the “Search Your Target” Market for Stolen Credentials. What: A Glimpse into the “Search Your Target” Market for Stolen Credentials. When: 2026-06-22T14:05:15+00:00. How: Attackers no longer need to sift through massive credential dumps. Action: See Arabic action below.",
-    "summary_ar": "من: A Glimpse into the “Search Your Target” Market for Stolen Credentials. ماذا: A Glimpse into the “Search Your Target” Market for Stolen Credentials. متى: 2026-06-22T14:05:15+00:00. كيف: Attackers no longer need to sift through massive credential dumps.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2021/05/01/hacking.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/a-glimpse-into-the-search-your-target-market-for-stolen-credentials/"
-    ]
-  },
-  {
-    "id": "709221e07757117e374ae352",
-    "title": "Unpatchable BootROM Flaw Impacts Apple A12, A13 Chips",
-    "link": "https://www.infosecurity-magazine.com/news/apple-bootrom-exploit-a12-a13/",
-    "published": "2026-06-22T14:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Apple BootROM exploit exposes unpatchable USB flaw on A12 and A13 devices Unpatchable BootROM Flaw Impacts Apple A12, A13 Chips. What: Unpatchable BootROM Flaw Impacts Apple A12, A13 Chips. When: 2026-06-22T14:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Apple BootROM exploit exposes unpatchable USB flaw on A12 and A13 devices Unpatchable BootROM Flaw Impacts Apple A12, A13 Chips. ماذا: Unpatchable BootROM Flaw Impacts Apple A12, A13 Chips. متى: 2026-06-22T14:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/fa1aecc3-916c-4981-a90c-eaab0a3e1b78.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/apple-bootrom-exploit-a12-a13/"
     ]
   }
 ]
