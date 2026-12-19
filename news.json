@@ -1,5 +1,77 @@
 [
   {
+    "id": "bfbb9f36e58091c0ffa9d83a",
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "published": "2026-12-19T12:58:06+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.. What: Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.. When: 2026-12-19T12:58:06+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.. ماذا: Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.. متى: 2026-12-19T12:58:06+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
+    "sources": [
+      "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    ]
+  },
+  {
+    "id": "c4a250f127c45188beed549b",
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "published": "2026-12-19T12:24:27+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Russian Jailed in US for Role in ICS Hacking Spree. What: Russian Jailed in US for Role in ICS Hacking Spree. When: 2026-12-19T12:24:27+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Russian Jailed in US for Role in ICS Hacking Spree. ماذا: Russian Jailed in US for Role in ICS Hacking Spree. متى: 2026-12-19T12:24:27+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
+    "sources": [
+      "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+    ]
+  },
+  {
+    "id": "6e2189de4b3e3205e234df9d",
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+    "published": "2026-12-19T10:39:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: In April, the FBI, CISA, and other federal agencies warned that Iranian-affiliated groups had escalated their intrusions into critical US water and energy facilities, in some cases disrupting operations by targeting internet-exposed PLCs, including Rockwell Automation's Allen-Bradley devices.. What: It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges.. When: 2026-12-19T10:39:00+00:00. How: While Dragos does not attribute cyberattacks to specific individuals or nation-states, it does say that Struvite has “directly impacted the water, oil and natural gas, and electric sectors throughout 2026,” and the report notes that Struvite’s Turntag malware campaign targeting PLCs does coincide with intrusions at more than 100 water utilities across the US. Action: See Arabic action below.",
+    "summary_ar": "من: In April, the FBI, CISA, and other federal agencies warned that Iranian-affiliated groups had escalated their intrusions into critical US water and energy facilities, in some cases disrupting operations by targeting internet-exposed PLCs, including Rockwell Automation's Allen-Bradley devices.. ماذا: It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges.. متى: 2026-12-19T10:39:00+00:00. كيف: While Dragos does not attribute cyberattacks to specific individuals or nation-states, it does say that Struvite has “directly impacted the water, oil and natural gas, and electric sectors throughout 2026,” and the report notes that Struvite’s Turntag malware campaign targeting PLCs does coincide with intrusions at more than 100 water utilities across the US.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5294407.jpg?imageId=5294407&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+    ]
+  },
+  {
+    "id": "a325a7c33da245ba81201847",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "2026-12-19T07:23:54+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.. What: A kernel fix has been available since October.. When: 2026-12-19T07:23:54+00:00. How: The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. Action: See Arabic action below.",
+    "summary_ar": "من: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.. ماذا: A kernel fix has been available since October.. متى: 2026-12-19T07:23:54+00:00. كيف: The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    ]
+  },
+  {
     "id": "2bccd793874989e351b880ac",
     "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
     "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -140343,456 +140415,6 @@
     "image": "https://assets.infosecurity-magazine.com/webpage/og/fa1aecc3-916c-4981-a90c-eaab0a3e1b78.jpg",
     "sources": [
       "https://www.infosecurity-magazine.com/news/apple-bootrom-exploit-a12-a13/"
-    ]
-  },
-  {
-    "id": "b0dad0adb543df0a5cd1a648",
-    "title": "Decades-Old Squid Proxy Flaw ‘Squidbleed’ Can Expose User Data",
-    "link": "https://www.securityweek.com/decades-old-squid-proxy-flaw-squidbleed-can-expose-user-data/",
-    "published": "2026-06-22T13:22:31+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Decades-Old Squid Proxy Flaw ‘Squidbleed’ Can Expose User Data. What: Decades-Old Squid Proxy Flaw ‘Squidbleed’ Can Expose User Data. When: 2026-06-22T13:22:31+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Decades-Old Squid Proxy Flaw ‘Squidbleed’ Can Expose User Data. ماذا: Decades-Old Squid Proxy Flaw ‘Squidbleed’ Can Expose User Data. متى: 2026-06-22T13:22:31+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Vulnerability",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/06/SquidBleed.jpeg",
-    "sources": [
-      "https://www.securityweek.com/decades-old-squid-proxy-flaw-squidbleed-can-expose-user-data/"
-    ]
-  },
-  {
-    "id": "8d498f2a085f91d884a30963",
-    "title": "New OXLOADER Loader Uses Malicious Google Ads to Deliver CastleStealer",
-    "link": "https://thehackernews.com/2026/06/new-oxloader-loader-uses-malicious.html",
-    "published": "2026-06-22T13:20:12+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: According to Elastic Security Labs, the campaign leverages malicious Google Ads as a starting point to distribute the malware.. What: Cybersecurity researchers have disclosed details of a new campaign that delivers CastleStealer by means of a previously unreported malware loader dubbed OXLOADER.. When: 2026-06-22T13:20:12+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: According to Elastic Security Labs, the campaign leverages malicious Google Ads as a starting point to distribute the malware.. ماذا: Cybersecurity researchers have disclosed details of a new campaign that delivers CastleStealer by means of a previously unreported malware loader dubbed OXLOADER.. متى: 2026-06-22T13:20:12+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8sz7SHbQd4E8HNEKbvGGSYhPpJrUydP_gCRt_mWYYTr6QHLmChyphenhyphenca6BXhLBXA4OyKw-eS9xbqRqpKcYWFqDp4HoLBYKjVdWzhF0K1pqjX2bPtB91y1P1PZ8gh5r7Bpp-PIeUJVi_Hki91Qf6YjFAtFmf-qh7V9gNzmbEh_A2lISCvCDnNMALAuiqAlkL_/s1600/loader.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/new-oxloader-loader-uses-malicious.html"
-    ]
-  },
-  {
-    "id": "cd430136133c3661c8e3e89b",
-    "title": "How to prompt Copilot or ChatGPT to accurately troubleshoot your PC - without the AI overconfidence",
-    "link": "https://www.zdnet.com/article/ai-troubleshooting-secrets-my-interview-with-copilot-chatgpt/",
-    "published": "2026-06-22T12:50:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: How to prompt Copilot or ChatGPT to accurately troubleshoot your PC - without the AI overconfidence. What: How to prompt Copilot or ChatGPT to accurately troubleshoot your PC - without the AI overconfidence. When: 2026-06-22T12:50:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: How to prompt Copilot or ChatGPT to accurately troubleshoot your PC - without the AI overconfidence. ماذا: How to prompt Copilot or ChatGPT to accurately troubleshoot your PC - without the AI overconfidence. متى: 2026-06-22T12:50:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/cbbefa34a9235d0e53cb75152943006b9d1e3dd7/2026/06/21/6b7c334f-f58b-4ee0-a120-7db43d993444/copilot-explains.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/ai-troubleshooting-secrets-my-interview-with-copilot-chatgpt/"
-    ]
-  },
-  {
-    "id": "371fcb3c138a7caab3815ab4",
-    "title": "Brazil probes emergency warning system after nationwide rogue alert",
-    "link": "https://www.theregister.com/security/2026/06/22/brazil-begins-investigating-emergency-alert-system-breach/5259421",
-    "published": "2026-06-22T12:49:58+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Brazil probes emergency warning system after nationwide rogue alert. What: Defesa Civil Nacional confirmed that its dispatch platform, often used to inform the public about severe weather events, was taken offline in the early hours of Saturday, June 20, after Brazilians reported the alert, which read: \"Alerta extremo - Defesa Civil:misantropi4.\" \"Misantropia\" is Portuguese for misanthropy, hatred of humankind.. When: 2026-06-22T12:49:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Brazil probes emergency warning system after nationwide rogue alert. ماذا: Defesa Civil Nacional confirmed that its dispatch platform, often used to inform the public about severe weather events, was taken offline in the early hours of Saturday, June 20, after Brazilians reported the alert, which read: \"Alerta extremo - Defesa Civil:misantropi4.\" \"Misantropia\" is Portuguese for misanthropy, hatred of humankind.. متى: 2026-06-22T12:49:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Patch/Update",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5259466.jpg?imageId=5259466&x=0&y=2.78&cropw=100&croph=79.63&panox=0&panoy=2.78&panow=100&panoh=79.63&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/22/brazil-begins-investigating-emergency-alert-system-breach/5259421"
-    ]
-  },
-  {
-    "id": "d13e38a81028269d82022924",
-    "title": "Google Sets Sept. 30 Deadline for Android Developer Verification in Four Countries",
-    "link": "https://thehackernews.com/2026/06/google-sets-sept-30-deadline-for.html",
-    "published": "2026-06-22T12:45:08+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Google has set September 30, 2026, as the day it begins enforcing&nbsp;Android developer verification&nbsp;in the first four countries, and the major device-maker app stores are in from the start.. What: Google Sets Sept. 30 Deadline for Android Developer Verification in Four Countries. When: 2026-06-22T12:45:08+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Google has set September 30, 2026, as the day it begins enforcing&nbsp;Android developer verification&nbsp;in the first four countries, and the major device-maker app stores are in from the start.. ماذا: Google Sets Sept. 30 Deadline for Android Developer Verification in Four Countries. متى: 2026-06-22T12:45:08+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisV9q8kKe0eopbInTHgwScUvzjKlnPTpk74j7M6F-6BH46hVr9wcadvztA2RYJdKDQDzpV89bN4wH0hEL9qTfIh2_4f3FEIT1OWwSeYehcOb-sVNNkEshTBBC6qviBMlFuwMXQL2iG_VVVBaT6NoGnbdcVBfcMm61T6NosKLtOdMgIebKCRh7hukQxIOk/s1600/playstore.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/google-sets-sept-30-deadline-for.html"
-    ]
-  },
-  {
-    "id": "1ff1d3a41ced1c0ca314ecb6",
-    "title": "I replaced my AirTags with this ball-shaped tracker for a week, and it's better in key ways",
-    "link": "https://www.zdnet.com/article/ugreen-finetrack-2-tracker-tag-review/",
-    "published": "2026-06-22T12:40:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I replaced my AirTags with this ball-shaped tracker for a week, and it's better in key ways. What: I replaced my AirTags with this ball-shaped tracker for a week, and it's better in key ways. When: 2026-06-22T12:40:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I replaced my AirTags with this ball-shaped tracker for a week, and it's better in key ways. ماذا: I replaced my AirTags with this ball-shaped tracker for a week, and it's better in key ways. متى: 2026-06-22T12:40:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/2c843d17bcc6110ffb6a80ae976b4331d9304f4f/2026/06/11/10e526d1-73dc-4be4-8190-c9b4158b2c4e/img-4828.gif?fit=crop&format=mp4&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/ugreen-finetrack-2-tracker-tag-review/"
-    ]
-  },
-  {
-    "id": "9444d7e1f680fed63ecbc5d9",
-    "title": "Amazon just dropped the Meta Quest 3S to the lowest price in months",
-    "link": "https://www.zdnet.com/article/meta-quest-3s-amazon-prime-day-2026-deal/",
-    "published": "2026-06-22T12:32:33+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: The Meta Quest 3S is the brand's mid-range VR headset, and the one I'd recommend to most people.. What: Amazon just dropped the Meta Quest 3S to the lowest price in months. When: 2026-06-22T12:32:33+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Meta Quest 3S is the brand's mid-range VR headset, and the one I'd recommend to most people.. ماذا: Amazon just dropped the Meta Quest 3S to the lowest price in months. متى: 2026-06-22T12:32:33+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/3411a604732a573fa5caee843ecd5abca407580a/2024/09/25/f1345e73-5fcc-4722-a4fa-707386d1fded/meta-quest-3-2.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/meta-quest-3s-amazon-prime-day-2026-deal/"
-    ]
-  },
-  {
-    "id": "9c7aeb7f239dbde956d2f2b9",
-    "title": "Yes, you need a password manager - and you can try Proton Pass for just $1 right now",
-    "link": "https://www.zdnet.com/article/proton-pass-deal-2026/",
-    "published": "2026-06-22T12:00:42+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Yes, you need a password manager - and you can try Proton Pass for just $1 right now. What: Yes, you need a password manager - and you can try Proton Pass for just $1 right now. When: 2026-06-22T12:00:42+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Yes, you need a password manager - and you can try Proton Pass for just $1 right now. ماذا: Yes, you need a password manager - and you can try Proton Pass for just $1 right now. متى: 2026-06-22T12:00:42+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/5477ceea9b1eb64e973917ebe52433d1ae8fc787/2026/06/15/651fb676-007e-44cc-8b44-4c7ae2ad2e6e/lifestyle-mobile-pass.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/proton-pass-deal-2026/"
-    ]
-  },
-  {
-    "id": "6867fc8dafccd650a4e13e51",
-    "title": "Stop Your Legacy Infrastructure from Hijacking Your AI Agents",
-    "link": "https://thehackernews.com/2026/06/stop-your-legacy-infrastructure-from.html",
-    "published": "2026-06-22T11:58:00+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Stop Your Legacy Infrastructure from Hijacking Your AI Agents. What: Stop Your Legacy Infrastructure from Hijacking Your AI Agents. When: 2026-06-22T11:58:00+00:00. How: Earlier this month, I spoke at the Gartner Security &amp; Risk Management Summit about a blind spot most security programs are still not accounting for - how attackers are circumventing AI security programs by using legacy infrastructure to hijack AI agents. Action: See Arabic action below.",
-    "summary_ar": "من: Stop Your Legacy Infrastructure from Hijacking Your AI Agents. ماذا: Stop Your Legacy Infrastructure from Hijacking Your AI Agents. متى: 2026-06-22T11:58:00+00:00. كيف: Earlier this month, I spoke at the Gartner Security &amp; Risk Management Summit about a blind spot most security programs are still not accounting for - how attackers are circumventing AI security programs by using legacy infrastructure to hijack AI agents.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSdS_7552zEvsn5xVfDcVMG2u8ponFIE1E65j5A8Wx-qUroU49h-f6qF7FPCABA063IjNnw-JntL-L1iZjHpiuqATqkDv-2vpi6lCVG1idXkg_elRJkyoUgASk4uYCTJ95EHfVQLJngVLKOxM2H5zLkdeFY7kpzveHUuKFoks0_ujNo9tJNQxm7XVgYb4/s1600/xmcyber.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/stop-your-legacy-infrastructure-from.html"
-    ]
-  },
-  {
-    "id": "26f5d36f2f81bfe44618cd7d",
-    "title": "Attackers Exploit Gravity SMTP Plugin Flaw to Harvest Valuable WordPress Data",
-    "link": "https://www.securityweek.com/attackers-exploit-gravity-smtp-plugin-flaw-to-harvest-valuable-wordpress-data/",
-    "published": "2026-06-22T11:45:43+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Attackers Exploit Gravity SMTP Plugin Flaw to Harvest Valuable WordPress Data. What: Attackers Exploit Gravity SMTP Plugin Flaw to Harvest Valuable WordPress Data. When: 2026-06-22T11:45:43+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Attackers Exploit Gravity SMTP Plugin Flaw to Harvest Valuable WordPress Data. ماذا: Attackers Exploit Gravity SMTP Plugin Flaw to Harvest Valuable WordPress Data. متى: 2026-06-22T11:45:43+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/08/WordPress.jpeg",
-    "sources": [
-      "https://www.securityweek.com/attackers-exploit-gravity-smtp-plugin-flaw-to-harvest-valuable-wordpress-data/"
-    ]
-  },
-  {
-    "id": "a07df4d5dad001b0bf854ddf",
-    "title": "Microsoft Attributes Mastra AI Supply Chain Attack to North Korea",
-    "link": "https://www.infosecurity-magazine.com/news/mastra-ai-supply-chain-attack/",
-    "published": "2026-06-22T11:30:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: North Korean threat actor Sapphire Sleet has been linked to a supply chain attack targeting Mastra, according to Microsoft security researchers Microsoft Attributes Mastra AI Supply Chain Attack to North Korea. What: Microsoft Attributes Mastra AI Supply Chain Attack to North Korea. When: 2026-06-22T11:30:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: North Korean threat actor Sapphire Sleet has been linked to a supply chain attack targeting Mastra, according to Microsoft security researchers Microsoft Attributes Mastra AI Supply Chain Attack to North Korea. ماذا: Microsoft Attributes Mastra AI Supply Chain Attack to North Korea. متى: 2026-06-22T11:30:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/8fc2115e-ef5e-4a5a-ae3c-a61862557151.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/mastra-ai-supply-chain-attack/"
-    ]
-  },
-  {
-    "id": "2fb524367fa4b9cdd26a86fc",
-    "title": "Health board apologizes for phishing staff with with bogus vacation day",
-    "link": "https://www.theregister.com/security/2026/06/22/canadian-health-board-sorry-after-tasteless-phishing-test/5259320",
-    "published": "2026-06-22T11:27:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Health board apologizes for phishing staff with with bogus vacation day. What: Health board apologizes for phishing staff with with bogus vacation day. When: 2026-06-22T11:27:00+00:00. How: A Canadian healthcare organization has apologized after its IT team carried out a phishing test falsely offering staff an additional paid day off work. Action: See Arabic action below.",
-    "summary_ar": "من: Health board apologizes for phishing staff with with bogus vacation day. ماذا: Health board apologizes for phishing staff with with bogus vacation day. متى: 2026-06-22T11:27:00+00:00. كيف: A Canadian healthcare organization has apologized after its IT team carried out a phishing test falsely offering staff an additional paid day off work.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/263130.jpg?imageId=263130&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/22/canadian-health-board-sorry-after-tasteless-phishing-test/5259320"
-    ]
-  },
-  {
-    "id": "862328431877a6fe28234ea9",
-    "title": "⚡ Weekly Recap: Browser Bugs, EDR Killers, TV Botnet, OpenBSD Flaw, Android Trojan, and More",
-    "link": "https://thehackernews.com/2026/06/weekly-recap-browser-bugs-edr-killers.html",
-    "published": "2026-06-22T10:55:10+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: ⚡ Weekly Recap: Browser Bugs, EDR Killers, TV Botnet, OpenBSD Flaw, Android Trojan, and More. What: ⚡ Weekly Recap: Browser Bugs, EDR Killers, TV Botnet, OpenBSD Flaw, Android Trojan, and More. When: 2026-06-22T10:55:10+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: ⚡ Weekly Recap: Browser Bugs, EDR Killers, TV Botnet, OpenBSD Flaw, Android Trojan, and More. ماذا: ⚡ Weekly Recap: Browser Bugs, EDR Killers, TV Botnet, OpenBSD Flaw, Android Trojan, and More. متى: 2026-06-22T10:55:10+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWTle5JU3HMoV1yUzXt6nAYO-EtyfOp22bJldi9N4fwakWmzrwwjBKfQNkprStB3B9K5HyUchIUCoNpGs-Kn2EHwClO7xJOV-qZQeDKFllNQrZ-TYq6OiikJkwi65NdfFcR7XhMTuIpmwSdoglwRcMcI43rLGB1B462ZXhd7nkh-q-FNnpPKoeUyL7bUqs/s1600/recap-main.gif",
-    "sources": [
-      "https://thehackernews.com/2026/06/weekly-recap-browser-bugs-edr-killers.html"
-    ]
-  },
-  {
-    "id": "edfac2baa0835a7e9602208e",
-    "title": "What the Latest ShinyHunters Breaches Reveal About Modern Cyberattacks",
-    "link": "https://www.securityweek.com/what-the-latest-shinyhunters-breaches-reveal-about-modern-cyberattacks/",
-    "published": "2026-06-22T10:30:00+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: What the Latest ShinyHunters Breaches Reveal About Modern Cyberattacks. What: What the Latest ShinyHunters Breaches Reveal About Modern Cyberattacks. When: 2026-06-22T10:30:00+00:00. How: Groups like ShinyHunters are demonstrating that attackers do not necessarily need malware or zero-day exploits to cause massive damage. Action: See Arabic action below.",
-    "summary_ar": "من: What the Latest ShinyHunters Breaches Reveal About Modern Cyberattacks. ماذا: What the Latest ShinyHunters Breaches Reveal About Modern Cyberattacks. متى: 2026-06-22T10:30:00+00:00. كيف: Groups like ShinyHunters are demonstrating that attackers do not necessarily need malware or zero-day exploits to cause massive damage.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/08/Infostealer-Malware.jpg",
-    "sources": [
-      "https://www.securityweek.com/what-the-latest-shinyhunters-breaches-reveal-about-modern-cyberattacks/"
-    ]
-  },
-  {
-    "id": "dbb7679861f00b8e795c1b0a",
-    "title": "Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens",
-    "link": "https://www.infosecurity-magazine.com/news/klue-breach-compromise/",
-    "published": "2026-06-22T10:15:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens. What: Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens. When: 2026-06-22T10:15:00+00:00. How: At least four cybersecurity firms confirmed they have been affected by a breach of business intelligence platform Klue via Salesforce integration Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens Action: See Arabic action below.",
-    "summary_ar": "من: Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens. ماذا: Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens. متى: 2026-06-22T10:15:00+00:00. كيف: At least four cybersecurity firms confirmed they have been affected by a breach of business intelligence platform Klue via Salesforce integration Klue Breach Enables Hackers to Compromise Cybersecurity Firms via OAuth Tokens. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/32f87c25-a1a8-4629-aca9-eb18d4e4d310.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/klue-breach-compromise/"
-    ]
-  },
-  {
-    "id": "9a9a509895d4927a7ca9bf04",
-    "title": "New Exploit Bypasses Apple’s Boot Defenses, Affects Millions of iPhones",
-    "link": "https://www.securityweek.com/new-exploit-bypasses-apples-boot-defenses-affects-millions-of-iphones/",
-    "published": "2026-06-22T10:03:06+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The post New Exploit Bypasses Apple’s Boot Defenses, Affects Millions of iPhones appeared first on SecurityWeek .. What: The vulnerability exploited by the Usbliter8 exploit cannot be patched and a PoC exploit has been released by researchers.. When: 2026-06-22T10:03:06+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The post New Exploit Bypasses Apple’s Boot Defenses, Affects Millions of iPhones appeared first on SecurityWeek .. ماذا: The vulnerability exploited by the Usbliter8 exploit cannot be patched and a PoC exploit has been released by researchers.. متى: 2026-06-22T10:03:06+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/05/iPhone-iOS-Updates-Security.jpeg",
-    "sources": [
-      "https://www.securityweek.com/new-exploit-bypasses-apples-boot-defenses-affects-millions-of-iphones/"
-    ]
-  },
-  {
-    "id": "761cdf2ec4ba5725fbc3c9ab",
-    "title": "You could qualify for Amazon Prime at 50% off without even knowing - here's the details",
-    "link": "https://www.zdnet.com/article/who-qualifies-for-discounted-amazon-prime-faq/",
-    "published": "2026-06-22T10:00:39+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: You could qualify for Amazon Prime at 50% off without even knowing - here's the details. What: You could qualify for Amazon Prime at 50% off without even knowing - here's the details. When: 2026-06-22T10:00:39+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: You could qualify for Amazon Prime at 50% off without even knowing - here's the details. ماذا: You could qualify for Amazon Prime at 50% off without even knowing - here's the details. متى: 2026-06-22T10:00:39+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/0202d3f88374b72832747023de834c5abd7a3d8c/2026/06/16/c6165067-edec-49c9-97e1-ab509cdfa052/amazon-prime.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/who-qualifies-for-discounted-amazon-prime-faq/"
-    ]
-  },
-  {
-    "id": "72e99c5c39324dfe5599bab1",
-    "title": "A VBScript campaign distributed through WhatsApp deploying RMM software",
-    "link": "https://securelist.com/whatsapp-vbs-rmm-campaign/120290/",
-    "published": "2026-06-22T10:00:38+00:00",
-    "source": "securelist.com",
-    "summary_en": "Who: In addition, the VBScript samples contain extensive comments and metadata intended to mimic legitimate Microsoft Windows Update components.. What: A VBScript campaign distributed through WhatsApp deploying RMM software. When: 2026-06-22T10:00:38+00:00. How: In June 2026, we observed a malware campaign distributing malicious VBScript files through direct messages in WhatsApp. Action: See Arabic action below.",
-    "summary_ar": "من: In addition, the VBScript samples contain extensive comments and metadata intended to mimic legitimate Microsoft Windows Update components.. ماذا: A VBScript campaign distributed through WhatsApp deploying RMM software. متى: 2026-06-22T10:00:38+00:00. كيف: In June 2026, we observed a malware campaign distributing malicious VBScript files through direct messages in WhatsApp.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/06/22071117/SL-WhatsApp-VBS-RMM-featured-scaled.jpg",
-    "sources": [
-      "https://securelist.com/whatsapp-vbs-rmm-campaign/120290/"
-    ]
-  },
-  {
-    "id": "03d4620883bfc6d000c0cd02",
-    "title": "Gizmodo readers hit with ClickFix malware prompts after account compromise",
-    "link": "https://www.theregister.com/security/2026/06/22/gizmodo-readers-hit-with-clickfix-malware-prompts-after-account-compromise/5259226",
-    "published": "2026-06-22T09:56:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Gizmodo readers hit with ClickFix malware prompts after account compromise. What: Veteran tech website Gizmodo confirmed a compromise on Saturday after readers reported ClickFix malware prompts appearing on article pages.. When: 2026-06-22T09:56:00+00:00. How: The attack aims to fool users into running malicious code via their terminals. Action: See Arabic action below.",
-    "summary_ar": "من: Gizmodo readers hit with ClickFix malware prompts after account compromise. ماذا: Veteran tech website Gizmodo confirmed a compromise on Saturday after readers reported ClickFix malware prompts appearing on article pages.. متى: 2026-06-22T09:56:00+00:00. كيف: The attack aims to fool users into running malicious code via their terminals.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5259305.jpg?imageId=5259305&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/22/gizmodo-readers-hit-with-clickfix-malware-prompts-after-account-compromise/5259226"
-    ]
-  },
-  {
-    "id": "c6110b60f71ba28bc9789655",
-    "title": "Fortinet Responds to FortiBleed Campaign",
-    "link": "https://www.securityweek.com/fortinet-responds-to-fortibleed-campaign/",
-    "published": "2026-06-22T09:34:59+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: The post Fortinet Responds to FortiBleed Campaign appeared first on SecurityWeek .. What: Fortinet Responds to FortiBleed Campaign. When: 2026-06-22T09:34:59+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The post Fortinet Responds to FortiBleed Campaign appeared first on SecurityWeek .. ماذا: Fortinet Responds to FortiBleed Campaign. متى: 2026-06-22T09:34:59+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2023/06/fortinet-e1737023333411.jpg",
-    "sources": [
-      "https://www.securityweek.com/fortinet-responds-to-fortibleed-campaign/"
-    ]
-  },
-  {
-    "id": "80e7acf51123476cf9d372be",
-    "title": "There are 3 obvious signs someone is stealing your Wi-Fi - and several ways to stop them",
-    "link": "https://www.zdnet.com/article/signs-someone-is-using-your-wi-fi-how-to-kick-them-off/",
-    "published": "2026-06-22T09:30:38+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: There are 3 obvious signs someone is stealing your Wi-Fi - and several ways to stop them. What: There are 3 obvious signs someone is stealing your Wi-Fi - and several ways to stop them. When: 2026-06-22T09:30:38+00:00. How: Think someone's using your Wi-Fi without permission? Action: See Arabic action below.",
-    "summary_ar": "من: There are 3 obvious signs someone is stealing your Wi-Fi - and several ways to stop them. ماذا: There are 3 obvious signs someone is stealing your Wi-Fi - and several ways to stop them. متى: 2026-06-22T09:30:38+00:00. كيف: Think someone's using your Wi-Fi without permission?. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/3986629bf94079087ab659977006e49e69a6d6b4/2025/06/05/538a0e14-8143-4685-8588-bdb81b0b44d9/asus.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/signs-someone-is-using-your-wi-fi-how-to-kick-them-off/"
-    ]
-  },
-  {
-    "id": "4d804dcba0b2c38fb8f75dc9",
-    "title": "UK Information Commissioner Resigns After Workplace Investigation",
-    "link": "https://www.infosecurity-magazine.com/news/information-commissioner-resigns/",
-    "published": "2026-06-22T09:20:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: UK Information Commissioner Resigns After Workplace Investigation. What: UK Information Commissioner Resigns After Workplace Investigation. When: 2026-06-22T09:20:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: UK Information Commissioner Resigns After Workplace Investigation. ماذا: UK Information Commissioner Resigns After Workplace Investigation. متى: 2026-06-22T09:20:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/b8197f24-7f85-4d58-b0b1-aa932372505c.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/information-commissioner-resigns/"
-    ]
-  },
-  {
-    "id": "e34b04d248816badef317a3d",
-    "title": "Canada’s Spy Agency Used First-of-Its-Kind Warrant to Clean Botnet-Infected Devices",
-    "link": "https://thehackernews.com/2026/06/canadas-spy-agency-used-first-of-its.html",
-    "published": "2026-06-22T09:11:37+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Canada’s Spy Agency Used First-of-Its-Kind Warrant to Clean Botnet-Infected Devices. What: The Federal Court&nbsp;released a public version of the ruling on June 15.. When: 2026-06-22T09:11:37+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Canada’s Spy Agency Used First-of-Its-Kind Warrant to Clean Botnet-Infected Devices. ماذا: The Federal Court&nbsp;released a public version of the ruling on June 15.. متى: 2026-06-22T09:11:37+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLwfeNp6y7paVA9a8F1NvROjNla494WBkRnt8JfQrDpxLCB-cEiewUAhyQeD9_xw1xL_KQkfXp5EnMImW7_js9HDTAjN5b-Sf5uIV4RghVuxpHYvd0YdAeJMXuRsm-xJldrNnBnoRK1lfZNT3aFUd-re2yS6X5Q05F2k7_RXQb1sPkhQp3_faoocFqayvj/s1600/cn.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/canadas-spy-agency-used-first-of-its.html"
-    ]
-  },
-  {
-    "id": "1533893293fdd971a0a0c5ee",
-    "title": "More Cybersecurity Firms Disclose Impact From Klue Hack",
-    "link": "https://www.securityweek.com/more-cybersecurity-firms-disclose-impact-from-klue-hack/",
-    "published": "2026-06-22T09:03:08+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: More Cybersecurity Firms Disclose Impact From Klue Hack. What: More Cybersecurity Firms Disclose Impact From Klue Hack. When: 2026-06-22T09:03:08+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: More Cybersecurity Firms Disclose Impact From Klue Hack. ماذا: More Cybersecurity Firms Disclose Impact From Klue Hack. متى: 2026-06-22T09:03:08+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/12/blockchain-cryptocurrency-Solana.jpeg",
-    "sources": [
-      "https://www.securityweek.com/more-cybersecurity-firms-disclose-impact-from-klue-hack/"
-    ]
-  },
-  {
-    "id": "aec9dc3351ddbf806bf397a9",
-    "title": "NCSC Urges Fortinet Customers to Tackle FortiBleed Fallout",
-    "link": "https://www.infosecurity-magazine.com/news/ncsc-fortinet-customers-tackle/",
-    "published": "2026-06-22T08:30:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: The NCSC has released guidance for Fortinet customers impacted by the FortiBleed threat campaign NCSC Urges Fortinet Customers to Tackle FortiBleed Fallout. What: The NCSC has released guidance for Fortinet customers impacted by the FortiBleed threat campaign NCSC Urges Fortinet Customers to Tackle FortiBleed Fallout. When: 2026-06-22T08:30:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The NCSC has released guidance for Fortinet customers impacted by the FortiBleed threat campaign NCSC Urges Fortinet Customers to Tackle FortiBleed Fallout. ماذا: The NCSC has released guidance for Fortinet customers impacted by the FortiBleed threat campaign NCSC Urges Fortinet Customers to Tackle FortiBleed Fallout. متى: 2026-06-22T08:30:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/2e3a5b75-a977-4283-9da9-f4a562d12b31.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/ncsc-fortinet-customers-tackle/"
     ]
   }
 ]
