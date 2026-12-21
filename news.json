@@ -1,5 +1,23 @@
 [
   {
+    "id": "922b219737d5c516d6c1bd8f",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "published": "2026-12-21T03:53:54+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Critical Keycloak flaw reportedly exploited to hijack accounts. What: A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).. When: 2026-12-21T03:53:54+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Critical Keycloak flaw reportedly exploited to hijack accounts. ماذا: A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).. متى: 2026-12-21T03:53:54+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "Vulnerability",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    ]
+  },
+  {
     "id": "4c1e91f01a2ec8325d70b533",
     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -137894,136 +137912,6 @@
     "image": "https://www.securityweek.com/wp-content/uploads/2026/06/picus_security_624-scaled.jpg",
     "sources": [
       "https://www.securityweek.com/webinar-today-modern-exposure-validation-in-the-ai-era/"
-    ]
-  },
-  {
-    "id": "e7fe781f5a2da803e5a71a81",
-    "title": "Cisco Unified CM Flaw Exploited After PoC Reveals File-Write Path to Root",
-    "link": "https://thehackernews.com/2026/06/cisco-unified-cm-flaw-exploited-after.html",
-    "published": "2026-06-24T06:50:38+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Threat actors have begun to exploit a recently disclosed critical security flaw impacting Cisco Unified Communications Manager (Unified CM) and Unified Communications Manager Session Management Edition (Unified CM SME).. What: Threat actors have begun to exploit a recently disclosed critical security flaw impacting Cisco Unified Communications Manager (Unified CM) and Unified Communications Manager Session Management Edition (Unified CM SME).. When: 2026-06-24T06:50:38+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Threat actors have begun to exploit a recently disclosed critical security flaw impacting Cisco Unified Communications Manager (Unified CM) and Unified Communications Manager Session Management Edition (Unified CM SME).. ماذا: Threat actors have begun to exploit a recently disclosed critical security flaw impacting Cisco Unified Communications Manager (Unified CM) and Unified Communications Manager Session Management Edition (Unified CM SME).. متى: 2026-06-24T06:50:38+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-20230"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivauBSNOsDqBHvUFSnF1NdlWJ8BAt2JVgIo_ZUQhBkVppSz0PvkEmrc9RP1hMf2-oFFRgr5PNm7pxLmPngAJHcxV6-F3e43bEqmdEg38013JmlUKDlGVOLQTj6bYbyk_R7WXBqbW3o2yPHdosqz7nncLivqDqXGAuiTFcHkPqiVPBJuDHlsvYWtEreVmk_/s1600/cc.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/cisco-unified-cm-flaw-exploited-after.html"
-    ]
-  },
-  {
-    "id": "41e3cf9be1ba3cd7c68f778a",
-    "title": "Hackers Exploiting Cisco Unified CM Vulnerability",
-    "link": "https://www.securityweek.com/hackers-exploiting-cisco-unified-cm-vulnerability/",
-    "published": "2026-06-24T05:44:15+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Cisco noted that a PoC had been available for CVE-2026-20230 when it announced patches in early June.. What: Cisco noted that a PoC had been available for CVE-2026-20230 when it announced patches in early June.. When: 2026-06-24T05:44:15+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Cisco noted that a PoC had been available for CVE-2026-20230 when it announced patches in early June.. ماذا: Cisco noted that a PoC had been available for CVE-2026-20230 when it announced patches in early June.. متى: 2026-06-24T05:44:15+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-20230"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/06/Cisco-network-switch-exploit.webp",
-    "sources": [
-      "https://www.securityweek.com/hackers-exploiting-cisco-unified-cm-vulnerability/"
-    ]
-  },
-  {
-    "id": "b40a243eb90632d66e47d83e",
-    "title": "The Identity Problem Hiding in AI Agent Deployments",
-    "link": "https://www.crowdstrike.com/en-us/blog/the-identity-problem-hiding-in-ai-agent-deployments/",
-    "published": "2026-06-24T05:00:00+00:00",
-    "source": "crowdstrike.com",
-    "summary_en": "Who: The Identity Problem Hiding in AI Agent Deployments. What: The Identity Problem Hiding in AI Agent Deployments. When: 2026-06-24T05:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The Identity Problem Hiding in AI Agent Deployments. ماذا: The Identity Problem Hiding in AI Agent Deployments. متى: 2026-06-24T05:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-    "sources": [
-      "https://www.crowdstrike.com/en-us/blog/the-identity-problem-hiding-in-ai-agent-deployments/"
-    ]
-  },
-  {
-    "id": "e5f2439f41f0d27f2e6815ea",
-    "title": "You have got to be KDDI-ng – Japanese telco exposes 14.2 million managed email credentials",
-    "link": "https://www.theregister.com/cyber-crime/2026/06/24/you-have-got-to-be-kddi-ng-japanese-telco-exposes-142-million-managed-email-credentials/5260555",
-    "published": "2026-06-24T04:56:48+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: You have got to be KDDI-ng – Japanese telco exposes 14.2 million managed email credentials. What: The company yesterday posted a confession [PDF] that it detected unauthorized access to the email system it offers to third-party customers on June 17th.. When: 2026-06-24T04:56:48+00:00. How: Machine translation of the confession suggests that KDDI investigated the situation and found attackers exploited a vulnerability in third-party software used on the email service, without claiming that vuln was a zero-day it had no chance of defending or an explanation of why it was running vulnerable software. Action: See Arabic action below.",
-    "summary_ar": "من: You have got to be KDDI-ng – Japanese telco exposes 14.2 million managed email credentials. ماذا: The company yesterday posted a confession [PDF] that it detected unauthorized access to the email system it offers to third-party customers on June 17th.. متى: 2026-06-24T04:56:48+00:00. كيف: Machine translation of the confession suggests that KDDI investigated the situation and found attackers exploited a vulnerability in third-party software used on the email service, without claiming that vuln was a zero-day it had no chance of defending or an explanation of why it was running vulnerable software.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5238519.jpg?imageId=5238519&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/cyber-crime/2026/06/24/you-have-got-to-be-kddi-ng-japanese-telco-exposes-142-million-managed-email-credentials/5260555"
-    ]
-  },
-  {
-    "id": "d355fe13dfee36c8e9c658f9",
-    "title": "Anthropic’s Mythos Model Found Vulnerabilities in Classified US Government Systems, Official Says",
-    "link": "https://www.securityweek.com/anthropics-mythos-model-found-vulnerabilities-in-classified-us-government-systems-official-says/",
-    "published": "2026-06-24T03:29:58+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Anthropic’s Mythos Model Found Vulnerabilities in Classified US Government Systems, Official Says. What: Anthropic’s Mythos Model Found Vulnerabilities in Classified US Government Systems, Official Says. When: 2026-06-24T03:29:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Anthropic’s Mythos Model Found Vulnerabilities in Classified US Government Systems, Official Says. ماذا: Anthropic’s Mythos Model Found Vulnerabilities in Classified US Government Systems, Official Says. متى: 2026-06-24T03:29:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Threat/Attack",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Claude-Mythos.jpeg",
-    "sources": [
-      "https://www.securityweek.com/anthropics-mythos-model-found-vulnerabilities-in-classified-us-government-systems-official-says/"
-    ]
-  },
-  {
-    "id": "aec02a0fef7cbe541dbfa4af",
-    "title": "Power your whole home for 47% off with these EcoFlow Prime Day deals",
-    "link": "https://www.zdnet.com/article/ecoflow-portable-power-station-amazon-prime-day-deal-2026/",
-    "published": "2026-06-24T01:32:44+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Power your whole home for 47% off with these EcoFlow Prime Day deals. What: Power your whole home for 47% off with these EcoFlow Prime Day deals. When: 2026-06-24T01:32:44+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Power your whole home for 47% off with these EcoFlow Prime Day deals. ماذا: Power your whole home for 47% off with these EcoFlow Prime Day deals. متى: 2026-06-24T01:32:44+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/f51eadcc990b99b4db2d8e584b0da2f051406d4e/2026/06/24/6ac56f18-78ad-4c1d-b4c7-6344f3f9e71b/33.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/ecoflow-portable-power-station-amazon-prime-day-deal-2026/"
-    ]
-  },
-  {
-    "id": "aaa545c62dfeb791ebca411a",
-    "title": "I recommend these best Garmin Prime Day deals - get up to $500 off right now",
-    "link": "https://www.zdnet.com/article/garmin-smartwatch-deals-amazon-prime-day-2026/",
-    "published": "2026-06-24T01:19:02+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I recommend these best Garmin Prime Day deals - get up to $500 off right now. What: I recommend these best Garmin Prime Day deals - get up to $500 off right now. When: 2026-06-24T01:19:02+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I recommend these best Garmin Prime Day deals - get up to $500 off right now. ماذا: I recommend these best Garmin Prime Day deals - get up to $500 off right now. متى: 2026-06-24T01:19:02+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/6b89093bd6f67ab50a55cf9dbe04d19204167508/2025/02/23/ca658764-05cf-44c5-ad0d-0be3d87179af/garmin-instinct-3-solar5.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/garmin-smartwatch-deals-amazon-prime-day-2026/"
     ]
   }
 ]
