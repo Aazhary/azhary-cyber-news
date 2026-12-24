@@ -18,6 +18,80 @@
     ]
   },
   {
+    "id": "ffab61f442dd4d1c6c64dbc9",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "published": "2026-12-24T20:35:45+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Singapore healthcare data breach impacts 1.1 million people. What: Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.. When: 2026-12-24T20:35:45+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Singapore healthcare data breach impacts 1.1 million people. ماذا: Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.. متى: 2026-12-24T20:35:45+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ]
+  },
+  {
+    "id": "f6323eec350de2d538286033",
+    "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+    "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+    "published": "2026-12-24T19:24:22+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Agents executed a multi-stage Server-Side Request Forgery (SSRF) assessment against the repository import interface, using canary endpoints, redirects to cloud instance metadata addresses, and internal DNS rebinding techniques.. What: ARTEX agents posed as an Air Force colonel to self-register on a DoD platform. When: 2026-12-24T19:24:22+00:00. How: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. Action: See Arabic action below.",
+    "summary_ar": "من: Agents executed a multi-stage Server-Side Request Forgery (SSRF) assessment against the repository import interface, using canary endpoints, redirects to cloud instance metadata addresses, and internal DNS rebinding techniques.. ماذا: ARTEX agents posed as an Air Force colonel to self-register on a DoD platform. متى: 2026-12-24T19:24:22+00:00. كيف: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Data Breach",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+    ]
+  },
+  {
+    "id": "3d3be45aacca66c9a4a05126",
+    "title": "Apply mitigations now for this unpatched Windows SMB bug",
+    "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+    "published": "2026-12-24T16:48:25+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Microsoft warned that CVE-2026-126983, a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025.. What: An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account.. When: 2026-12-24T16:48:25+00:00. How: An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Action: See Arabic action below.",
+    "summary_ar": "من: Microsoft warned that CVE-2026-126983, a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025.. ماذا: An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account.. متى: 2026-12-24T16:48:25+00:00. كيف: An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-126983"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5274310.jpg?imageId=5274310&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+    ]
+  },
+  {
+    "id": "c56c5ab286a00876bcf95f44",
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "published": "2026-12-24T16:02:30+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers. What: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.. When: 2026-12-24T16:02:30+00:00. How: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. Action: See Arabic action below.",
+    "summary_ar": "من: The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers. ماذا: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.. متى: 2026-12-24T16:02:30+00:00. كيف: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ]
+  },
+  {
     "id": "fa02de0bf3ed1d573ed875d0",
     "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
     "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -439,12 +513,12 @@
   },
   {
     "id": "330d95eb94a7d084100fd8bc",
-    "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
     "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
     "published": "2026-12-23T22:51:14+00:00",
     "source": "darkreading.com",
-    "summary_en": "Who: F5 Bets Agent Intent will Become a Critical Security Control. What: F5 Bets Agent Intent will Become a Critical Security Control. When: 2026-12-23T22:51:14+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: F5 Bets Agent Intent will Become a Critical Security Control. ماذا: F5 Bets Agent Intent will Become a Critical Security Control. متى: 2026-12-23T22:51:14+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "summary_en": "Who: F5 Bets Agent Intent Will Become a Critical Security Control. What: F5 Bets Agent Intent Will Become a Critical Security Control. When: 2026-12-23T22:51:14+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: F5 Bets Agent Intent Will Become a Critical Security Control. ماذا: F5 Bets Agent Intent Will Become a Critical Security Control. متى: 2026-12-23T22:51:14+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "category": "General",
     "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
     "cves": [],
@@ -525,6 +599,24 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
     "sources": [
       "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    ]
+  },
+  {
+    "id": "b2ee2c5edb0a4f82d2547a87",
+    "title": "Healthcare Gets New AI-Focused Playbooks",
+    "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "published": "2026-12-23T18:49:38+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: Healthcare Gets New AI-Focused Playbooks. What: Healthcare Gets New AI-Focused Playbooks. When: 2026-12-23T18:49:38+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Healthcare Gets New AI-Focused Playbooks. ماذا: Healthcare Gets New AI-Focused Playbooks. متى: 2026-12-23T18:49:38+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
     ]
   },
   {
@@ -135722,24 +135814,6 @@
     "image": "https://www.zdnet.com/a/img/resize/da6fd53b5bb7d4b36014062c636a165feea31c33/2026/05/21/ac3a0704-6b79-4535-945a-4e1d6e20fbe3/dsc09982.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/stop-gemini-from-listening-in-android-auto/"
-    ]
-  },
-  {
-    "id": "c3511abdf2626fc58cb6df33",
-    "title": "Ukraine Says Russian Intelligence Used Fake Support Texts to Steal Messaging Credentials",
-    "link": "https://thehackernews.com/2026/06/ukraine-says-russian-intelligence-used.html",
-    "published": "2026-06-27T17:27:11+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Ukraine Says Russian Intelligence Used Fake Support Texts to Steal Messaging Credentials. What: Ukraine Says Russian Intelligence Used Fake Support Texts to Steal Messaging Credentials. When: 2026-06-27T17:27:11+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Ukraine Says Russian Intelligence Used Fake Support Texts to Steal Messaging Credentials. ماذا: Ukraine Says Russian Intelligence Used Fake Support Texts to Steal Messaging Credentials. متى: 2026-06-27T17:27:11+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL9wu_kGShq1lDTiDFjL3VdxF51l9aXdtW8vfE6Z0f3nLKXnr3WctY8jw3INV7FcO0FmLzv_EVCkfmsC4AmEaPih-SD_c24f8R_MJjjNT8OBdd6SuwVECGV3VdxnMDBs7ULHaVBFPPGkZZcruUhMcbmYE-RQu-QTZfn7rEWltSSSdFLhJeZKIZy4jZzl7L/s1600/cyberattack.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/ukraine-says-russian-intelligence-used.html"
     ]
   }
 ]
