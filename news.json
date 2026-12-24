@@ -18,6 +18,82 @@
     ]
   },
   {
+    "id": "37ef9f0cb0a3cf78bc6c5153",
+    "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+    "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+    "published": "2026-12-24T08:00:08+00:00",
+    "source": "securelist.com",
+    "summary_en": "Who: Our main data source was the Microsoft Security Response Center (MSRC).. What: Detecting Windows vulnerabilities: a model that was almost simple To detect Windows vulnerabilities, we relied mainly on two data points: The product version The installed KB updates The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable.. When: 2026-12-24T08:00:08+00:00. How: At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. Action: See Arabic action below.",
+    "summary_ar": "من: Our main data source was the Microsoft Security Response Center (MSRC).. ماذا: Detecting Windows vulnerabilities: a model that was almost simple To detect Windows vulnerabilities, we relied mainly on two data points: The product version The installed KB updates The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable.. متى: 2026-12-24T08:00:08+00:00. كيف: At first glance, finding vulnerabilities in an operating system and its components looks almost trivial.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2025-21204"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/21183015/os-vulnerability-management_1_securelist-featured_1200x600_x2.jpg",
+    "sources": [
+      "https://securelist.com/operation-system-vulnerability-management/122477/"
+    ]
+  },
+  {
+    "id": "380b317eaf5559ca6f24f4aa",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "published": "2026-12-24T06:32:03+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.. What: Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.. When: 2026-12-24T06:32:03+00:00. How: An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server. Action: See Arabic action below.",
+    "summary_ar": "من: Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.. ماذا: Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.. متى: 2026-12-24T06:32:03+00:00. كيف: An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    ]
+  },
+  {
+    "id": "ff47f520d740a750c6bc0425",
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "published": "2026-12-24T06:29:15+00:00",
+    "source": "securityweek.com",
+    "summary_en": "Who: Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner. What: Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.. When: 2026-12-24T06:29:15+00:00. How: Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. Action: See Arabic action below.",
+    "summary_ar": "من: Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner. ماذا: Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.. متى: 2026-12-24T06:29:15+00:00. كيف: Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg",
+    "sources": [
+      "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    ]
+  },
+  {
+    "id": "c3b19866b4e3896403cd88e2",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "published": "2026-12-24T05:48:28+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. What: Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. When: 2026-12-24T05:48:28+00:00. How: The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files Action: See Arabic action below.",
+    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. ماذا: Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.. متى: 2026-12-24T05:48:28+00:00. كيف: The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+    "sources": [
+      "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    ]
+  },
+  {
     "id": "3b653e803c63686dba589a20",
     "title": "2026 Wrapped: Unit 42 Insights Edition",
     "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
@@ -135537,24 +135613,6 @@
     "image": "https://www.zdnet.com/a/img/resize/768cae54d65d084728d8092c25c1cf24d4942e88/2026/06/22/e485e1b1-7dbf-47b2-ac4f-19f8190d3b29/refreshminthero.jpg?auto=webp&fit=crop&height=675&width=1200",
     "sources": [
       "https://www.zdnet.com/article/linux-mint-vs-refreshos-best-distro-for-new-users/"
-    ]
-  },
-  {
-    "id": "43000e6b801edcac454e3184",
-    "title": "It's looking like a hot, messy summer for security teams as AI finds countless previously hidden vulns",
-    "link": "https://www.theregister.com/security/2026/06/27/its-looking-like-a-hot-messy-summer-for-security-teams-as-ai-finds-countless-previously-hidden-vulns/5260478",
-    "published": "2026-06-27T06:59:00+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: In addition to Chainguard, other founding member companies include BNY, Cisco, Cloudflare, Corridor, DepthFirst, Docker, JPMorganChase, Kyndryl, LTM, and PwC.. What: It's going to be a \"messy\" summer for security folks, especially when it comes to fixing the open source code that underpins their organizations.. When: 2026-06-27T06:59:00+00:00. How: It's going to be a \"messy\" summer for security folks, especially when it comes to fixing the open source code that underpins their organizations. Action: See Arabic action below.",
-    "summary_ar": "من: In addition to Chainguard, other founding member companies include BNY, Cisco, Cloudflare, Corridor, DepthFirst, Docker, JPMorganChase, Kyndryl, LTM, and PwC.. ماذا: It's going to be a \"messy\" summer for security folks, especially when it comes to fixing the open source code that underpins their organizations.. متى: 2026-06-27T06:59:00+00:00. كيف: It's going to be a \"messy\" summer for security folks, especially when it comes to fixing the open source code that underpins their organizations.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5260521.jpg?imageId=5260521&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/27/its-looking-like-a-hot-messy-summer-for-security-teams-as-ai-finds-countless-previously-hidden-vulns/5260478"
     ]
   }
 ]
