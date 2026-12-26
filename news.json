@@ -18,6 +18,24 @@
     ]
   },
   {
+    "id": "c160a64b505c7ac1893ff3f7",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "published": "2026-12-25T22:10:54+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects. What: INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects. When: 2026-12-25T22:10:54+00:00. How: A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. Action: See Arabic action below.",
+    "summary_ar": "من: INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects. ماذا: INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects. متى: 2026-12-25T22:10:54+00:00. كيف: A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+    "sources": [
+      "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    ]
+  },
+  {
     "id": "e24ba72ff7ed0afa1aca7aa0",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -888,7 +906,7 @@
     "cves": [],
     "cvss": [],
     "impacted": [],
-    "image": "",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
     ]
@@ -7910,8 +7928,8 @@
     "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
     "published": "2026-12-15T08:48:06+00:00",
     "source": "securelist.com",
-    "summary_en": "Who: Registry_key: \"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\" Registry_value_name: \"ChgUpSvc\" Registry_value: \"[current_directory]\\chgport.exe\" The registry value name varies from sample to sample.. What: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. When: 2026-12-15T08:48:06+00:00. How: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. Action: See Arabic action below.",
-    "summary_ar": "من: Registry_key: \"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\" Registry_value_name: \"ChgUpSvc\" Registry_value: \"[current_directory]\\chgport.exe\" The registry value name varies from sample to sample.. ماذا: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. متى: 2026-12-15T08:48:06+00:00. كيف: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "summary_en": "Who: Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT. What: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. When: 2026-12-15T08:48:06+00:00. How: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. Action: See Arabic action below.",
+    "summary_ar": "من: Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT. ماذا: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. متى: 2026-12-15T08:48:06+00:00. كيف: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "category": "Patch/Update",
     "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "cves": [],
