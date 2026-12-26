@@ -7928,8 +7928,8 @@
     "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
     "published": "2026-12-15T08:48:06+00:00",
     "source": "securelist.com",
-    "summary_en": "Who: Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT. What: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. When: 2026-12-15T08:48:06+00:00. How: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. Action: See Arabic action below.",
-    "summary_ar": "من: Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT. ماذا: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. متى: 2026-12-15T08:48:06+00:00. كيف: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "summary_en": "Who: Registry_key: \"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\" Registry_value_name: \"ChgUpSvc\" Registry_value: \"[current_directory]\\chgport.exe\" The registry value name varies from sample to sample.. What: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. When: 2026-12-15T08:48:06+00:00. How: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. Action: See Arabic action below.",
+    "summary_ar": "من: Registry_key: \"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\" Registry_value_name: \"ChgUpSvc\" Registry_value: \"[current_directory]\\chgport.exe\" The registry value name varies from sample to sample.. ماذا: The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.. متى: 2026-12-15T08:48:06+00:00. كيف: Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "category": "Patch/Update",
     "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
     "cves": [],
@@ -135836,78 +135836,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD9yQyR_bCP0-I73R6EpwLjJtptGUvzeJD90oYzZvFZXVnM99EIvHFtIJlhZ2f4NSZkAyO7JWjJOy6Zd3lAtPz1Bbk2vmj7Ls8aMIZsFqiIVtIArSjypgJRIHJzlDN5BykKcZziAicpJiNE02Wg3Aheu5BIF1SvY3Pn09WYcdLtvWAT5giGf9mC_uY9GkG/s1600/ssh.jpg",
     "sources": [
       "https://thehackernews.com/2026/06/public-poc-released-for-critical.html"
-    ]
-  },
-  {
-    "id": "adea15ee0a4769fe39031e3d",
-    "title": "Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer",
-    "link": "https://thehackernews.com/2026/06/hijacked-npm-and-go-packages-use-vs.html",
-    "published": "2026-06-29T05:36:06+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer. What: Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer. When: 2026-06-29T05:36:06+00:00. How: \"This attack avoids the most common npm execution paths through lifecycle scripts, perhaps in an attempt to remain 'compatible' with npm v12's security hardenings,\" JFrog said in a Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer Action: See Arabic action below.",
-    "summary_ar": "من: Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer. ماذا: Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer. متى: 2026-06-29T05:36:06+00:00. كيف: \"This attack avoids the most common npm execution paths through lifecycle scripts, perhaps in an attempt to remain 'compatible' with npm v12's security hardenings,\" JFrog said in a Hijacked npm and Go Packages Use VS Code Tasks to Deploy Python Infostealer. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBjmO4haWCgXfALMAtSHKJXRWIlLfYqulkKflfK-3BSYON-8A4MjUNoZRxOyaLGc-4Bsj1eIfGDhdpJuKZrJORz4HZHx5iM7lj0-VlehqqZ6kaq5_ZWP08MviAchtNF1XORD_Fps-IWderGKNM18TT-Jgh_0LRFULqdMeOfv_FKDd8oWmHmv-iR1-_7XZP/s1600/gogo.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/hijacked-npm-and-go-packages-use-vs.html"
-    ]
-  },
-  {
-    "id": "b5566a251b66b6f6585f7309",
-    "title": "Falcon Cloud Security June 2026 Release: Updates for Azure and Google Cloud",
-    "link": "https://www.crowdstrike.com/en-us/blog/new-in-falcon-cloud-security-expanding-multi-cloud-coverage/",
-    "published": "2026-06-29T05:00:00+00:00",
-    "source": "crowdstrike.com",
-    "summary_en": "Who: Falcon Cloud Security June 2026 Release: Updates for Azure and Google Cloud. What: Falcon Cloud Security June 2026 Release: Updates for Azure and Google Cloud. When: 2026-06-29T05:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Falcon Cloud Security June 2026 Release: Updates for Azure and Google Cloud. ماذا: Falcon Cloud Security June 2026 Release: Updates for Azure and Google Cloud. متى: 2026-06-29T05:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage",
-    "sources": [
-      "https://www.crowdstrike.com/en-us/blog/new-in-falcon-cloud-security-expanding-multi-cloud-coverage/"
-    ]
-  },
-  {
-    "id": "7a03a9735ceebf9e9495ddc5",
-    "title": "Prime Day is over, but these 5 deals are still live (and you don't want to miss them)",
-    "link": "https://www.zdnet.com/article/5-amazon-prime-day-deals-still-live-2026/",
-    "published": "2026-06-29T03:23:51+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Prime Day is over, but these 5 deals are still live (and you don't want to miss them). What: Prime Day is over, but these 5 deals are still live (and you don't want to miss them). When: 2026-06-29T03:23:51+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Prime Day is over, but these 5 deals are still live (and you don't want to miss them). ماذا: Prime Day is over, but these 5 deals are still live (and you don't want to miss them). متى: 2026-06-29T03:23:51+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4acd051a2f011b60d66f35b12ffa5c8a2347ff5e/2025/10/02/abf63787-441f-414c-bafc-ab5c0c6e6007/garmin-fenix-8-pro3.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/5-amazon-prime-day-deals-still-live-2026/"
-    ]
-  },
-  {
-    "id": "9d28bf10967325b2684c2d78",
-    "title": "I built a whole-home ad blocker with a $7 ESP32-S3 board - and it took just minutes",
-    "link": "https://www.zdnet.com/article/how-i-block-ads-with-cheap-raspberry-pi-alternative/",
-    "published": "2026-06-29T01:00:39+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I built a whole-home ad blocker with a $7 ESP32-S3 board - and it took just minutes. What: I built a whole-home ad blocker with a $7 ESP32-S3 board - and it took just minutes. When: 2026-06-29T01:00:39+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I built a whole-home ad blocker with a $7 ESP32-S3 board - and it took just minutes. ماذا: I built a whole-home ad blocker with a $7 ESP32-S3 board - and it took just minutes. متى: 2026-06-29T01:00:39+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/8234c8476b85af1eb0301180d82cdfef2c602ed7/2026/06/16/caf63ada-8770-4f2d-8c3b-5d80616e248d/img-4871.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/how-i-block-ads-with-cheap-raspberry-pi-alternative/"
     ]
   }
 ]
