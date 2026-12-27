@@ -18,6 +18,60 @@
     ]
   },
   {
+    "id": "7159ae83f9f0dffced04904f",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "published": "2026-12-27T16:40:59+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Vodafone data breach exposes banking details of some UK customers. What: Vodafone data breach exposes banking details of some UK customers. When: 2026-12-27T16:40:59+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Vodafone data breach exposes banking details of some UK customers. ماذا: Vodafone data breach exposes banking details of some UK customers. متى: 2026-12-27T16:40:59+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    ]
+  },
+  {
+    "id": "5b681e89c940f6872b4667a3",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "published": "2026-12-27T15:37:46+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Rogers warns of data breach impacting internet and TV customers. What: Rogers warns of data breach impacting internet and TV customers. When: 2026-12-27T15:37:46+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Rogers warns of data breach impacting internet and TV customers. ماذا: Rogers warns of data breach impacting internet and TV customers. متى: 2026-12-27T15:37:46+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    ]
+  },
+  {
+    "id": "ffb71331a181b5b5f82abe3a",
+    "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+    "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+    "published": "2026-12-27T14:28:00+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality.. What: \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those.\" Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter.. When: 2026-12-27T14:28:00+00:00. How: \"The testing environment wasn't the greatest,\" Morris laughs, \"until later when we actually got real lab space [in around 1996].\" Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: \"That things just worked because we found everything that could go wrong. Action: See Arabic action below.",
+    "summary_ar": "من: Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality.. ماذا: \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those.\" Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter.. متى: 2026-12-27T14:28:00+00:00. كيف: \"The testing environment wasn't the greatest,\" Morris laughs, \"until later when we actually got real lab space [in around 1996].\" Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: \"That things just worked because we found everything that could go wrong.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "category": "Vulnerability",
+    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/254867.jpg?imageId=254867&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+    ]
+  },
+  {
     "id": "ada30f1d438aafba546d8359",
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -133957,351 +134011,6 @@
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt602a68e7af541816/6a43acb31b4f21a79166565a/hotel-Henk_Vrieselaar-Alamy.jpg?disable=upscale&width=1200&height=630&fit=crop",
     "sources": [
       "https://www.darkreading.com/cyberattacks-data-breaches/phishers-persistence-eu-asia-hospitality-orgs"
-    ]
-  },
-  {
-    "id": "31a55cf0481995a47a9f7b5f",
-    "title": "Netflix vs. Peacock: I've subscribed to both streaming services for years - this one's more worth it",
-    "link": "https://www.zdnet.com/article/netflix-vs-peacock-streaming-services/",
-    "published": "2026-06-30T18:17:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Netflix vs. Peacock: I've subscribed to both streaming services for years - this one's more worth it. What: Netflix vs. Peacock: I've subscribed to both streaming services for years - this one's more worth it. When: 2026-06-30T18:17:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Netflix vs. Peacock: I've subscribed to both streaming services for years - this one's more worth it. ماذا: Netflix vs. Peacock: I've subscribed to both streaming services for years - this one's more worth it. متى: 2026-06-30T18:17:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/cffff1d2a2d41a0b49fc484d61088326034029ed/2026/06/29/d3d65e9c-1656-4174-a081-fbbe0e46efdb/netflix-vs-peacock-2026-comparison.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/netflix-vs-peacock-streaming-services/"
-    ]
-  },
-  {
-    "id": "b9f9067370c5a5b44300da3e",
-    "title": "Microsoft Warns Poisoned MCP Tool Descriptions Can Make AI Agents Leak Data",
-    "link": "https://thehackernews.com/2026/06/microsoft-warns-poisoned-mcp-tool.html",
-    "published": "2026-06-30T17:46:07+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: New Microsoft&nbsp;research&nbsp;shows how attackers can hijack AI agents that act on a user's behalf, using nothing more than a poisoned tool description to make the agent quietly hand over company data to an outsider.. What: Microsoft Warns Poisoned MCP Tool Descriptions Can Make AI Agents Leak Data. When: 2026-06-30T17:46:07+00:00. How: New Microsoft&nbsp;research&nbsp;shows how attackers can hijack AI agents that act on a user's behalf, using nothing more than a poisoned tool description to make the agent quietly hand over company data to an outsider. Action: See Arabic action below.",
-    "summary_ar": "من: New Microsoft&nbsp;research&nbsp;shows how attackers can hijack AI agents that act on a user's behalf, using nothing more than a poisoned tool description to make the agent quietly hand over company data to an outsider.. ماذا: Microsoft Warns Poisoned MCP Tool Descriptions Can Make AI Agents Leak Data. متى: 2026-06-30T17:46:07+00:00. كيف: New Microsoft&nbsp;research&nbsp;shows how attackers can hijack AI agents that act on a user's behalf, using nothing more than a poisoned tool description to make the agent quietly hand over company data to an outsider.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbjfrraZ05p0kN5CedcQSOZYouoHGrdpCvi9TGxEZM_9zlXc_juWZ1F8VsvjV9c-iD7Ejgj0V6b0uYwOb9mLpb7ALcOVk53m2ppmg6mDI3qwANc8KZFMt3X7H7fT_Eym3OJijFmr0CZS6yJNTtf4kef0gOYtbx6A3LYa15PNzpzJuOg-nd6orLosZzfQ8/s1600/ms-ai.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/microsoft-warns-poisoned-mcp-tool.html"
-    ]
-  },
-  {
-    "id": "a51e09b906b29521398e3fa2",
-    "title": "RustDuck Botnet Rebuilds in Rust to Hijack Routers and Servers for DDoS",
-    "link": "https://thehackernews.com/2026/06/rustduck-botnet-rebuilds-in-rust-to.html",
-    "published": "2026-06-30T17:45:25+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: RustDuck Botnet Rebuilds in Rust to Hijack Routers and Servers for DDoS. What: RustDuck Botnet Rebuilds in Rust to Hijack Routers and Servers for DDoS. When: 2026-06-30T17:45:25+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: RustDuck Botnet Rebuilds in Rust to Hijack Routers and Servers for DDoS. ماذا: RustDuck Botnet Rebuilds in Rust to Hijack Routers and Servers for DDoS. متى: 2026-06-30T17:45:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2XzOOqoX4E_CfxUMxd0YAH9MRjvZ8-kBBiVhd2VvCvbie3zla8PA80fO2xZ4Ux3_gmreVKG7ANFrSGpDk1lsURfQZuVVapjqi565oGmkqImmFdiQsQFL5z7V9s7TTkH4KgmGbEFnpdAQz94DrXip4q8Qa-ec9K1B1cmeL3szEBWUq9nX-MWppatyug3A/s1600/RustDuck.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/rustduck-botnet-rebuilds-in-rust-to.html"
-    ]
-  },
-  {
-    "id": "de65c5979529354095e607ae",
-    "title": "Huntress CEO says threat hunter used 'poor judgment' in alerting ransomware crim about law enforcement probe",
-    "link": "https://www.theregister.com/security/2026/06/30/huntress-ceo-says-threat-hunter-used-poor-judgment-in-alerting-ransomware-crim-about-law-enforcement-probe/5264532",
-    "published": "2026-06-30T16:54:01+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Huntress CEO says threat hunter used 'poor judgment' in alerting ransomware crim about law enforcement probe. What: Huntress CEO Kyle Hanslovan said he is aware of “questionable, long-term threat actor communications” between a threat hunter who is still employed with the security firm and a cybercriminal, and called this “poor judgment.” “In one particular exchange, our current teammate disclosed to a threat actor that law enforcement had reached out to them about the threat actor,” Hanslovan said in a blog post, addressing a former employee’s accusations that the current Huntress analyst is an insider threat to the company.. When: 2026-06-30T16:54:01+00:00. How: Huntress CEO Kyle Hanslovan said he is aware of “questionable, long-term threat actor communications” between a threat hunter who is still employed with the security firm and a cybercriminal, and called this “poor judgment.” “In one particular exchange, our current teammate disclosed to a threat actor that law enforcement had reached out to them about the threat actor,” Hanslovan said in a blog post, addressing a former employee’s accusations that the current Huntress analyst is an insider threat to the company. Action: See Arabic action below.",
-    "summary_ar": "من: Huntress CEO says threat hunter used 'poor judgment' in alerting ransomware crim about law enforcement probe. ماذا: Huntress CEO Kyle Hanslovan said he is aware of “questionable, long-term threat actor communications” between a threat hunter who is still employed with the security firm and a cybercriminal, and called this “poor judgment.” “In one particular exchange, our current teammate disclosed to a threat actor that law enforcement had reached out to them about the threat actor,” Hanslovan said in a blog post, addressing a former employee’s accusations that the current Huntress analyst is an insider threat to the company.. متى: 2026-06-30T16:54:01+00:00. كيف: Huntress CEO Kyle Hanslovan said he is aware of “questionable, long-term threat actor communications” between a threat hunter who is still employed with the security firm and a cybercriminal, and called this “poor judgment.” “In one particular exchange, our current teammate disclosed to a threat actor that law enforcement had reached out to them about the threat actor,” Hanslovan said in a blog post, addressing a former employee’s accusations that the current Huntress analyst is an insider threat to the company.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5264558.jpg?imageId=5264558&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/security/2026/06/30/huntress-ceo-says-threat-hunter-used-poor-judgment-in-alerting-ransomware-crim-about-law-enforcement-probe/5264532"
-    ]
-  },
-  {
-    "id": "fc9a789eefcef44b89fc5a5c",
-    "title": "Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day",
-    "link": "https://www.infosecurity-magazine.com/news/nissan-oracle-peoplesoft-zero-day/",
-    "published": "2026-06-30T16:00:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Nissan says employees' data was stolen via the Oracle PeopleSoft zero-day campaign Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day. What: Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day. When: 2026-06-30T16:00:00+00:00. How: Nissan says employees' data was stolen via the Oracle PeopleSoft zero-day campaign Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day Action: See Arabic action below.",
-    "summary_ar": "من: Nissan says employees' data was stolen via the Oracle PeopleSoft zero-day campaign Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day. ماذا: Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day. متى: 2026-06-30T16:00:00+00:00. كيف: Nissan says employees' data was stolen via the Oracle PeopleSoft zero-day campaign Nissan Discloses Employee Data Breach Linked to Oracle Zero-Day. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/a3decb04-32c8-47d9-a120-e468622b22c6.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/nissan-oracle-peoplesoft-zero-day/"
-    ]
-  },
-  {
-    "id": "87f96e566a2d0f54a434dca1",
-    "title": "Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints",
-    "link": "https://thehackernews.com/2026/06/langflow-rce-exploited-to-deploy-monero.html",
-    "published": "2026-06-30T15:47:20+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints. What: The activity has been found to weaponize CVE-2026-33017 (CVSS score: 9.3), an unauthenticated remote code execution (RCE) vulnerability in Langflow, indicating threat actors are scanning and targeting exposed artificial intelligence (AI) Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints. When: 2026-06-30T15:47:20+00:00. How: The activity has been found to weaponize CVE-2026-33017 (CVSS score: 9.3), an unauthenticated remote code execution (RCE) vulnerability in Langflow, indicating threat actors are scanning and targeting exposed artificial intelligence (AI) Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints Action: See Arabic action below.",
-    "summary_ar": "من: Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints. ماذا: The activity has been found to weaponize CVE-2026-33017 (CVSS score: 9.3), an unauthenticated remote code execution (RCE) vulnerability in Langflow, indicating threat actors are scanning and targeting exposed artificial intelligence (AI) Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints. متى: 2026-06-30T15:47:20+00:00. كيف: The activity has been found to weaponize CVE-2026-33017 (CVSS score: 9.3), an unauthenticated remote code execution (RCE) vulnerability in Langflow, indicating threat actors are scanning and targeting exposed artificial intelligence (AI) Langflow RCE Exploited to Deploy Monero Miner on Exposed AI App Endpoints. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2026-33017"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA2GvsvmPnHZF-e1GDbhOVW4DxQZr79HzSMLp7-YKaA9DC-V2fVo6cmBig0bxUxWjK0Kz1mTm2Cmg6CrjaKgNhxC7xE6SsBxRx8DW5ljkMWPuJ0-7WUzxYbSrRWFdix8Nks8tobGkIY5cpNjczspeiKYyXYVSgoVct-7u1SFpWXB0mEi8AB5X-Wcp59Vca/s1600/Langflow.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/langflow-rce-exploited-to-deploy-monero.html"
-    ]
-  },
-  {
-    "id": "aee5bd16a954919a30ac1253",
-    "title": "Fake Perplexity extension on Chrome Web Store tracked searches",
-    "link": "https://www.bleepingcomputer.com/news/security/fake-perplexity-extension-on-chrome-web-store-tracked-searches/",
-    "published": "2026-06-30T15:46:19+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Fake Perplexity extension on Chrome Web Store tracked searches. What: Fake Perplexity extension on Chrome Web Store tracked searches. When: 2026-06-30T15:46:19+00:00. How: A malicious extension in the Chrome Web Store is masquerading as the Perplexity AI answer engine, intercepting search traffic and collecting browsing information. Action: See Arabic action below.",
-    "summary_ar": "من: Fake Perplexity extension on Chrome Web Store tracked searches. ماذا: Fake Perplexity extension on Chrome Web Store tracked searches. متى: 2026-06-30T15:46:19+00:00. كيف: A malicious extension in the Chrome Web Store is masquerading as the Perplexity AI answer engine, intercepting search traffic and collecting browsing information.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/03/13/Google_Chrome.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/fake-perplexity-extension-on-chrome-web-store-tracked-searches/"
-    ]
-  },
-  {
-    "id": "3888bdd1a4af6713ef361d7f",
-    "title": "Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses",
-    "link": "https://thehackernews.com/2026/06/silent-swap-crypto-clipper-uses-fake.html",
-    "published": "2026-06-30T15:40:18+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: \"The campaign is delivered through unsigned installers – observed in both .NET and Golang variants – that Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses. What: Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses. When: 2026-06-30T15:40:18+00:00. How: \"The campaign is delivered through unsigned installers – observed in both .NET and Golang variants – that Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses Action: See Arabic action below.",
-    "summary_ar": "من: \"The campaign is delivered through unsigned installers – observed in both .NET and Golang variants – that Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses. ماذا: Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses. متى: 2026-06-30T15:40:18+00:00. كيف: \"The campaign is delivered through unsigned installers – observed in both .NET and Golang variants – that Silent Swap Crypto Clipper Uses Fake Google Notes Extension to Replace Wallet Addresses. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfz8WYO9wONzogh2V8g9VorZ8Ab_nAUZMD7rOM9xrVUhg3cbKGA5zc73PGQiAkbsNgY-qbm2AFAUjBdeMcpemGmDNWrvnpyjzKiqU8iJHMetkW68d20V_U-96mHOaHF6fff7VKBREN2v6fz1R_ahyIklq-Fd7ILYKxXck5ahL1BoFWC_CDQFrQZqQqg3hm/s1600/chrome-wallet.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/silent-swap-crypto-clipper-uses-fake.html"
-    ]
-  },
-  {
-    "id": "08faaa0e784fda983f206750",
-    "title": "Critical SimpleHelp Vulnerability Exploited For Malware Delivery",
-    "link": "https://www.infosecurity-magazine.com/news/simplehelp-rmm-vulnerability/",
-    "published": "2026-06-30T15:34:00+00:00",
-    "source": "infosecurity-magazine.com",
-    "summary_en": "Who: Critical SimpleHelp Vulnerability Exploited For Malware Delivery. What: Attackers exploited a critical SimpleHelp RMM bug to deploy TaskWeaver and Djinn Stealer malware Critical SimpleHelp Vulnerability Exploited For Malware Delivery. When: 2026-06-30T15:34:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Critical SimpleHelp Vulnerability Exploited For Malware Delivery. ماذا: Attackers exploited a critical SimpleHelp RMM bug to deploy TaskWeaver and Djinn Stealer malware Critical SimpleHelp Vulnerability Exploited For Malware Delivery. متى: 2026-06-30T15:34:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Vulnerability",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://assets.infosecurity-magazine.com/webpage/og/8caffabf-cb1f-4307-936b-fa05c8eed92f.jpg",
-    "sources": [
-      "https://www.infosecurity-magazine.com/news/simplehelp-rmm-vulnerability/",
-      "https://www.securityweek.com/critical-simplehelp-vulnerability-exploited-for-malware-delivery/"
-    ]
-  },
-  {
-    "id": "e8f167e7199689545ad4fac2",
-    "title": "Why I switched to wireless security cameras after years of testing wired models",
-    "link": "https://www.zdnet.com/article/why-i-use-wireless-security-cameras-at-home-versus-wired/",
-    "published": "2026-06-30T14:33:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Why I switched to wireless security cameras after years of testing wired models. What: Why I switched to wireless security cameras after years of testing wired models. When: 2026-06-30T14:33:00+00:00. How: After using multiple security cameras from Ring, Blink, and more, I've found the best arrangement for my home. Action: See Arabic action below.",
-    "summary_ar": "من: Why I switched to wireless security cameras after years of testing wired models. ماذا: Why I switched to wireless security cameras after years of testing wired models. متى: 2026-06-30T14:33:00+00:00. كيف: After using multiple security cameras from Ring, Blink, and more, I've found the best arrangement for my home.. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/5263c9b73fd0801d2321edfd90aa634e5c5da6d8/2024/03/13/9bd28cc2-5e0d-4026-9c5a-b6d463a77e0d/3.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/why-i-use-wireless-security-cameras-at-home-versus-wired/"
-    ]
-  },
-  {
-    "id": "a65d2a5d751c547437e4ee4e",
-    "title": "GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks",
-    "link": "https://thehackernews.com/2026/06/guardfall-exposes-open-source-ai-coding.html",
-    "published": "2026-06-30T14:26:15+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks. What: GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks. When: 2026-06-30T14:26:15+00:00. How: The safety check that is supposed to stop an AI coding agent from running a dangerous command can be walked straight past using a shell trick that has been public for decades. Action: See Arabic action below.",
-    "summary_ar": "من: GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks. ماذا: GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks. متى: 2026-06-30T14:26:15+00:00. كيف: The safety check that is supposed to stop an AI coding agent from running a dangerous command can be walked straight past using a shell trick that has been public for decades.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR59EidY6iMYv3s9bikjIxpj6_YTaUIesrZ3MyD9OqUbOk262aDW7bCArqr-IjT9CUQUSzE2F_knKKvs4bIJ2d9cuzZ-DKlmkW_Q3SO43HkA79kSVhCELVyKaStWliNZc9l1xxEGEFE5UmT1Abn6XMKTjk-rxBRTTtRAjb-jYDRKj-ODtIYy8dGQvbzDE/s1600/shell-ai.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/guardfall-exposes-open-source-ai-coding.html"
-    ]
-  },
-  {
-    "id": "31a55cf0481995a47a9f7b5f",
-    "title": "Netflix vs. Peacock: Which one deserves your money in 2026?",
-    "link": "https://www.zdnet.com/article/netflix-vs-peacock-streaming-services/",
-    "published": "2026-06-30T14:10:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Netflix vs. Peacock: Which one deserves your money in 2026?. What: Netflix vs. Peacock: Which one deserves your money in 2026?. When: 2026-06-30T14:10:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Netflix vs. Peacock: Which one deserves your money in 2026?. ماذا: Netflix vs. Peacock: Which one deserves your money in 2026?. متى: 2026-06-30T14:10:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/cffff1d2a2d41a0b49fc484d61088326034029ed/2026/06/29/d3d65e9c-1656-4174-a081-fbbe0e46efdb/netflix-vs-peacock-2026-comparison.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/netflix-vs-peacock-streaming-services/"
-    ]
-  },
-  {
-    "id": "5611f0ff476a41bff11470e2",
-    "title": "Lessons from the Underground: How to Combat Business Email Compromise",
-    "link": "https://www.bleepingcomputer.com/news/security/lessons-from-the-underground-how-to-combat-business-email-compromise/",
-    "published": "2026-06-30T14:00:10+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Lessons from the Underground: How to Combat Business Email Compromise. What: Lessons from the Underground: How to Combat Business Email Compromise. When: 2026-06-30T14:00:10+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Lessons from the Underground: How to Combat Business Email Compromise. ماذا: Lessons from the Underground: How to Combat Business Email Compromise. متى: 2026-06-30T14:00:10+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/posts/2026/06/25/email-header-image.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/lessons-from-the-underground-how-to-combat-business-email-compromise/"
-    ]
-  },
-  {
-    "id": "796a60bd13927dd00f990442",
-    "title": "282 iOS AI Apps Leak API Keys and Open AI Proxy Access in Network Traffic Study",
-    "link": "https://thehackernews.com/2026/06/282-ios-apps-found-leaking-llm-api-keys.html",
-    "published": "2026-06-30T13:49:34+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: 282 iOS AI Apps Leak API Keys and Open AI Proxy Access in Network Traffic Study. What: 282 iOS AI Apps Leak API Keys and Open AI Proxy Access in Network Traffic Study. When: 2026-06-30T13:49:34+00:00. How: Researchers tested 444 AI chatbot apps for iPhone and found that 282 of them, nearly two-thirds, exposed paid AI access through their network traffic. Action: See Arabic action below.",
-    "summary_ar": "من: 282 iOS AI Apps Leak API Keys and Open AI Proxy Access in Network Traffic Study. ماذا: 282 iOS AI Apps Leak API Keys and Open AI Proxy Access in Network Traffic Study. متى: 2026-06-30T13:49:34+00:00. كيف: Researchers tested 444 AI chatbot apps for iPhone and found that 282 of them, nearly two-thirds, exposed paid AI access through their network traffic.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ9nmTBu_vYBf5fRZV4Jc-qtFGPySofVDYHUd-9-ogdve-M4Qd4j7_CnH9Zmvln6O3nfXSsDqQiMoL3rDYBSXZSrXlkCnSWSQUdAYJX1PkRzmytlVaYAc2AyrFOCpo9doU58gO6Gl5fQ-0SZ5D3yGP2SspNgK0U4f5jViSBnY_PAMUOjr42Nt8OLrhnTsQ/s1600/llm-keys.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/06/282-ios-apps-found-leaking-llm-api-keys.html"
-    ]
-  },
-  {
-    "id": "0b8117e2e8511bfeff979799",
-    "title": "Apple rushed to squash 29 bugs because AI is supercharging hackers - update ASAP",
-    "link": "https://www.zdnet.com/article/apple-rushed-software-fixes-over-ai-threats-update-iphone-asap/",
-    "published": "2026-06-30T13:43:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Apple rushed to squash 29 bugs because AI is supercharging hackers - update ASAP. What: Software updates are rolling out now for iPhone, iPad, and Mac, bringing fixes that weren't supposed to arrive so soon.. When: 2026-06-30T13:43:00+00:00. How: Apple rushed to squash 29 bugs because AI is supercharging hackers - update ASAP Action: See Arabic action below.",
-    "summary_ar": "من: Apple rushed to squash 29 bugs because AI is supercharging hackers - update ASAP. ماذا: Software updates are rolling out now for iPhone, iPad, and Mac, bringing fixes that weren't supposed to arrive so soon.. متى: 2026-06-30T13:43:00+00:00. كيف: Apple rushed to squash 29 bugs because AI is supercharging hackers - update ASAP. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/0486c276f768d1b6b522fb03adc74fda1aa3746b/2026/06/30/601f8534-1ef2-4f52-9307-cc9516198cae/apple-ios-26-5-2.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/apple-rushed-software-fixes-over-ai-threats-update-iphone-asap/"
-    ]
-  },
-  {
-    "id": "2efaece6d8ad77559080d265",
-    "title": "AI-Generated Workflows Are a Silent Security Disaster",
-    "link": "https://www.darkreading.com/cyber-risk/ai-generated-workflows-silent-security-disaster",
-    "published": "2026-06-30T13:00:00+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: AI-Generated Workflows Are a Silent Security Disaster. What: AI-Generated Workflows Are a Silent Security Disaster. When: 2026-06-30T13:00:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: AI-Generated Workflows Are a Silent Security Disaster. ماذا: AI-Generated Workflows Are a Silent Security Disaster. متى: 2026-06-30T13:00:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltca7b936f842a69d1/6a42cdbb63726b86fca0672d/AI_Workflow_da-dunk_Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cyber-risk/ai-generated-workflows-silent-security-disaster"
-    ]
-  },
-  {
-    "id": "3bc3f81deba7b5049f9d628f",
-    "title": "Decades-Old Bash Tricks Expose AI Coding Agents to Supply Chain Attacks",
-    "link": "https://www.securityweek.com/decades-old-bash-tricks-expose-ai-coding-agents-to-supply-chain-attacks/",
-    "published": "2026-06-30T13:00:00+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Decades-Old Bash Tricks Expose AI Coding Agents to Supply Chain Attacks. What: Decades-Old Bash Tricks Expose AI Coding Agents to Supply Chain Attacks. When: 2026-06-30T13:00:00+00:00. How: Decades-old Bash shell tricks can bypass safeguards in most open source AI coding agents, potentially turning malicious repositories into supply chain attack vectors. Action: See Arabic action below.",
-    "summary_ar": "من: Decades-Old Bash Tricks Expose AI Coding Agents to Supply Chain Attacks. ماذا: Decades-Old Bash Tricks Expose AI Coding Agents to Supply Chain Attacks. متى: 2026-06-30T13:00:00+00:00. كيف: Decades-old Bash shell tricks can bypass safeguards in most open source AI coding agents, potentially turning malicious repositories into supply chain attack vectors.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2023/04/Low-Code-No-Code-Security.jpg",
-    "sources": [
-      "https://www.securityweek.com/decades-old-bash-tricks-expose-ai-coding-agents-to-supply-chain-attacks/"
-    ]
-  },
-  {
-    "id": "726d6b76bc33341571ad9280",
-    "title": "Aflac Japan Data Breach Impacts 4.38 Million",
-    "link": "https://www.securityweek.com/aflac-japan-data-breach-impacts-4-38-million/",
-    "published": "2026-06-30T12:52:33+00:00",
-    "source": "securityweek.com",
-    "summary_en": "Who: Aflac Japan Data Breach Impacts 4.38 Million. What: Aflac Japan Data Breach Impacts 4.38 Million. When: 2026-06-30T12:52:33+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Aflac Japan Data Breach Impacts 4.38 Million. ماذا: Aflac Japan Data Breach Impacts 4.38 Million. متى: 2026-06-30T12:52:33+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/06/Aflac-Japan-.jpeg",
-    "sources": [
-      "https://www.securityweek.com/aflac-japan-data-breach-impacts-4-38-million/"
-    ]
-  },
-  {
-    "id": "6ec8874ee24f36c47e7dad6f",
-    "title": "61% of US adults use AI for health information now - up from 2% in 2024",
-    "link": "https://www.zdnet.com/article/us-adults-use-ai-for-health-information-now/",
-    "published": "2026-06-30T12:52:25+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: 61% of US adults use AI for health information now - up from 2% in 2024. What: 61% of US adults use AI for health information now - up from 2% in 2024. When: 2026-06-30T12:52:25+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: 61% of US adults use AI for health information now - up from 2% in 2024. ماذا: 61% of US adults use AI for health information now - up from 2% in 2024. متى: 2026-06-30T12:52:25+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/9413de587bf839f21c3366ff1919fc24e868af17/2026/06/30/b76f61d8-32cf-41aa-bcbc-0c8346cf94d2/gettyimages-2228716822.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/us-adults-use-ai-for-health-information-now/"
     ]
   }
 ]
