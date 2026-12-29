@@ -18,6 +18,78 @@
     ]
   },
   {
+    "id": "d98d15f21a0a9bb85919abad",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "published": "2026-12-28T22:51:08+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Japan suspends some online services after My Number Portal breach. What: Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.. When: 2026-12-28T22:51:08+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Japan suspends some online services after My Number Portal breach. ماذا: Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.. متى: 2026-12-28T22:51:08+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    ]
+  },
+  {
+    "id": "44b89d9f6b0b75bc3296a67d",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "published": "2026-12-28T22:03:09+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: If you use Claude Desktop or the Claude Code CLI, Anthropic might have collected a treasure trove of metadata about your system.. What: But the volume of data Anthropic's applications were reportedly capable of collecting could be enough to build a detailed profile of a customer, including their username, regional settings, activity, and system configuration.. When: 2026-12-28T22:03:09+00:00. How: The controversy comes as the US government moves to curb the unauthorized distillation of American LLMs by Chinese model houses and restrict the Middle Kingdom's access to advanced AI computing resources overseas. Action: See Arabic action below.",
+    "summary_ar": "من: If you use Claude Desktop or the Claude Code CLI, Anthropic might have collected a treasure trove of metadata about your system.. ماذا: But the volume of data Anthropic's applications were reportedly capable of collecting could be enough to build a detailed profile of a customer, including their username, regional settings, activity, and system configuration.. متى: 2026-12-28T22:03:09+00:00. كيف: The controversy comes as the US government moves to curb the unauthorized distillation of American LLMs by Chinese model houses and restrict the Middle Kingdom's access to advanced AI computing resources overseas.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/5318509.jpg?imageId=5318509&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    ]
+  },
+  {
+    "id": "4d67993bdc1e92e40d929c36",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "published": "2026-12-28T21:37:41+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Blackboard confirms security breach behind global LMS outage. What: Blackboard confirms security breach behind global LMS outage. When: 2026-12-28T21:37:41+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Blackboard confirms security breach behind global LMS outage. ماذا: Blackboard confirms security breach behind global LMS outage. متى: 2026-12-28T21:37:41+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Patch/Update",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    ]
+  },
+  {
+    "id": "db3f02326516c180aae9e43d",
+    "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+    "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+    "published": "2026-12-28T20:40:38+00:00",
+    "source": "theregister.com",
+    "summary_en": "Who: Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week.. What: But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially.. When: 2026-12-28T20:40:38+00:00. How: The exploit was not trivial. Action: See Arabic action below.",
+    "summary_ar": "من: Colleagues of ours have reported flaws to other companies and those flaws stayed open for months,” he said in a university blog post this week.. ماذا: But before you get too concerned, the ISP patched it back in March after the researchers pointed it out confidentially.. متى: 2026-12-28T20:40:38+00:00. كيف: The exploit was not trivial.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://image.theregister.com/243874.jpg?imageId=243874&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "sources": [
+      "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    ]
+  },
+  {
     "id": "769f87ec4ab5fc0cc4632b39",
     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
     "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -213,6 +285,24 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
     "sources": [
       "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    ]
+  },
+  {
+    "id": "21c9f39503bedfb8ce201a12",
+    "title": "A Tour of Hacktivism in the United States",
+    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "published": "2026-12-28T14:30:00+00:00",
+    "source": "darkreading.com",
+    "summary_en": "Who: A Tour of Hacktivism in the United States. What: A Tour of Hacktivism in the United States. When: 2026-12-28T14:30:00+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: A Tour of Hacktivism in the United States. ماذا: A Tour of Hacktivism in the United States. متى: 2026-12-28T14:30:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
     ]
   },
   {
@@ -132959,96 +133049,6 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/04/27/Medtronic.jpg",
     "sources": [
       "https://www.bleepingcomputer.com/news/security/medtronic-notifies-customers-impacted-by-shinyhunters-data-breach/"
-    ]
-  },
-  {
-    "id": "74eaf27617b7465cc995a659",
-    "title": "EvilTokens device-code phishing kit totally more evil than we all thought",
-    "link": "https://www.theregister.com/cyber-crime/2026/07/01/eviltokens-device-code-phishing-kit-totally-more-evil-than-we-all-thought/5265409",
-    "published": "2026-07-01T21:50:25+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: EvilTokens, the device-code phishing kit that can allow criminals to bypass multi-factor authentication (MFA) and silently authenticate as the victim to the organization's Microsoft 365 applications, appears to be even more insidious than we all thought.. What: EvilTokens device-code phishing kit totally more evil than we all thought. When: 2026-07-01T21:50:25+00:00. How: EvilTokens, the device-code phishing kit that can allow criminals to bypass multi-factor authentication (MFA) and silently authenticate as the victim to the organization's Microsoft 365 applications, appears to be even more insidious than we all thought. Action: See Arabic action below.",
-    "summary_ar": "من: EvilTokens, the device-code phishing kit that can allow criminals to bypass multi-factor authentication (MFA) and silently authenticate as the victim to the organization's Microsoft 365 applications, appears to be even more insidious than we all thought.. ماذا: EvilTokens device-code phishing kit totally more evil than we all thought. متى: 2026-07-01T21:50:25+00:00. كيف: EvilTokens, the device-code phishing kit that can allow criminals to bypass multi-factor authentication (MFA) and silently authenticate as the victim to the organization's Microsoft 365 applications, appears to be even more insidious than we all thought.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5265456.jpg?imageId=5265456&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/cyber-crime/2026/07/01/eviltokens-device-code-phishing-kit-totally-more-evil-than-we-all-thought/5265409"
-    ]
-  },
-  {
-    "id": "946267a8c1f367f48f4f3d68",
-    "title": "FortiBleed credential-theft campaign linked to Lynx ransomware",
-    "link": "https://www.bleepingcomputer.com/news/security/fortibleed-credential-theft-campaign-linked-to-lynx-ransomware/",
-    "published": "2026-07-01T21:37:24+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: The massive FortiBleed credential theft campaign has been linked to the INC and Lynx ransomware operations, suggesting the stolen Fortinet credentials were intended to fuel future network intrusions.. What: FortiBleed credential-theft campaign linked to Lynx ransomware. When: 2026-07-01T21:37:24+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: The massive FortiBleed credential theft campaign has been linked to the INC and Lynx ransomware operations, suggesting the stolen Fortinet credentials were intended to fuel future network intrusions.. ماذا: FortiBleed credential-theft campaign linked to Lynx ransomware. متى: 2026-07-01T21:37:24+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "category": "Data Breach",
-    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2022/10/14/Fortinet.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/fortibleed-credential-theft-campaign-linked-to-lynx-ransomware/"
-    ]
-  },
-  {
-    "id": "50231ccc3dc9362e413593e9",
-    "title": "Claude Sonnet 5.0 heads straight down the middle of the road to dodge controversy",
-    "link": "https://www.theregister.com/devops/2026/07/01/claude-sonnet-50-heads-straight-down-the-middle-of-the-road-to-dodge-controversy/5265398",
-    "published": "2026-07-01T21:33:44+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: Version 5 was able to complete the task “end to end.” Cybersecurity: Nothing to see here The San Francisco-based company also went out of its way not to attract any more undue attention from Washington, DC policymakers.. What: Anthropic has released the latest version of its mid-sized model, Sonnet 5, which the company claims is its most “agentic” yet.. When: 2026-07-01T21:33:44+00:00. How: Sonnet 5 is smarter at refusing malicious requests and resisting prompt-injection attempts. Action: See Arabic action below.",
-    "summary_ar": "من: Version 5 was able to complete the task “end to end.” Cybersecurity: Nothing to see here The San Francisco-based company also went out of its way not to attract any more undue attention from Washington, DC policymakers.. ماذا: Anthropic has released the latest version of its mid-sized model, Sonnet 5, which the company claims is its most “agentic” yet.. متى: 2026-07-01T21:33:44+00:00. كيف: Sonnet 5 is smarter at refusing malicious requests and resisting prompt-injection attempts.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Patch/Update",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5265451.jpg?imageId=5265451&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/devops/2026/07/01/claude-sonnet-50-heads-straight-down-the-middle-of-the-road-to-dodge-controversy/5265398"
-    ]
-  },
-  {
-    "id": "c122ccf0ef346909cb5a749a",
-    "title": "I wore the Oura Ring 5 for a month, and it's an even bigger upgrade than expected",
-    "link": "https://www.zdnet.com/article/oura-ring-5-review/",
-    "published": "2026-07-01T21:24:00+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: I wore the Oura Ring 5 for a month, and it's an even bigger upgrade than expected. What: I wore the Oura Ring 5 for a month, and it's an even bigger upgrade than expected. When: 2026-07-01T21:24:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: I wore the Oura Ring 5 for a month, and it's an even bigger upgrade than expected. ماذا: I wore the Oura Ring 5 for a month, and it's an even bigger upgrade than expected. متى: 2026-07-01T21:24:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/32af9650b5446ac91f35f518c63f28b90b3ad18c/2026/07/01/f37631f1-19dc-485f-8c8c-0c2d30a08639/screenshot-2026-07-01-at-11-09-24am.png?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/oura-ring-5-review/"
-    ]
-  },
-  {
-    "id": "6d0ab43c79e8210fab9ffaf8",
-    "title": "Kubota says hackers had month-long access to network systems",
-    "link": "https://www.bleepingcomputer.com/news/security/kubota-says-hackers-had-month-long-access-to-network-systems/",
-    "published": "2026-07-01T21:09:06+00:00",
-    "source": "bleepingcomputer.com",
-    "summary_en": "Who: Kubota says hackers had month-long access to network systems. What: Kubota North America Corporation disclosed that hackers had access to some of its network systems for more than a month earlier this year.. When: 2026-07-01T21:09:06+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Kubota says hackers had month-long access to network systems. ماذا: Kubota North America Corporation disclosed that hackers had access to some of its network systems for more than a month earlier this year.. متى: 2026-07-01T21:09:06+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/07/01/kubota.jpg",
-    "sources": [
-      "https://www.bleepingcomputer.com/news/security/kubota-says-hackers-had-month-long-access-to-network-systems/"
     ]
   }
 ]
