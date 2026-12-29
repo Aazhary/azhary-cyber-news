@@ -18,6 +18,80 @@
     ]
   },
   {
+    "id": "46ddb5d571c310ca715da0e8",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "published": "2026-12-29T23:17:21+00:00",
+    "source": "krebsonsecurity.com",
+    "summary_en": "Who: In May, KrebsOnSecurity revealed that a contractor with the Cybersecurity and Infrastructure Security (CISA) had exposed roughly 844 MB of agency data and credentials — including administrative keys for three AWS GovCloud accounts — on a public GitHub repository called “Private-CISA” for nearly six months.. What: LG subsequently announced it was suspending any apps that bundle proxy services .. When: 2026-12-29T23:17:21+00:00. How: Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Action: See Arabic action below.",
+    "summary_ar": "من: In May, KrebsOnSecurity revealed that a contractor with the Cybersecurity and Infrastructure Security (CISA) had exposed roughly 844 MB of agency data and credentials — including administrative keys for three AWS GovCloud accounts — on a public GitHub repository called “Private-CISA” for nearly six months.. ماذا: LG subsequently announced it was suspending any apps that bundle proxy services .. متى: 2026-12-29T23:17:21+00:00. كيف: Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "",
+    "sources": [
+      "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    ]
+  },
+  {
+    "id": "56e8cb00fd188572e06b13bd",
+    "title": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+    "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+    "published": "2026-12-29T21:01:49+00:00",
+    "source": "zdnet.com",
+    "summary_en": "Who: ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter. What: ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter. When: 2026-12-29T21:01:49+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter. ماذا: ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter. متى: 2026-12-29T21:01:49+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "category": "General",
+    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/3f5be19f-9520-4f50-93fc-f7c3b28dbca8.jpg",
+    "sources": [
+      "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/"
+    ]
+  },
+  {
+    "id": "d93ab8ba10c8b081f9ab2bdb",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published": "2026-12-29T20:36:45+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.. What: PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.. When: 2026-12-29T20:36:45+00:00. How: [...] PaperCut patches seven flaws exploited in zero-day attacks Action: See Arabic action below.",
+    "summary_ar": "من: PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.. ماذا: PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.. متى: 2026-12-29T20:36:45+00:00. كيف: [...] PaperCut patches seven flaws exploited in zero-day attacks. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    ]
+  },
+  {
+    "id": "26f6f61eeabcf99fdc43da4a",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published": "2026-12-29T19:17:32+00:00",
+    "source": "bleepingcomputer.com",
+    "summary_en": "Who: Hackers exploit critical RCE flaw in ByteDance AI agent. What: A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.. When: 2026-12-29T19:17:32+00:00. How: A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. Action: See Arabic action below.",
+    "summary_ar": "من: Hackers exploit critical RCE flaw in ByteDance AI agent. ماذا: A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.. متى: 2026-12-29T19:17:32+00:00. كيف: A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Vulnerability",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/hacker-box.jpg",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    ]
+  },
+  {
     "id": "b5a4fe0dc48201f951278896",
     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
     "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -132572,226 +132646,6 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/02/13/Claude_chats.jpg",
     "sources": [
       "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-relaunch-disappoints-users-with-nerfed-performance/"
-    ]
-  },
-  {
-    "id": "51e54ac482c17a1871423980",
-    "title": "Dev says Google warned him about account hijack – then charged him $11,000 anyway",
-    "link": "https://www.theregister.com/cyber-crime/2026/07/03/dev-says-google-warned-him-about-account-hijack-then-charged-him-11000-anyway/5266234",
-    "published": "2026-07-02T23:08:16+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: During a 48-hour period from June 7 to 8, developer Charles Jones's Google Cloud account registered $11,089.77 in charges - most related to the use of Gemini image-generation models.. What: As we reported previously, complaints about charges arising from fraudulent API key usage among Google Cloud customers are not uncommon.. When: 2026-07-02T23:08:16+00:00. How: A suspension notification sent to Jones on June 7 justified the decision by stating his account \"was engaged in abusive activity consistent with hijacked resources.\" \"The root cause was attributed to a compromised firebase-adminsdk service account key,\" said Jones, who provided The Register with documentation of his exchanges with Google Cloud support. Action: See Arabic action below.",
-    "summary_ar": "من: During a 48-hour period from June 7 to 8, developer Charles Jones's Google Cloud account registered $11,089.77 in charges - most related to the use of Gemini image-generation models.. ماذا: As we reported previously, complaints about charges arising from fraudulent API key usage among Google Cloud customers are not uncommon.. متى: 2026-07-02T23:08:16+00:00. كيف: A suspension notification sent to Jones on June 7 justified the decision by stating his account \"was engaged in abusive activity consistent with hijacked resources.\" \"The root cause was attributed to a compromised firebase-adminsdk service account key,\" said Jones, who provided The Register with documentation of his exchanges with Google Cloud support.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/248218.jpg?imageId=248218&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/cyber-crime/2026/07/03/dev-says-google-warned-him-about-account-hijack-then-charged-him-11000-anyway/5266234"
-    ]
-  },
-  {
-    "id": "21a57259d18b18637e7b312b",
-    "title": "Aussies Face Reduced Cybercrime Risk, as Pressure Shifts to SMBs",
-    "link": "https://www.darkreading.com/cybersecurity-analytics/aussies-face-reduced-cybercrime-risk-pressure-shifts-smbs",
-    "published": "2026-07-02T23:01:00+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Aussies Face Reduced Cybercrime Risk, as Pressure Shifts to SMBs. What: Aussies Face Reduced Cybercrime Risk, as Pressure Shifts to SMBs. When: 2026-07-02T23:01:00+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Aussies Face Reduced Cybercrime Risk, as Pressure Shifts to SMBs. ماذا: Aussies Face Reduced Cybercrime Risk, as Pressure Shifts to SMBs. متى: 2026-07-02T23:01:00+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef5cf25552ad1b17/6a46744dec9caa31e05a16a8/Australia-imaginima-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cybersecurity-analytics/aussies-face-reduced-cybercrime-risk-pressure-shifts-smbs"
-    ]
-  },
-  {
-    "id": "5c4a5c9c00760196c6242ebb",
-    "title": "Startup sues Palo Alto Networks' Koi Security, saying an AI-hallucinated report falsely linked it to Chinese espionage",
-    "link": "https://www.theregister.com/legal/2026/07/02/startup-sues-palo-alto-networks-koi-security-saying-an-ai-hallucinated-report-falsely-linked-it-to-chinese-espionage/5266201",
-    "published": "2026-07-02T22:47:46+00:00",
-    "source": "theregister.com",
-    "summary_en": "Who: MeetingTV has sued Palo Alto Networks after its newly acquired Koi Security threat-intelligence biz published a blog that linked the video conferencing and webinar startup to a Chinese corporate espionage operation.. What: Startup sues Palo Alto Networks' Koi Security, saying an AI-hallucinated report falsely linked it to Chinese espionage. When: 2026-07-02T22:47:46+00:00. How: “We believe Koi’s cybersecurity research reflects its commitment to identifying and exposing threats to users and enterprises, and we expect that this dispute will be resolved through the appropriate legal process,” the spokesperson said. Action: See Arabic action below.",
-    "summary_ar": "من: MeetingTV has sued Palo Alto Networks after its newly acquired Koi Security threat-intelligence biz published a blog that linked the video conferencing and webinar startup to a Chinese corporate espionage operation.. ماذا: Startup sues Palo Alto Networks' Koi Security, saying an AI-hallucinated report falsely linked it to Chinese espionage. متى: 2026-07-02T22:47:46+00:00. كيف: “We believe Koi’s cybersecurity research reflects its commitment to identifying and exposing threats to users and enterprises, and we expect that this dispute will be resolved through the appropriate legal process,” the spokesperson said.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://image.theregister.com/5266257.jpg?imageId=5266257&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "sources": [
-      "https://www.theregister.com/legal/2026/07/02/startup-sues-palo-alto-networks-koi-security-saying-an-ai-hallucinated-report-falsely-linked-it-to-chinese-espionage/5266201"
-    ]
-  },
-  {
-    "id": "c166f45a17cb86a66ded89ee",
-    "title": "How We Added WebAuthn to a Browser-Based RDP Client",
-    "link": "https://unit42.paloaltonetworks.com/webauthn-added-to-browser-based-rdp/",
-    "published": "2026-07-02T22:00:39+00:00",
-    "source": "paloaltonetworks.com",
-    "summary_en": "Who: How We Added WebAuthn to a Browser-Based RDP Client. What: How We Added WebAuthn to a Browser-Based RDP Client. When: 2026-07-02T22:00:39+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: How We Added WebAuthn to a Browser-Based RDP Client. ماذا: How We Added WebAuthn to a Browser-Based RDP Client. متى: 2026-07-02T22:00:39+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/07/06_Myth-Busting_Overview_1920x900.jpg",
-    "sources": [
-      "https://unit42.paloaltonetworks.com/webauthn-added-to-browser-based-rdp/"
-    ]
-  },
-  {
-    "id": "81a75514093ac695a9587187",
-    "title": "Fable 5 just set a new AI freelance work performance record - but it can't replace humans yet",
-    "link": "https://www.zdnet.com/article/anthropic-fable-5-freelance-work-performance-record/",
-    "published": "2026-07-02T20:29:26+00:00",
-    "source": "zdnet.com",
-    "summary_en": "Who: Fable 5 just set a new AI freelance work performance record - but it can't replace humans yet. What: Fable 5 just set a new AI freelance work performance record - but it can't replace humans yet. When: 2026-07-02T20:29:26+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Fable 5 just set a new AI freelance work performance record - but it can't replace humans yet. ماذا: Fable 5 just set a new AI freelance work performance record - but it can't replace humans yet. متى: 2026-07-02T20:29:26+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://www.zdnet.com/a/img/resize/4146d1e3eada52741409611760cdd8be2c4624e9/2026/07/02/d55da5d3-79fd-431f-902b-ea643cf2cd6b/gettyimages-2280239160.jpg?auto=webp&fit=crop&height=675&width=1200",
-    "sources": [
-      "https://www.zdnet.com/article/anthropic-fable-5-freelance-work-performance-record/"
-    ]
-  },
-  {
-    "id": "d717fcf2d2e529ca2a92492b",
-    "title": "Newly discovered PamStealer isn't your typical macOS malware",
-    "link": "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/",
-    "published": "2026-07-02T19:38:57+00:00",
-    "source": "arstechnica.com",
-    "summary_en": "Who: It’s compiled as AppleScript that is notable for the way it delivers the second stage.. What: Newly discovered PamStealer isn't your typical macOS malware. When: 2026-07-02T19:38:57+00:00. How: The malware is named PamStealer because the Rust-written infostealer uses the Pluggable Authentication Modules interface built into macOS to validate the target’s login password before sending it to an attacker-controlled server. Action: See Arabic action below.",
-    "summary_ar": "من: It’s compiled as AppleScript that is notable for the way it delivers the second stage.. ماذا: Newly discovered PamStealer isn't your typical macOS malware. متى: 2026-07-02T19:38:57+00:00. كيف: The malware is named PamStealer because the Rust-written infostealer uses the Pluggable Authentication Modules interface built into macOS to validate the target’s login password before sending it to an attacker-controlled server.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/04/GettyImages-1299483011-1152x648.jpg",
-    "sources": [
-      "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/"
-    ]
-  },
-  {
-    "id": "d717fcf2d2e529ca2a92492b",
-    "title": "New PamStealer macOS malware uses clever tradecraft to remain stealthy",
-    "link": "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/",
-    "published": "2026-07-02T19:38:57+00:00",
-    "source": "arstechnica.com",
-    "summary_en": "Who: It’s compiled as AppleScript that is notable for the way it delivers the second stage.. What: New PamStealer macOS malware uses clever tradecraft to remain stealthy. When: 2026-07-02T19:38:57+00:00. How: The malware is named PamStealer because the Rust-written infostealer uses the Pluggable Authentication Modules interface built into macOS to validate the target’s login password before sending it to an attacker-controlled server. Action: See Arabic action below.",
-    "summary_ar": "من: It’s compiled as AppleScript that is notable for the way it delivers the second stage.. ماذا: New PamStealer macOS malware uses clever tradecraft to remain stealthy. متى: 2026-07-02T19:38:57+00:00. كيف: The malware is named PamStealer because the Rust-written infostealer uses the Pluggable Authentication Modules interface built into macOS to validate the target’s login password before sending it to an attacker-controlled server.. الإجراء: حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "category": "Threat/Attack",
-    "action": "حدّث التواقيع، احظر الـ IOCs، وفعِّل التوعية للمستخدمين.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/04/GettyImages-1299483011-1152x648.jpg",
-    "sources": [
-      "https://arstechnica.com/security/2026/07/new-pamstealer-macos-malware-uses-clever-tradecraft-to-remain-stealthy/"
-    ]
-  },
-  {
-    "id": "4bfe357ccf4326d652bea619",
-    "title": "Apple Reverses Age-Old Patch Policy to Keep Up With AI",
-    "link": "https://www.darkreading.com/cybersecurity-operations/apple-patch-policy-ai",
-    "published": "2026-07-02T19:31:58+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: Expect more compressed patching cycles from Apple going forward, as attackers leverage artificial intelligence to reduce time to exploit.. What: Apple Reverses Age-Old Patch Policy to Keep Up With AI. When: 2026-07-02T19:31:58+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Expect more compressed patching cycles from Apple going forward, as attackers leverage artificial intelligence to reduce time to exploit.. ماذا: Apple Reverses Age-Old Patch Policy to Keep Up With AI. متى: 2026-07-02T19:31:58+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "Patch/Update",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb900b57271d6fc24/6a46a07ecef8a87304f980df/Apple_bandage-imtmphoto-Getty.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/cybersecurity-operations/apple-patch-policy-ai"
-    ]
-  },
-  {
-    "id": "80703c01ba9374f55b423670",
-    "title": "FBI Seizes NetNut Proxy Platform, Popa Botnet",
-    "link": "https://krebsonsecurity.com/2026/07/fbi-seizes-netnut-proxy-platform-popa-botnet/",
-    "published": "2026-07-02T19:27:33+00:00",
-    "source": "krebsonsecurity.com",
-    "summary_en": "Who: The seizure notice thanked Google , Lumen , Shadowserver and other industry partners for their help in dismantling hundreds of domains tied to the Popa botnet, which experts say has long been synonymous with NetNut’s residential proxy infrastructure.. What: On June 19, three different security firms issued similar findings : That NetNut is a residential proxy network which populates a botnet called Popa, and distributes software for devices commonly found in homes, such as smart TVs and streaming boxes.. When: 2026-07-02T19:27:33+00:00. How: In a blog post published today, the Google Threat Intelligence Group (GTIG) said NetNut’s proxy network is widely resold and white-labeled by a number of third-party proxy providers, and that its services are heavily sought out by cybercriminals seeking to obfuscate the source of their malicious traffic. Action: See Arabic action below.",
-    "summary_ar": "من: The seizure notice thanked Google , Lumen , Shadowserver and other industry partners for their help in dismantling hundreds of domains tied to the Popa botnet, which experts say has long been synonymous with NetNut’s residential proxy infrastructure.. ماذا: On June 19, three different security firms issued similar findings : That NetNut is a residential proxy network which populates a botnet called Popa, and distributes software for devices commonly found in homes, such as smart TVs and streaming boxes.. متى: 2026-07-02T19:27:33+00:00. كيف: In a blog post published today, the Google Threat Intelligence Group (GTIG) said NetNut’s proxy network is widely resold and white-labeled by a number of third-party proxy providers, and that its services are heavily sought out by cybercriminals seeking to obfuscate the source of their malicious traffic.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Vulnerability",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "",
-    "sources": [
-      "https://krebsonsecurity.com/2026/07/fbi-seizes-netnut-proxy-platform-popa-botnet/"
-    ]
-  },
-  {
-    "id": "a9161212eb20c218f2c15d9e",
-    "title": "FortiBleed Actors Collaborating With Inc, Lynx Ransomware Gangs",
-    "link": "https://www.darkreading.com/threat-intelligence/fortibleed-actors-inc-lynx-ransomware-gangs",
-    "published": "2026-07-02T19:11:33+00:00",
-    "source": "darkreading.com",
-    "summary_en": "Who: After gaining a foothold in thousands of Fortinet firewalls, the attackers are starting to monetize that access, and are also piling on a Nextcloud zero-day bug.. What: FortiBleed Actors Collaborating With Inc, Lynx Ransomware Gangs. When: 2026-07-02T19:11:33+00:00. How: After gaining a foothold in thousands of Fortinet firewalls, the attackers are starting to monetize that access, and are also piling on a Nextcloud zero-day bug. Action: See Arabic action below.",
-    "summary_ar": "من: After gaining a foothold in thousands of Fortinet firewalls, the attackers are starting to monetize that access, and are also piling on a Nextcloud zero-day bug.. ماذا: FortiBleed Actors Collaborating With Inc, Lynx Ransomware Gangs. متى: 2026-07-02T19:11:33+00:00. كيف: After gaining a foothold in thousands of Fortinet firewalls, the attackers are starting to monetize that access, and are also piling on a Nextcloud zero-day bug.. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c22b787d3880a22/6a469e8782b5bc23f1d3a21e/ransomware-Just_Super-Getty-1399980046.jpg?disable=upscale&width=1200&height=630&fit=crop",
-    "sources": [
-      "https://www.darkreading.com/threat-intelligence/fortibleed-actors-inc-lynx-ransomware-gangs"
-    ]
-  },
-  {
-    "id": "f33ae8a12a17126866035030",
-    "title": "Google Disrupts NetNut Residential Proxy Network Spanning 2 Million Home Devices",
-    "link": "https://thehackernews.com/2026/07/google-disrupts-netnut-residential.html",
-    "published": "2026-07-02T18:54:06+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Google has significantly degraded NetNut, one of the biggest networks that turns home devices into rented relays for other people's traffic.. What: Google Disrupts NetNut Residential Proxy Network Spanning 2 Million Home Devices. When: 2026-07-02T18:54:06+00:00. How: Details in the source. Action: See Arabic action below.",
-    "summary_ar": "من: Google has significantly degraded NetNut, one of the biggest networks that turns home devices into rented relays for other people's traffic.. ماذا: Google Disrupts NetNut Residential Proxy Network Spanning 2 Million Home Devices. متى: 2026-07-02T18:54:06+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "category": "General",
-    "action": "اتّبع إرشادات المصدر وطبّق أفضل الممارسات.",
-    "cves": [],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAH6tBAe18U0FqA-i5kNNNQYeXjY_LBflzBqVD5rq81OAC6q9c8UsDBsQb5K2F7IAfof5_JZCBpS51DNp63jsXfk4qqwLkckDh4nq-z-Gj0zoRwQu5IZYiNHiBlpp3C-6OR84JeDfPmIr4VLTp2NN6uHRYl0qT273wrbpcnUmd5SbIJH07cPHQxMo6VgI/s1600/proxy.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/07/google-disrupts-netnut-residential.html",
-      "https://www.securityweek.com/google-disrupts-ipidea-proxy-network/",
-      "https://thehackernews.com/2026/01/google-disrupts-ipidea-one-of-worlds.html"
-    ]
-  },
-  {
-    "id": "176ebf5d897f315876a0281c",
-    "title": "Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials",
-    "link": "https://thehackernews.com/2026/07/ransomware-groups-turn-to-citrix-bleed.html",
-    "published": "2026-07-02T18:30:33+00:00",
-    "source": "thehackernews.com",
-    "summary_en": "Who: Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials. What: Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials. When: 2026-07-02T18:30:33+00:00. How: \"Although tactics differ between affiliates, common patterns emerged in tradecraft through use of legitimate Remote Management and Monitoring (RMM) tooling, credential access, and hands-on-keyboard procedures used for lateral Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials Action: See Arabic action below.",
-    "summary_ar": "من: Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials. ماذا: Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials. متى: 2026-07-02T18:30:33+00:00. كيف: \"Although tactics differ between affiliates, common patterns emerged in tradecraft through use of legitimate Remote Management and Monitoring (RMM) tooling, credential access, and hands-on-keyboard procedures used for lateral Ransomware Groups Turn to Citrix Bleed 2, BYOVD, and Supply Chain Credentials. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "category": "Data Breach",
-    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
-    "cves": [
-      "CVE-2025-5777"
-    ],
-    "cvss": [],
-    "impacted": [],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5gkjf1FwB4__nC6-pLZYnDv2rJA29UAL9mxfCv4BNSl1FxNpat9jD-OiMRLewjXJXyiSGvqiLYcewN_b1lLFHh0FhzKkrHFzu82jziSuOodYX87FkwjuCcXaqwzWRsiFdsBcd9mzDnak1rJpDu46F8TV206IEcD1pE7njojB8TcQEZ4Wa70KnK2vyeVKI/s1600/ransomwares.jpg",
-    "sources": [
-      "https://thehackernews.com/2026/07/ransomware-groups-turn-to-citrix-bleed.html"
     ]
   }
 ]
