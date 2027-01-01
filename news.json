@@ -18,6 +18,80 @@
     ]
   },
   {
+    "id": "e11e4fb4ad53867b87f4f993",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "published": "2027-01-01T07:02:29+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets. What: Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.. When: 2027-01-01T07:02:29+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets. ماذا: Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.. متى: 2027-01-01T07:02:29+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+    "sources": [
+      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    ]
+  },
+  {
+    "id": "2d88ff376e3e4e6848798215",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "published": "2027-01-01T06:54:38+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens. What: Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.. When: 2027-01-01T06:54:38+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens. ماذا: Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.. متى: 2027-01-01T06:54:38+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+    "sources": [
+      "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    ]
+  },
+  {
+    "id": "8b38d9f6c3104150884031ce",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "published": "2027-01-01T05:47:13+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.. What: Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.. When: 2027-01-01T05:47:13+00:00. How: Details in the source. Action: See Arabic action below.",
+    "summary_ar": "من: Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.. ماذا: Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.. متى: 2027-01-01T05:47:13+00:00. كيف: تفاصيل إضافية بالمصدر. الإجراء: حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "category": "Patch/Update",
+    "action": "حدِّث الأنظمة فورًا، طبّق إرشادات المورّد، وراقب مؤشرات الاستغلال.",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg",
+    "sources": [
+      "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    ]
+  },
+  {
+    "id": "888326b900ea602f13a3587f",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "published": "2027-01-01T02:03:26+00:00",
+    "source": "thehackernews.com",
+    "summary_en": "Who: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories. What: Researchers are finding bugs faster, criminals are ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories. When: 2027-01-01T02:03:26+00:00. How: The people using them to break into networks have little reason to build their own. Action: See Arabic action below.",
+    "summary_ar": "من: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories. ماذا: Researchers are finding bugs faster, criminals are ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories. متى: 2027-01-01T02:03:26+00:00. كيف: The people using them to break into networks have little reason to build their own.. الإجراء: اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "category": "Data Breach",
+    "action": "اعزل الأنظمة المتأثرة، فعِّل incident response، وأخطر الأطراف المعنية.",
+    "cves": [],
+    "cvss": [],
+    "impacted": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+    "sources": [
+      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    ]
+  },
+  {
     "id": "11193879d5025729270a6fed",
     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
     "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
